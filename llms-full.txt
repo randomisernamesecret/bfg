@@ -15,44 +15,6 @@ Last updated: 2026-11-29. Short index: https://bfgapps.co/llms.txt. Machine-read
 
 ## Apps
 
-### Tickview: SEC Filings & Alerts
-
-- Page: https://bfgapps.co/apps/kanesh/
-- App Store: https://apps.apple.com/app/id6760582379
-- Platforms: iPhone, iPad
-- Category: Finance
-- Price: 7-day Pro trial, then a one-time purchase or a monthly subscription
-- Privacy: No account, no ads. All AI runs on the device; the app fetches only public market data.
-- Privacy policy: https://bfgapps.co/apps/kanesh/privacy.html; support: https://bfgapps.co/apps/kanesh/support.html
-
-Sourced alerts for your watchlist and the economy: new SEC filings, insider purchases, price crossings and Recession Watch (a model probability shown with its track record), plus the bond market and plain-English questions answered with sourced cards. Not investment advice.
-
-Who it is for: Individual investors who want sourced information on iPhone and iPad rather than tips.
-
-**Can I verify the data myself?**
-
-Yes. Result cards name their source, link to it and show the date of their data, and filings open on SEC EDGAR. Tickview presents financial information, not investment advice.
-
-**Is Tickview only for US markets?**
-
-No. Prices cover stocks, ETFs, funds, crypto and commodities on many exchanges, shown in your own currency. Company financials and filings come from SEC EDGAR, so they cover companies that file with the SEC.
-
-**Are the alerts and Recession Watch predictions?**
-
-No. Recession Watch shows a model probability, the model estimate published by the New York Fed and calculated by Tickview from Treasury data, together with how often it has been right and its false alarms. Alerts are information, are checked when iOS allows and can arrive late. Neither is a prediction or a prompt to trade. The guides below cover the sources.
-
-**Are the gain and loss figures tax figures?**
-
-No. Values, gains and losses are estimates, calculated on your device from third-party prices and exchange rates and from the share counts and costs you typed. They are not a statement of any account and not figures for a tax return. Your broker's or provider's records are the record.
-
-**Do widgets, Siri and Spotlight send my data anywhere?**
-
-No. Widgets read a small copy of your watchlist's figures that Tickview keeps on the device. Answers through Siri and Shortcuts are worked out on the device; when you speak to Siri, Apple handles the voice request under its own privacy policy. The Spotlight index for your tickers and notes stays on the device.
-
-**What does a share card show?**
-
-Public figures with their source, the date of the data and the source's link. It never shows your share counts, position values or notes. A card is made on your device and leaves it only when you choose to share it.
-
 ### 11 Plus Exam Prep: Cognithix
 
 - Page: https://bfgapps.co/apps/cognithix/
@@ -637,14 +599,6 @@ An honest 2026 comparison of Apple Watch running apps: Apple's Workout app, Stra
 
 A fair comparison of handwriting apps for kids in 2026: Writing Wizard, LetterSchool, iTrace, Wet-Dry-Try and Inkla. What each teaches well, how it charges and who it suits.
 
-### The Best Stock Research Apps for DIY Investors in 2026
-
-- URL: https://bfgapps.co/blog/best-stock-research-apps-2026.html
-- Category: Finance
-- Published: 2026-09-29; updated: 2026-09-29
-
-Yahoo Finance, Seeking Alpha, Morningstar Investor, Koyfin, TradingView and Tickview compared for DIY investors in 2026: data depth, sourcing, price and privacy.
-
 ### Best Travel Tracking Apps for iPhone in 2026: Manual, Automatic and Photo-Based
 
 - URL: https://bfgapps.co/blog/best-travel-tracking-apps-iphone-2026.html
@@ -701,14 +655,6 @@ Flo, Clue and Ondi compared on where your cycle data is stored and what each app
 
 The GL vs CEM question has changed. CEM's paper 11+ has left grammar schools, GL Assessment sets most tests, and some schools use FSCE or their own papers.
 
-### How to Look Up Congress Stock Trades in the Official Disclosures
-
-- URL: https://bfgapps.co/blog/how-to-look-up-congress-stock-trades.html
-- Category: Finance
-- Published: 2026-09-29; updated: 2026-09-29
-
-Where members of Congress disclose their stock trades, how to search the House and Senate databases yourself, how to read a transaction report, and what the research says.
-
 ### A Calm Learning App Setup for UK Families: Reception to 11+
 
 - URL: https://bfgapps.co/blog/learning-apps-reception-to-11-plus.html
@@ -724,22 +670,6 @@ How to build a small, joined-up set of learning apps for a UK primary child: han
 - Published: 2026-09-29; updated: 2026-09-29
 
 PhotoFlight vs Polarsteps in 2026: how each app records your trips, what it costs, where your data lives, and which suits your way of travelling.
-
-### How to Research International Stocks on Your Phone
-
-- URL: https://bfgapps.co/blog/research-international-stocks-on-your-phone.html
-- Category: Finance
-- Published: 2026-09-29; updated: 2026-09-29
-
-Where to find filings, prices and economic data for companies listed outside the US, the currency and accounting traps to watch for, and a workflow that fits on a phone.
-
-### How to Research Stocks Without a Bloomberg Terminal
-
-- URL: https://bfgapps.co/blog/research-stocks-without-a-bloomberg-terminal.html
-- Category: Finance
-- Published: 2026-09-29; updated: 2026-09-29
-
-What a Bloomberg Terminal gives professionals, which parts an individual investor actually needs, and the free and low-cost sources that cover them in 2026.
 
 ### Allergen Scanner Apps: Why "Unverified" Beats a False "Safe"
 
@@ -844,14 +774,6 @@ An honest look at whether 11+ tutoring is worth the cost. When self-study with a
 - Published: 2026-04-11; updated: 2026-09-29
 
 Garmin's Connect+ adds a subscription on top of expensive hardware. Why fitness platforms keep doing this, and alternatives for runners who won't pay monthly.
-
-### How to Read a 10-K Filing Without a Finance Degree
-
-- URL: https://bfgapps.co/blog/how-to-read-sec-10k-filing.html
-- Category: Finance
-- Published: 2026-04-11; updated: 2026-09-29
-
-A beginner-friendly guide to reading SEC 10-K annual reports: which sections matter, the red flags to watch for, and how to evaluate a company in 15 minutes.
 
 ### How to Reset Your Child's Screen Time Habits Without Going Cold Turkey
 
@@ -1012,14 +934,6 @@ Not all screen time is equal. Creative apps where kids draw, write stories, and 
 - Published: 2026-03-24; updated: 2026-03-24
 
 One family's experience replacing YouTube with creative apps for their kids — and the surprising changes they noticed in behaviour, attention, and imagination.
-
-### How to Verify Financial Data Before Making Investment Decisions
-
-- URL: https://bfgapps.co/blog/how-to-verify-financial-data-sources.html
-- Category: Finance
-- Published: 2026-03-24; updated: 2026-09-29
-
-Retail investors often make decisions based on unreliable data. Here's a practical guide to verifying financial data sources before putting real money on the line.
 
 ### KS2 SATs Maths: How to Prepare Without the Stress
 

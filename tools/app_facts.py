@@ -49,7 +49,6 @@ PRICE = {
     "trial7": ["7-day free trial, then a one-time purchase", "7 Tage kostenlos testen, dann ein Einmalkauf", "7 días de prueba gratis y después un pago único", "Essai gratuit de 7 jours, puis un achat unique", "7日間の無料体験後、買い切り", "免费试用 7 天，之后一次性购买"],
     "freetier7": ["Free version; 7-day trial of everything, then a one-time purchase", "Kostenlose Version; alles 7 Tage testen, dann ein Einmalkauf", "Versión gratuita; 7 días para probarlo todo y después un pago único", "Version gratuite ; tout essayer 7 jours, puis un achat unique", "無料版あり。7日間すべて試せて、その後は買い切り", "提供免费版；全部功能试用 7 天，之后一次性购买"],
     "trial3": ["3-day free trial, then a one-time purchase", "3 Tage kostenlos testen, dann ein Einmalkauf", "3 días de prueba gratis y después un pago único", "Essai gratuit de 3 jours, puis un achat unique", "3日間の無料体験後、買い切り", "免费试用 3 天，之后一次性购买"],
-    "tickview": ["7-day Pro trial, then a one-time purchase or a monthly subscription", "Pro 7 Tage testen, dann Einmalkauf oder Monatsabo", "7 días de prueba de Pro y después pago único o suscripción mensual", "Essai de Pro pendant 7 jours, puis achat unique ou abonnement mensuel", "Pro を7日間試用後、買い切りまたは月額サブスクリプション", "Pro 试用 7 天，之后一次性购买或按月订阅"],
     "oncegame": ["Free download; a one-time purchase unlocks the full game", "Kostenloser Download; ein Einmalkauf schaltet das ganze Spiel frei", "Descarga gratuita; un pago único desbloquea el juego completo", "Téléchargement gratuit ; un achat unique débloque le jeu complet", "無料ダウンロード。買い切りでゲーム全体を解放", "免费下载；一次性购买解锁完整游戏"],
     "once": ["One-time purchase, no subscription", "Einmalkauf, kein Abo", "Pago único, sin suscripción", "Achat unique, sans abonnement", "買い切り、サブスクリプションなし", "一次性购买，无订阅"],
     "pro_once": ["Free download; Pro is a one-time purchase", "Kostenloser Download; Pro ist ein Einmalkauf", "Descarga gratuita; Pro es un pago único", "Téléchargement gratuit ; Pro est un achat unique", "無料ダウンロード。Pro は買い切り", "免费下载；Pro 为一次性购买"],
@@ -61,7 +60,6 @@ PRICE = {
 }
 DATA = {
     "local": ["Stays on your device", "Bleiben auf deinem Gerät", "Se quedan en tu dispositivo", "Restent sur votre appareil", "端末内に保存", "保存在你的设备上"],
-    "tickview": ["Stays on your device; the app fetches public market data", "Bleiben auf deinem Gerät; die App lädt öffentliche Marktdaten", "Se quedan en tu dispositivo; la app descarga datos de mercado públicos", "Restent sur votre appareil ; l'app récupère des données de marché publiques", "端末内に保存。公開市場データのみ取得", "保存在你的设备上；应用只获取公开市场数据"],
     "custoda": ["Stays on your device; barcode lookups send only the barcode number", "Bleiben auf deinem Gerät; bei Barcode-Abfragen wird nur die Nummer gesendet", "Se quedan en tu dispositivo; al buscar un código solo se envía el número", "Restent sur votre appareil ; la recherche d'un code-barres n'envoie que son numéro", "端末内に保存。バーコード検索で送るのは番号のみ", "保存在你的设备上；查询条形码只发送条码号"],
     "photoflight": ["Travel history stays on your device", "Der Reiseverlauf bleibt auf deinem Gerät", "Tu historial de viajes se queda en tu dispositivo", "L'historique de voyage reste sur votre appareil", "旅行履歴は端末内に保存", "旅行记录保存在你的设备上"],
     "pacegrid": ["Workouts stay on your device", "Trainings bleiben auf deinem Gerät", "Tus entrenamientos se quedan en tu dispositivo", "Les entraînements restent sur votre appareil", "ワークアウトは端末内に保存", "运动记录保存在你的设备上"],
@@ -70,7 +68,6 @@ DATA = {
 
 # slug: (store id or None, price key, data key, devices)
 APPS = {
-    "kanesh": ("6760582379", "tickview", "tickview", ["iPhone", "iPad"]),
     "cognithix": ("6760035436", "trial7", "local", ["iPhone", "iPad"]),
     "arithmetix": ("6759711397", "trial7", "local", ["iPhone", "iPad"]),
     "sparks-studios": ("6760515470", "family_once", "local", ["iPhone", "iPad"]),

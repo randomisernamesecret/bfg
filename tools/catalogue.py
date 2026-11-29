@@ -19,10 +19,6 @@ SITE_LANGS = ["en", "de", "es", "fr", "ja", "zh-Hans"]
 
 # slug: (store name, short name, category, summary, who it is for, privacy position)
 APP_TEXT = {
-    "kanesh": ("Tickview: SEC Filings & Alerts", "Tickview", "Finance",
-               "Sourced alerts for your watchlist and the economy: new SEC filings, insider purchases, price crossings and Recession Watch (a model probability shown with its track record), plus the bond market and plain-English questions answered with sourced cards. Not investment advice.",
-               "Individual investors who want sourced information on iPhone and iPad rather than tips.",
-               "No account, no ads. All AI runs on the device; the app fetches only public market data."),
     "cognithix": ("11 Plus Exam Prep: Cognithix", "Cognithix", "Education",
                   "11+ practice for ages 9 to 11: English, verbal reasoning, non-verbal reasoning and language aptitude (no maths), with daily plans, timed mock papers and parent progress insights.",
                   "Parents preparing a child for the 11+ for grammar and independent schools in England.",
@@ -86,7 +82,7 @@ APP_TEXT = {
 }
 
 # Homepage order of the live apps.
-ORDER = ["kanesh", "cognithix", "arithmetix", "sparks-studios", "photoflight", "cyla", "cloudmesh", "pacegrid",
+ORDER = ["cognithix", "arithmetix", "sparks-studios", "photoflight", "cyla", "cloudmesh", "pacegrid",
          "minua", "bellgrave", "cardbash", "mergebash", "penlicence", "keystrike", "custoda", "farewars"]
 
 COMING_SOON = [
@@ -97,7 +93,7 @@ COMING_SOON = [
 ]
 
 OS_NAMES = {"iPhone": "iOS", "iPad": "iPadOS", "Mac": "macOS", "Apple Watch": "watchOS"}
-SCHEMA_CATEGORY = {"kanesh": "FinanceApplication", "cognithix": "EducationalApplication",
+SCHEMA_CATEGORY = {"cognithix": "EducationalApplication",
                    "arithmetix": "EducationalApplication", "sparks-studios": "GameApplication"}
 
 
