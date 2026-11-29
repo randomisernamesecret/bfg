@@ -83,16 +83,11 @@ APP_TEXT = {
                  "Arcade bus racing through Rivergate: race rival buses for every fare, boss races, a garage of restored buses and a paint shop.",
                  "Arcade racing fans on iPhone and iPad.",
                  "No ads; progress stays on the device."),
-    "robotrooftoprun": ("Zoombot: Robot Running Game", "Zoombot", "Games",
-                        "Jetpack runner across a city of rooftops: outrun patrols, beat bosses, rescue your crew and build your own robot in the Workshop.",
-                        "Endless-runner fans on iPhone and iPad.",
-                        "No ads; progress stays on the device."),
 }
 
 # Homepage order of the live apps.
 ORDER = ["kanesh", "cognithix", "arithmetix", "sparks-studios", "photoflight", "cyla", "cloudmesh", "pacegrid",
-         "minua", "bellgrave", "cardbash", "mergebash", "penlicence", "keystrike", "custoda", "farewars",
-         "robotrooftoprun"]
+         "minua", "bellgrave", "cardbash", "mergebash", "penlicence", "keystrike", "custoda", "farewars"]
 
 COMING_SOON = [
     ("Nitro Metro", "nitrometro",

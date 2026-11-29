@@ -86,7 +86,6 @@ APPS = {
     "keystrike": ("6763947075", "trial7", "local", ["iPhone", "iPad", "Mac"]),
     "penlicence": ("6761393693", "trial7", "local", ["iPhone", "iPad"]),
     "farewars": ("6815887660", "f2p_farewars", "local", ["iPhone", "iPad"]),
-    "robotrooftoprun": ("6811426255", "f2p", "local", ["iPhone", "iPad"]),
     "nitrometro": (None, "f2p_earn", "local", ["iPhone", "iPad"]),
     "hollowstead": (None, None, "local", ["iPhone", "iPad"])  # coming soon: no price claims,
 }

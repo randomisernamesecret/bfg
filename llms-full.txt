@@ -2,7 +2,7 @@
 
 > Privacy-first iPhone, iPad and Mac apps and games by Blue Flame Games, across finance, education, health, fitness, travel, weather, music, kids and games. No third-party ads, no tracking-first business model. Your data stays on your device wherever the product allows.
 
-Last updated: 2026-11-18. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
+Last updated: 2026-11-29. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
 
 ## Company
 
@@ -479,52 +479,6 @@ No. It's cheeky, never mean: parody billboards, rider quips and a police force w
 
 iPhone and iPad.
 
-### Zoombot: Robot Running Game
-
-- Page: https://bfgapps.co/apps/robotrooftoprun/
-- App Store: https://apps.apple.com/app/id6811426255
-- Platforms: iPhone, iPad
-- Category: Games
-- Price: Free to play; optional in-app purchases
-- Privacy: No ads; progress stays on the device.
-- Privacy policy: https://bfgapps.co/apps/robotrooftoprun/privacy.html; support: https://bfgapps.co/apps/robotrooftoprun/support.html
-
-Jetpack runner across a city of rooftops: outrun patrols, beat bosses, rescue your crew and build your own robot in the Workshop.
-
-Who it is for: Endless-runner fans on iPhone and iPad.
-
-**When can I play Zoombot?**
-
-Right now. Zoombot is out on the App Store for iPhone and iPad.
-
-**Is Zoombot free?**
-
-Yes. The game is free to play. Optional purchases add an endless mode without bosses, a permanent coin doubler and coin packs, and every upgrade can be earned by playing.
-
-**Are there ads?**
-
-No. No ads, no energy timers, no tracking and no account.
-
-**How do I control the robot?**
-
-One thumb. Hold and drag to pick your lane, swipe up to jump and swipe down to slide. Your weapon fires on its own.
-
-**What ends a run?**
-
-Ten escapes. Every rogue machine that slips past you counts, and the tenth one ends the run.
-
-**Where is my progress saved?**
-
-On your device. Zoombot doesn't collect any data, and purchases are handled by Apple.
-
-**Is it violent?**
-
-No. It is robots against robots: the rogue machines pop into sparks and bolts, with no people to hurt and no blood.
-
-**Which devices does it run on?**
-
-iPhone and iPad.
-
 ## Coming soon
 
 ### Nitro Metro
@@ -610,14 +564,6 @@ No. There are no ads and no tracking, and the whole game runs on your device.
 - Published: 2026-10-26; updated: 2026-10-26
 
 A fair guide to bus games on iPhone and iPad: realistic simulators, puzzle games and arcade racers, what each does well, how to avoid the ads, and which kind suits you.
-
-### The Best Endless Runner Games on iPhone and iPad in 2026 (Including Ones Without Ads)
-
-- URL: https://bfgapps.co/blog/best-endless-runner-games-iphone-2026.html
-- Category: Games
-- Published: 2026-10-26; updated: 2026-10-26
-
-A fair guide to endless runners on iPhone and iPad: what Subway Surfers, Temple Run 2, Jetpack Joyride and Alto's Odyssey do well, what ads and purchases cost you, and how to play one without ads.
 
 ### The Best Idle Merge Games in 2026, and Which Ones Skip the Ads and Energy Timers
 
