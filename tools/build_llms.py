@@ -73,7 +73,7 @@ def faq_of(rel):
     return faqs(ld_blocks(read(rel)))
 
 
-SUMMARY = ("Privacy-first iPhone, iPad and Mac apps and games by Blue Flame Games, across finance, education, "
+SUMMARY = ("Privacy-first iPhone, iPad and Mac apps and games by Blue Flame Games, across education, "
            "health, fitness, travel, weather, music, kids and games. No third-party ads, no tracking-first business "
            "model. Your data stays on your device wherever the product allows.")
 
