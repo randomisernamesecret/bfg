@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; upgrade-insecure-requests; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
+  <title>如何看懂天气雷达图：颜色、dBZ，以及雷达看不到的东西 — BFG</title>
+  <meta name="description" content="一篇通俗的天气雷达指南：颜色和 dBZ 代表什么，为什么雨、雪和冰雹很难区分，如何看雷达动画，为什么雷达上有雨却始终落不到你头上，以及临近预报和天气预报有什么不同。">
+  <meta name="keywords" content="天气雷达, 降雨雷达, 雷达图怎么看, 雷达回波颜色, dBZ 是什么, 雷达反射率, 雨幡, 地物回波, 临近预报 天气预报 区别, 实时雷达 应用">
+  <meta property="og:title" content="如何看懂天气雷达图：颜色、dBZ，以及雷达看不到的东西">
+  <meta property="og:description" content="雷达颜色和 dBZ 代表什么，如何从动画中读出移动方向，为什么雷达显示的雨没有来，雷达的盲区在哪里，以及临近预报与天气预报的区别。">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="如何看懂天气雷达图：颜色、dBZ，以及雷达看不到的东西">
+  <meta name="twitter:description" content="雷达颜色和 dBZ 代表什么，如何从动画中读出移动方向，为什么雷达显示的雨没有来，雷达的盲区在哪里，以及临近预报与天气预报的区别。">
+  <meta name="twitter:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta property="og:url" content="https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html">
+  <link rel="canonical" href="https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="en" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="de" href="https://bfgapps.co/de/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="es" href="https://bfgapps.co/es/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="fr" href="https://bfgapps.co/fr/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="ja" href="https://bfgapps.co/ja/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="x-default" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "如何看懂天气雷达图：颜色、dBZ，以及雷达看不到的东西",
+    "description": "雷达颜色和 dBZ 代表什么，如何从动画中读出移动方向，为什么雷达显示的雨没有来，雷达的盲区在哪里，以及临近预报与天气预报的区别。",
+    "author": {
+      "@type": "Person",
+      "name": "Daniel Hart",
+      "url": "https://bfgapps.co/authors/daniel-hart/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://bfgapps.co/#organization",
+      "name": "Blue Flame Games",
+      "alternateName": "BFG",
+      "url": "https://bfgapps.co/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bfgapps.co/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "blueflamegames@proton.me",
+      "sameAs": [
+        "https://apps.apple.com/developer/blue-flame-games/id523824138"
+      ]
+    },
+    "image": "https://bfgapps.co/assets/cloudmesh-hero.png",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "zh-CN",
+    "url": "https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html"
+    },
+    "mentions": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Cloudmesh",
+        "url": "https://bfgapps.co/zh-CN/apps/cloudmesh/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'DM Sans',sans-serif;background:var(--bg,#f4efe9);color:var(--text,#2d2a26);line-height:1.75;padding-top:64px;-webkit-font-smoothing:antialiased}h1,h2{font-family:'DM Serif Display',Georgia,serif}h1{font-size:42px;font-weight:400;letter-spacing:-.5px;margin-bottom:16px;line-height:1.15}.container{max-width:720px;margin:0 auto;padding:0 28px}.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}.site-nav .nav-inner{max-width:1080px;margin:0 auto;width:100%;height:100%;padding:0 32px;display:flex;align-items:center;justify-content:space-between}.nav-brand{font-family:'DM Serif Display',Georgia,serif;font-size:22px;text-decoration:none}.site-nav .nav-links{display:flex;gap:32px;align-items:center}.site-nav .nav-links>a,.nav-dropdown>a{font-size:14px;font-weight:500;text-decoration:none}.nav-dropdown{position:relative}.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 10px);left:-20px;border-radius:16px;padding:12px 0;min-width:230px;max-height:calc(100vh - 96px);overflow-y:auto}.nav-dropdown.open .nav-dropdown-menu{display:block}.nav-dropdown-menu a{display:block;padding:10px 24px;font-size:14px}.nav-dropdown-menu .menu-label{padding:10px 24px 6px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.nav-hamburger{display:none;background:none;border:none;font-size:22px;padding:6px;cursor:pointer}.theme-toggle{position:fixed;top:76px;right:20px;z-index:100;padding:6px 12px;font-size:12px;font-weight:600;border-radius:8px;font-family:'DM Sans',sans-serif;letter-spacing:.02em;cursor:pointer}@media(max-width:700px){.nav-hamburger{display:block}.site-nav .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px 0;max-height:calc(100vh - 64px);overflow-y:auto}.site-nav .nav-links.open{display:flex}.nav-dropdown-menu{position:static;display:none;border:none;border-radius:0;box-shadow:none;margin:0;padding-left:20px}.nav-dropdown.open .nav-dropdown-menu{display:block}h1{font-size:30px}.theme-toggle{top:72px;right:12px}}@media(min-width:701px){.nav-hamburger{display:none!important}}</style>
+  <link rel="preload" href="../../style.css" as="style">
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/theme-vars.css">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"BFG","item":"https://bfgapps.co/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://bfgapps.co/zh-CN/#blog"},{"@type":"ListItem","position":3,"name":"如何看懂天气雷达图：颜色、dBZ，以及雷达看不到的东西","item":"https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html"}]}
+  </script>
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-brand">BFG</a>
+      <button class="nav-hamburger" aria-label="菜单">&#9776;</button>
+      <div class="nav-links">
+        <div class="nav-dropdown">
+          <a href="/zh-CN/#apps">应用</a>
+          <div class="nav-dropdown-menu">
+            <div class="menu-label">已上架</div>
+            <a href="/apps/keystrike/">Keystrike</a>
+            <a href="/apps/cloudmesh/">Cloudmesh</a>
+            <a href="/apps/bellgrave/">Bellgrave</a>
+            <a href="/apps/minua/">Minua</a>
+            <a href="/apps/cognithix/">Cognithix</a>
+            <a href="/apps/pacegrid/">PaceGrid</a>
+            <a href="/apps/arithmetix/">Arithmetix</a>
+            <a href="/apps/photoflight/">PhotoFlight</a>
+            <a href="/apps/cyla/">Ondi</a>
+            <a href="/apps/sparks-studios/">Doodlebee</a>
+            <a href="/apps/penlicence/">Inkla</a>
+            <a href="/apps/mergebash/">Merge Bash</a>
+            <a href="/apps/cardbash/">Card Bash</a>
+            <a href="/apps/custoda/">Custoda</a>
+            <a href="/apps/farewars/">Fare Wars</a>
+          </div>
+        </div>
+        <a href="/zh-CN/#blog">博客</a>
+        <a href="/about/">关于</a>
+        <a href="mailto:blueflamegames@proton.me">联系</a>
+        <div class="nav-dropdown lang-dropdown">
+          <a href="#" aria-haspopup="true" aria-expanded="false" aria-label="语言">ZH</a>
+          <div class="nav-dropdown-menu">
+            <a href="/blog/how-to-read-weather-radar.html" data-lang="en">English</a>
+            <a href="/de/blog/how-to-read-weather-radar.html" data-lang="de">Deutsch</a>
+            <a href="/es/blog/how-to-read-weather-radar.html" data-lang="es">Español</a>
+            <a href="/fr/blog/how-to-read-weather-radar.html" data-lang="fr">Français</a>
+            <a href="/ja/blog/how-to-read-weather-radar.html" data-lang="ja">日本語</a>
+            <a href="/zh-CN/blog/how-to-read-weather-radar.html" data-lang="zh-CN">简体中文</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <button class="theme-toggle" aria-label="切换主题"></button>
+  <div class="container">
+    <nav class="blog-breadcrumb"><a href="/zh-CN/">BFG</a><span class="sep">/</span><a href="/zh-CN/#blog">博客</a><span class="sep">/</span><span class="tag tag-weather">天气</span></nav>
+    <div class="blog-article-header">
+      <h1>如何看懂天气雷达图：颜色、dBZ，以及雷达看不到的东西</h1>
+      <p class="meta"><time class="rel-date" datetime="2026-11-30" data-kind="published">2026年11月30日发布</time> · 阅读约8分钟 · 天气</p>
+    </div>
+
+    <p>雷达图看上去是天气应用里最诚实的东西。它不含预报，也不含观点，只是用一块块颜色显示此刻哪里在下雨。这大体上没错，也正因如此，雷达是判断未来一小时的最佳工具。不过雷达有盲区，也会玩一些把戏；了解这些，才算是在读图，而不只是瞥一眼。</p>
+    <p>这篇指南解释颜色代表什么，如何判断雨往哪里去，为什么图上有时会出现始终没有到来的雨，以及雷达根本看不到什么。相关说明依据美国国家气象局（NWS）和美国国家海洋和大气管理局（NOAA）、英国气象局（Met Office）以及英国皇家气象学会（Royal Meteorological Society）的资料。</p>
+
+    <h2>雷达实际测量的是什么</h2>
+    <p>天气雷达发出短促的无线电脉冲，然后接收反弹回来的信号。NWS 解释说，脉冲碰到物体时，不论是雨滴、雪花、冰雹、昆虫还是鸟，能量都会向四面八方散射，其中一小部分返回雷达。计算机根据回波的强度和往返所用的时间，算出目标在哪里、反射了多少能量。</p>
+    <p>由此得出两点，本文的大部分内容都源于它们。雷达测量的不是地面上的雨，而是来自空中某个高度的回波。而且它并不知道自己碰到了什么，只知道对方反射得有多强。</p>
+    <p>你在应用里看到的图很少来自单独一部雷达，而是由一个雷达网拼接而成的拼图。英国皇家气象学会介绍，覆盖不列颠群岛的雷达网包括英国的 15 部、爱尔兰的 2 部和泽西岛的 1 部，每部雷达每五分钟完成一轮扫描。</p>
+
+    <h2>颜色：反射率与 dBZ</h2>
+    <p>图上显示的量叫反射率，单位是 dBZ。NOAA 解释说，原始数值的跨度极大，从微小水滴的 0.001 到强雷暴中冰雹的 36,000,000，因此雷达把它们压缩到一个对数刻度上，范围大约从 −35 到 +85 dBZ。和声音的分贝一样，dBZ 上的一小步，对应的是实际情况中的一大步。</p>
+    <p>NOAA 给出了以下一般性参考，其中的大致雨强取自它的换算表：</p>
+    <table>
+      <thead>
+        <tr><th>反射率</th><th>通常意味着</th><th>大致雨强</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>低于 20 dBZ</td><td>非常弱的降水、毛毛雨或雪，或杂波</td><td>微量或没有</td></tr>
+        <tr><td>20 至 40 dBZ</td><td>弱降水</td><td>30 dBZ 时约每小时 3 毫米</td></tr>
+        <tr><td>40 至 50 dBZ</td><td>中等降水</td><td>40 dBZ 时约每小时 12 毫米</td></tr>
+        <tr><td>50 至 65 dBZ</td><td>强降水或夹有冰雹</td><td>50 dBZ 时约每小时 47 毫米</td></tr>
+        <tr><td>高于 65 dBZ</td><td>极强降水，包括表面裹着水的冰雹</td><td>无法给出可靠的雨强</td></tr>
+      </tbody>
+    </table>
+    <p>大多数应用把低值画成蓝色和绿色，中间画成黄色和橙色，高值画成红色和紫色，但并没有统一的配色。请查看你所用应用的图例，因为一款应用里的黄色，在另一款里可能是绿色。</p>
+    <p>这些雨强只能当作粗略参考。NOAA 强调，雷达并不直接测量降雨强度，只测量返回的功率，而这个功率在很大程度上取决于雨滴的大小。它自己举的例子是：一颗 3 毫米的大雨滴返回的功率，与 729 颗 1 毫米的雨滴相同，尽管这 729 颗小雨滴加起来的雨量是前者的 22 倍。NOAA 指出，正因如此，2021 年飓风“艾达”在路易斯安那州上空的回波大多只有 35 到 45 dBZ，却带来了 10 到 15 英寸（约 250 到 380 毫米）的降雨。热带降雨由大量小雨滴组成。颜色不起眼，雨未必小。</p>
+
+    <h2>雨、雪还是冰雹？为什么很难分辨</h2>
+    <p>仅凭反射率，无法知道落下来的是什么。</p>
+    <ul>
+      <li><strong>冰雹看起来像极端降雨。</strong>NOAA 的国家强风暴实验室表示，冰雹返回的信号通常看起来像极强的降雨。夏季风暴中非常高的数值只是一个提示，而不是测量结果。</li>
+      <li><strong>雪看起来很弱。</strong>在 NOAA 的参考表中，雪属于最弱的回波之列，所以冬天里浅淡的颜色并不总是意味着天气温和。</li>
+      <li><strong>正在融化的雪看起来过强。</strong>在雪融化成雨的高度，雪花表面裹上一层水，反射的能量大大增加。NWS 把由此产生的现象称为“亮带”，并提醒说，它可能被解读为比实际到达地面的降水更多。英国皇家气象学会对雨雪天气也给出了同样的提醒。</li>
+    </ul>
+    <p>现代雷达通过发射两种取向的脉冲来弥补这一点，这称为双偏振，它能透露被探测物体的大小和形状。NOAA 表示，这提高了对强降雨的探测能力，有助于探测大冰雹，也让雨转雪的过渡容易辨认得多。所以，当应用用另一种颜色画出雪时，那是算法做出的分类：是估计，而不是观测。</p>
+
+    <h2>读出移动：用好动画</h2>
+    <p>单张雷达图告诉你降水在哪里。动画告诉你它要去哪里，而这才是你能据此行动的部分。</p>
+    <ul>
+      <li><strong>先找方向。</strong>播放过去一小时，盯住一条清晰的边缘或一个单体。雨并不总是朝着你所在位置的风向移动。</li>
+      <li><strong>估算速度。</strong>看这条边缘在动画里移动了多远，再量一量它和你之间的距离。这就是大致的到达时间。</li>
+      <li><strong>留意增强和减弱。</strong>阵雨不是在地图上滑动的实心物体。它们会生成，也会消散，有时很快。如果在主雨带前方凭空冒出新的单体，留给你的时间会比按速度估算的更短。</li>
+      <li><strong>看形状。</strong>宽阔而均匀的雨带，往往带来持续一阵子的稳定降雨。零散而颜色鲜亮的单体，则意味着短时强降雨和其间的间歇，淋不淋得到全看运气。</li>
+    </ul>
+
+    <h2>为什么雷达上有雨，却始终落不到你这里</h2>
+    <p>每个人都有过站在图上一片绿色下面却没被淋到的经历。通常有两种解释。</p>
+    <p>第一种是<strong>雨幡（virga）</strong>。NWS 对它的定义是：从云中落下、但在到达地面之前就蒸发掉的条状或丝缕状降水。雷达没有说错，确实有东西在往下落，只是它没能穿过下方的干燥空气。</p>
+    <p>第二种是几何原因。波束略微向上倾斜，而地球表面在它下方弯曲着远离，所以你离雷达越远，它看的位置就越高。英国皇家气象学会指出，在 100 公里的距离上，波束离地约 1.5 公里。NOAA 举过一个例子：一场距雷达 98 英里（约 158 公里）的风暴，波束高度约 11,600 英尺（约 3.5 公里），宽度接近 2 英里（约 3 公里）。雷达在那个高度看到的，可能和落在你家门口的大不相同。</p>
+    <p>同样的几何原因还会带来相反的意外：图上没有显示的雨。波束可能从浅薄的降雨上方掠过，英国皇家气象学会也指出，低云产生的毛毛雨除非落在雷达附近，否则可能被漏掉。</p>
+
+    <h2>不属于天气的回波</h2>
+    <p>雷达波碰到什么都会反射，图上出现的东西有一部分并不是降水。</p>
+    <ul>
+      <li><strong>地物回波。</strong>来自雷达附近的山丘、建筑物和树木的回波。NOAA 称它是最容易识别的虚假回波，因为它不移动，没有真实降水那样的结构，而且通常靠近雷达。</li>
+      <li><strong>弯曲的波束。</strong>当近地面存在逆温层时，波束可能向下弯曲并打到地表，于是地面就以“幽灵降雨”的样子出现在图上。气象学家把这称为异常传播。</li>
+      <li><strong>鸟类、昆虫和风电场。</strong>NWS 描述过日出时鸟群离开栖息地形成的环状回波，以及既遮挡波束、又表现为杂波的风力发电机。</li>
+      <li><strong>被遮挡的波束。</strong>挡在路径上的山丘、树木或建筑物，会把后面的东西遮住。英国皇家气象学会称之为遮蔽。</li>
+    </ul>
+    <p>气象部门会在你看到之前滤掉其中的大部分。例如，NWS 发布的全国拼图就注明已去除地物回波和非降水回波。如果一块颜色一动不动，而周围的一切都在移动，就要多留个心眼。</p>
+
+    <h2>雷达的覆盖空白</h2>
+    <p>覆盖并不均匀。NOAA 指出，波束每传播 10 英里（约 16 公里）大约展宽 1,000 英尺（约 300 米），所以距离越远，细节越模糊。山丘和山脉会挡住对低层的观测，雷达可能因维护而停机，各国的覆盖情况也不一样。拼接后的图可能把这一切都藏在一幅平滑的画面背后。图上一片空白的意思是“没有探测到”，这并不总是等于“什么都没有”。</p>
+
+    <h2>临近预报还是天气预报？</h2>
+    <p>许多应用允许你把雷达滑动到未来。那些画面不是观测，而是临近预报（nowcast）。NWS 把它定义为短时天气预报，一般指未来六小时以内。最简单的雷达临近预报，就是把回波最近的移动趋势向前外推。</p>
+    <p>英国气象局称雷达是降水短时预报的关键输入，同时也指出了局限：最强的降雨往往高度局地化，目前还无法准确预报这类降雨会在哪里生成。因此，对于已经存在并且平稳移动的雨，临近预报最可靠；对于尚未生成的阵雨，它最没把握。</p>
+    <table>
+      <thead>
+        <tr><th></th><th>雷达临近预报</th><th>模式预报</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>依据</td><td>雷达此刻看到的回波，向前外推</td><td>对整个大气的模拟</td></tr>
+        <tr><td>最适合</td><td>未来一两个小时</td><td>今天晚些时候和未来几天</td></tr>
+        <tr><td>回答的问题</td><td>“这场雨什么时候到我这里？”</td><td>“周六会下雨吗？”</td></tr>
+        <tr><td>弱点</td><td>最后一次扫描之后才生成或消散的雨</td><td>阵雨的确切时间和位置</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <strong>替你把时间算好的雷达：</strong>我们的天气应用 <a href="/zh-CN/apps/cloudmesh/">Cloudmesh</a> 有一个实时雷达图层，会跟随你正在查看的城市，降水叠加层可以随时开关。它还替你完成了本文讲的那些计算：告诉你所在位置预计何时开始下雨、何时停，并可以在开始下雨前给你发通知。它的预报融合了雷达、观测网络和多个预报模式，并用一条置信度色带显示各模式何时一致、何时不一致。Cloudmesh 适用于 iPhone、iPad、Mac 和 Apple Watch，无需账户，没有广告。它提供免费版，全部功能可试用 7 天，之后一次性购买高级版，高级版增加未来一小时降雨图表等功能。它不是紧急预警服务。
+    </div>
+
+    <h2>一分钟看雷达的步骤</h2>
+    <ol>
+      <li><strong>看时间戳。</strong>一张 15 分钟前的图，比实际的雨落后 15 分钟。</li>
+      <li><strong>播放动画，</strong>找出离你最近的雨的方向和速度。</li>
+      <li><strong>朝雨来的方向看。</strong>那就是你接下来的一小时。</li>
+      <li><strong>结合季节来读颜色：</strong>浅淡的可能是雪，特别鲜亮的可能是冰雹。</li>
+      <li><strong>对一切不动的东西保持怀疑。</strong></li>
+      <li><strong>未来画面只用于接下来的一两个小时，</strong>更远的时间请看天气预报。</li>
+    </ol>
+    <p>最后提醒一句。雷达是用来决定什么时候出门遛狗的。遇到灾害性天气，请以本国气象部门发布的官方预警为准，而不是自己对一张图的判断。</p>
+
+    <h2>相关文章</h2>
+    <ul class="related-posts">
+      <li><a href="/zh-CN/blog/how-community-weather-networks-work.html">社区气象网格网络如何为你提供超本地预报</a></li>
+      <li><a href="/zh-CN/blog/best-uk-weather-apps-2026.html">2026 年英国最佳天气应用对比：降雨、雷达与预警</a></li>
+      <li><a href="/zh-CN/blog/why-weather-apps-cost-so-much.html">天气应用为什么比以前贵了那么多？</a></li>
+    </ul>
+
+    <div class="blog-footer-cta">
+      <h3>你所在位置的实时雷达和降雨时间</h3>
+      <p>Cloudmesh 显示你所在城市的实时雷达，并告诉你所在位置预计何时开始下雨、何时停，还会在下雨前提醒你。无需账户，没有广告。适用于 iPhone、iPad、Mac 和 Apple Watch。</p>
+      <a href="/zh-CN/apps/cloudmesh/" class="btn btn-primary">查看 Cloudmesh</a>
+    </div>
+    <footer>
+      <p>&copy; 2026 Blue Flame Games &middot; <a href="../../">BFG 首页</a> &middot; <a href="../../#blog">更多文章</a> &middot; <a href="../../privacy.html">隐私政策</a></p>
+    </footer>
+  </div>
+  <script src="../../theme.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/reldate.js" defer></script>
+  <script src="/lang.js?v=2"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5c7f15af9564700b8a8c17a70a81016"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

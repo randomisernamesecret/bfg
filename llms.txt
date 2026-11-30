@@ -40,12 +40,14 @@ Last updated: 2026-11-30
 - [Sitemap](https://bfgapps.co/sitemap.xml): all pages in six languages
 - [RSS feed](https://bfgapps.co/feed.xml): new blog posts
 
-## Blog (59 articles)
+## Blog (67 articles)
 
 Guides, comparisons and buyer's guides by Daniel Hart. Each is also published in German, Spanish, French, Japanese and Simplified Chinese at /de/blog/, /es/blog/, /fr/blog/, /ja/blog/ and /zh-CN/blog/ with the same file name.
 
 ### Education
 
+- [How to Teach Cursive (Joined-Up) Handwriting at Home: A Parent's Guide](https://bfgapps.co/blog/how-to-teach-cursive-handwriting-at-home.html): A calm, practical guide to cursive and joined-up handwriting at home: readiness, letter families, entry and exit strokes, the four joins, grip, left-handers and when to ask for help.
+- [Multiplication Games That Actually Teach Times Tables](https://bfgapps.co/blog/multiplication-games-that-teach-times-tables.html): What separates a multiplication game that teaches from one that only entertains: retrieval practice, spacing, speed versus accuracy, which tables to start with, and how to judge an app in five minutes.
 - [The 11+ Preparation Guide for 2026](https://bfgapps.co/blog/11-plus-preparation-guide-2026.html): What the 11+ tests in 2026, who sets the papers now, when to start, and how books, apps and tutors fit together, with honest notes on cost and motivation.
 - [Best Handwriting Apps for Kids in 2026: iPad, iPhone and Apple Pencil](https://bfgapps.co/blog/best-handwriting-apps-for-kids-2026.html): A fair comparison of handwriting apps for kids in 2026: Writing Wizard, LetterSchool, iTrace, Wet-Dry-Try and Inkla. What each teaches well, how it charges and who it suits.
 - [Cognithix vs Atom Learning: Which 11+ Option Fits Your Family in 2026?](https://bfgapps.co/blog/cognithix-vs-atom-learning-2026.html): A fair 2026 comparison of Cognithix and Atom Learning for 11+ practice: subjects, maths coverage, pricing, accounts, privacy and which families each one suits.
@@ -67,6 +69,7 @@ Guides, comparisons and buyer's guides by Daniel Hart. Each is also published in
 
 ### Fitness
 
+- [Couch to 5K on iPhone: A Nine-Week Beginner Running Plan, Week by Week](https://bfgapps.co/blog/couch-to-5k-plan-iphone.html): A practical Couch to 5K guide: the nine-week run/walk plan in one table, how fast to go using the talk test, rest days, shoes, injury warning signs, what to do when a week feels too hard, and the free ways to follow it.
 - [Best Apple Watch Running Apps in 2026, Compared](https://bfgapps.co/blog/apple-watch-running-apps-compared.html): An honest 2026 comparison of Apple Watch running apps: Apple's Workout app, Strava, Runna, Nike Run Club, WorkOutDoors and PaceGrid on watch screens, coaching, price and data export.
 - [Garmin Connect+ and the Fitness App Subscription Problem](https://bfgapps.co/blog/garmin-connect-plus-subscription-alternatives.html): Garmin's Connect+ adds a subscription on top of expensive hardware. Why fitness platforms keep doing this, and alternatives for runners who won't pay monthly.
 - [The Best Running Apps That Don't Charge Monthly in 2026](https://bfgapps.co/blog/running-apps-no-subscription.html): Tired of paying monthly just to see your own GPS data? Here are the best running and fitness apps that use a one-time purchase or free model.
@@ -74,6 +77,7 @@ Guides, comparisons and buyer's guides by Daniel Hart. Each is also published in
 
 ### Games
 
+- [The Best Offline Games for iPhone and iPad in 2026 (No Wi-Fi Needed)](https://bfgapps.co/blog/best-offline-games-iphone-ipad-2026.html): A fair guide to iPhone and iPad games that play without Wi-Fi: which well-known games say so in their own App Store listings, which to test first, and what to check before a flight or a commute.
 - [The Best Bus Games for iPhone and iPad in 2026, and Which Kind Suits You](https://bfgapps.co/blog/best-bus-games-iphone-ipad-2026.html): A fair guide to bus games on iPhone and iPad: realistic simulators, puzzle games and arcade racers, what each does well, how to avoid the ads, and which kind suits you.
 - [The Best Idle Merge Games in 2026, and Which Ones Skip the Ads and Energy Timers](https://bfgapps.co/blog/best-idle-merge-games-no-ads-2026.html): A fair guide to merge games on iPhone and iPad: what Merge Mansion, Travel Town, Merge Dragons and others do well, which ones use ads and energy meters, and how to find one without.
 - [The Best Roguelike Deck-Building Card Games on iPhone and iPad in 2026](https://bfgapps.co/blog/best-roguelike-deck-building-games-iphone-2026.html): A fair guide to roguelike deck-builders on iPhone and iPad: what Slay the Spire, Balatro, Monster Train, Dicey Dungeons and Wildfrost do well, how each one charges, and how to build a deck that wins.
@@ -81,6 +85,7 @@ Guides, comparisons and buyer's guides by Daniel Hart. Each is also published in
 
 ### Health
 
+- [How to Track Ovulation on Your iPhone, Privately: What Each Sign Can and Cannot Tell You](https://bfgapps.co/blog/track-ovulation-privately-iphone.html): Cycle dates, basal and wrist temperature, cervical mucus and LH tests: how reliable each ovulation sign is according to the NHS, ACOG and published studies, what an app can honestly tell you, and how to keep the record private.
 - [Flo vs Clue vs Ondi: Period Tracker Privacy Compared (2026)](https://bfgapps.co/blog/flo-vs-clue-vs-cyla-period-tracker-privacy.html): Flo, Clue and Ondi compared on where your cycle data is stored and what each app says about privacy in 2026, so you can decide what suits you.
 - [Allergen Scanner Apps: Why "Unverified" Beats a False "Safe"](https://bfgapps.co/blog/allergen-scanner-apps-unverified-vs-safe.html): Barcode allergen scanners help allergy families shop faster, but product data is often incomplete. Why an honest 'unverified' result matters, what to look for in an app, and a safer scanning routine.
 - [Smart Ring Apps That Keep Your Health Data Private](https://bfgapps.co/blog/smart-ring-private-health-tracking.html): Smart rings track sleep, heart rate, HRV and recovery — but most apps need a cloud account. Here's how to read your ring privately, fully on your iPhone.
@@ -90,6 +95,7 @@ Guides, comparisons and buyer's guides by Daniel Hart. Each is also published in
 
 ### Home
 
+- [How to Keep a Pantry Inventory That Lasts: Paper, Spreadsheet or App](https://bfgapps.co/blog/how-to-keep-a-pantry-inventory.html): Why most pantry lists fail after two weeks, and how to keep one going: a zone-by-zone first count, what to track, first in first out, best before versus use by, and a five-minute weekly check.
 - [Smoke Alarms, CO Detectors and First-Aid Kits: The Replace-By Dates Most Homes Forget](https://bfgapps.co/blog/home-safety-replace-by-dates.html): Smoke alarms, carbon monoxide alarms, fire extinguishers and first-aid kits all wear out. Typical lifespans, where to find the date, and a simple routine so nothing lapses.
 - [How to Stop Wasting Food at Home: A Simple Expiry-Date System That Works](https://bfgapps.co/blog/reduce-food-waste-at-home-expiry-system.html): Most household food waste comes from forgotten food and confusing dates. A practical five-minute-a-week system: use by vs best before, an eat-first shelf, a simple inventory and cooking from what you have.
 
@@ -101,6 +107,7 @@ Guides, comparisons and buyer's guides by Daniel Hart. Each is also published in
 
 ### Parenting
 
+- [The Best Drawing and Colouring Apps for Kids in 2026: A Parent's Guide](https://bfgapps.co/blog/best-drawing-colouring-apps-for-kids-2026.html): How to choose a drawing or colouring app for a child: what to check for ads, in-app purchases, data and age fit, and a fair look at Crayola Create and Play, Disney Coloring World, Pok Pok and others.
 - [A Screen Activity Grandparents and Grandchildren Can Actually Share](https://bfgapps.co/blog/grandparents-grandchildren-photo-game.html): Most screen time pulls generations apart. A photo game puts grandparents and grandchildren on the same side: conversation prompts, tips for visits, and old albums.
 - [How to Play “Where Was This Taken?” With Your Own Family Photos](https://bfgapps.co/blog/where-was-this-taken-family-photo-game.html): A family game night idea that costs nothing: guess where your own photos were taken. How to set it up for mixed ages, fair house rules, and why it works.
 - [How to Reset Your Child's Screen Time Habits Without Going Cold Turkey](https://bfgapps.co/blog/screen-time-reset-without-cold-turkey.html): Screen time has spiralled and cold turkey feels impossible. Here are gradual, research-backed strategies to reset your child's device habits without the meltdowns.
@@ -124,6 +131,7 @@ Guides, comparisons and buyer's guides by Daniel Hart. Each is also published in
 
 ### Weather
 
+- [How to Read a Weather Radar Map: Colours, dBZ and What Radar Cannot See](https://bfgapps.co/blog/how-to-read-weather-radar.html): A plain-English guide to weather radar: what the colours and dBZ mean, why rain, snow and hail are hard to tell apart, how to read a loop, why radar shows rain that never reaches you, and how nowcasts differ from forecasts.
 - [Best Weather Apps for the UK in 2026: Rain, Radar and Warnings Compared](https://bfgapps.co/blog/best-uk-weather-apps-2026.html): Met Office, BBC Weather, Apple Weather, CARROT, Acme and Cloudmesh compared for UK users: next-hour rain, radar, severe weather warnings, widgets, cost and privacy.
 - [Cloudmesh vs CARROT Weather (2026): Rain Alerts, Widgets and Pricing Compared](https://bfgapps.co/blog/cloudmesh-vs-carrot-weather-2026.html): Cloudmesh vs CARROT Weather in 2026: rain alerts, radar, widgets, Apple Watch, privacy and what each really costs over three years, compared fairly.
 - [Why Does a Weather App Cost More Than It Used To?](https://bfgapps.co/blog/why-weather-apps-cost-so-much.html): Weather data comes from government agencies, so why do weather apps charge $5-10 per month? Here's where the money actually goes and what the alternatives are.

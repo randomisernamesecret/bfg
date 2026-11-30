@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; upgrade-insecure-requests; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
+  <title>How to Read a Weather Radar Map: Colours, dBZ and What Radar Cannot See — BFG</title>
+  <meta name="description" content="A plain-English guide to weather radar: what the colours and dBZ mean, why rain, snow and hail are hard to tell apart, how to read a loop, why radar shows rain that never reaches you, and how nowcasts differ from forecasts.">
+  <meta name="keywords" content="weather radar, how to read weather radar, rain radar, radar map colours, dBZ meaning, radar reflectivity, virga, ground clutter, nowcast vs forecast, live radar app">
+  <meta property="og:title" content="How to Read a Weather Radar Map: Colours, dBZ and What Radar Cannot See">
+  <meta property="og:description" content="What radar colours and dBZ mean, how to read motion in a loop, why radar shows rain that never arrives, where its blind spots are, and how a nowcast differs from a forecast.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Read a Weather Radar Map: Colours, dBZ and What Radar Cannot See">
+  <meta name="twitter:description" content="What radar colours and dBZ mean, how to read motion in a loop, why radar shows rain that never arrives, where its blind spots are, and how a nowcast differs from a forecast.">
+  <meta name="twitter:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta property="og:url" content="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="canonical" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="en" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="de" href="https://bfgapps.co/de/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="es" href="https://bfgapps.co/es/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="fr" href="https://bfgapps.co/fr/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="ja" href="https://bfgapps.co/ja/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="x-default" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Read a Weather Radar Map: Colours, dBZ and What Radar Cannot See",
+    "description": "What radar colours and dBZ mean, how to read motion in a loop, why radar shows rain that never arrives, where its blind spots are, and how a nowcast differs from a forecast.",
+    "author": {
+      "@type": "Person",
+      "name": "Daniel Hart",
+      "url": "https://bfgapps.co/authors/daniel-hart/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://bfgapps.co/#organization",
+      "name": "Blue Flame Games",
+      "alternateName": "BFG",
+      "url": "https://bfgapps.co/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bfgapps.co/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "blueflamegames@proton.me",
+      "sameAs": [
+        "https://apps.apple.com/developer/blue-flame-games/id523824138"
+      ]
+    },
+    "image": "https://bfgapps.co/assets/cloudmesh-hero.png",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "url": "https://bfgapps.co/blog/how-to-read-weather-radar.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://bfgapps.co/blog/how-to-read-weather-radar.html"
+    },
+    "inLanguage": "en",
+    "mentions": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Cloudmesh",
+        "url": "https://bfgapps.co/apps/cloudmesh/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'DM Sans',sans-serif;background:var(--bg,#f4efe9);color:var(--text,#2d2a26);line-height:1.75;padding-top:64px;-webkit-font-smoothing:antialiased}h1,h2{font-family:'DM Serif Display',Georgia,serif}h1{font-size:42px;font-weight:400;letter-spacing:-.5px;margin-bottom:16px;line-height:1.15}.container{max-width:720px;margin:0 auto;padding:0 28px}.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}.site-nav .nav-inner{max-width:1080px;margin:0 auto;width:100%;height:100%;padding:0 32px;display:flex;align-items:center;justify-content:space-between}.nav-brand{font-family:'DM Serif Display',Georgia,serif;font-size:22px;text-decoration:none}.site-nav .nav-links{display:flex;gap:32px;align-items:center}.site-nav .nav-links>a,.nav-dropdown>a{font-size:14px;font-weight:500;text-decoration:none}.nav-dropdown{position:relative}.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 10px);left:-20px;border-radius:16px;padding:12px 0;min-width:230px;max-height:calc(100vh - 96px);overflow-y:auto}.nav-dropdown.open .nav-dropdown-menu{display:block}.nav-dropdown-menu a{display:block;padding:10px 24px;font-size:14px}.nav-dropdown-menu .menu-label{padding:10px 24px 6px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.nav-hamburger{display:none;background:none;border:none;font-size:22px;padding:6px;cursor:pointer}.theme-toggle{position:fixed;top:76px;right:20px;z-index:100;padding:6px 12px;font-size:12px;font-weight:600;border-radius:8px;font-family:'DM Sans',sans-serif;letter-spacing:.02em;cursor:pointer}@media(max-width:700px){.nav-hamburger{display:block}.site-nav .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px 0;max-height:calc(100vh - 64px);overflow-y:auto}.site-nav .nav-links.open{display:flex}.nav-dropdown-menu{position:static;display:none;border:none;border-radius:0;box-shadow:none;margin:0;padding-left:20px}.nav-dropdown.open .nav-dropdown-menu{display:block}h1{font-size:30px}.theme-toggle{top:72px;right:12px}}@media(min-width:701px){.nav-hamburger{display:none!important}}</style>
+  <link rel="preload" href="../style.css" as="style">
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/theme-vars.css">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"BFG","item":"https://bfgapps.co/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://bfgapps.co/#blog"},{"@type":"ListItem","position":3,"name":"How to Read a Weather Radar Map: Colours, dBZ and What Radar Cannot See","item":"https://bfgapps.co/blog/how-to-read-weather-radar.html"}]}
+  </script>
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">BFG</a>
+      <button class="nav-hamburger" aria-label="Menu">&#9776;</button>
+      <div class="nav-links">
+        <div class="nav-dropdown">
+          <a href="/#apps">Apps</a>
+          <div class="nav-dropdown-menu">
+            <div class="menu-label">Available Now</div>
+            <a href="/apps/keystrike/">Keystrike</a>
+            <a href="/apps/cloudmesh/">Cloudmesh</a>
+            <a href="/apps/bellgrave/">Bellgrave</a>
+            <a href="/apps/minua/">Minua</a>
+            <a href="/apps/cognithix/">Cognithix</a>
+            <a href="/apps/pacegrid/">PaceGrid</a>
+            <a href="/apps/arithmetix/">Arithmetix</a>
+            <a href="/apps/photoflight/">PhotoFlight</a>
+            <a href="/apps/cyla/">Ondi</a>
+            <a href="/apps/sparks-studios/">Doodlebee</a>
+            <a href="/apps/penlicence/">Inkla</a>
+            <a href="/apps/mergebash/">Merge Bash</a>
+            <a href="/apps/cardbash/">Card Bash</a>
+            <a href="/apps/custoda/">Custoda</a>
+            <a href="/apps/farewars/">Fare Wars</a>
+          </div>
+        </div>
+        <a href="/#blog">Blog</a>
+        <a href="/about/">About</a>
+        <a href="mailto:blueflamegames@proton.me">Contact</a>
+        <div class="nav-dropdown lang-dropdown">
+          <a href="#" aria-haspopup="true" aria-expanded="false" aria-label="Language">EN</a>
+          <div class="nav-dropdown-menu">
+            <a href="/blog/how-to-read-weather-radar.html" data-lang="en">English</a>
+            <a href="/de/blog/how-to-read-weather-radar.html" data-lang="de">Deutsch</a>
+            <a href="/es/blog/how-to-read-weather-radar.html" data-lang="es">Español</a>
+            <a href="/fr/blog/how-to-read-weather-radar.html" data-lang="fr">Français</a>
+            <a href="/ja/blog/how-to-read-weather-radar.html" data-lang="ja">日本語</a>
+            <a href="/zh-CN/blog/how-to-read-weather-radar.html" data-lang="zh-CN">简体中文</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <button class="theme-toggle" aria-label="Toggle theme"></button>
+  <div class="container">
+    <nav class="blog-breadcrumb"><a href="/">BFG</a><span class="sep">/</span><a href="/#blog">Blog</a><span class="sep">/</span><span class="tag tag-weather">Weather</span></nav>
+    <div class="blog-article-header">
+      <h1>How to Read a Weather Radar Map: Colours, dBZ and What Radar Cannot See</h1>
+      <p class="meta"><time class="rel-date" datetime="2026-11-30" data-kind="published">Published 30 November 2026</time> · 8 min read · Weather</p>
+    </div>
+
+    <p>A radar map looks like the most honest thing in a weather app. There is no forecast in it and no opinion, just coloured blobs showing where it is raining right now. That is mostly true, and it is why radar is the best tool there is for the next hour. But radar has blind spots and plays a few tricks, and knowing them is the difference between glancing at a map and reading it.</p>
+    <p>This guide explains what the colours mean, how to judge where rain is heading, why the map sometimes shows rain that never arrives, and what radar cannot see at all. The explanations draw on the US National Weather Service (NWS) and NOAA, the UK Met Office and the Royal Meteorological Society.</p>
+
+    <h2>What a Radar Actually Measures</h2>
+    <p>A weather radar sends out short pulses of radio energy and listens for what bounces back. The NWS explains that when a pulse strikes an object, whether a raindrop, snowflake, hailstone, insect or bird, the energy scatters in all directions and a small fraction returns to the radar. From the strength of that echo and the time it took to come back, a computer works out where the target is and how much energy it reflected.</p>
+    <p>Two consequences follow, and most of this article comes from them. Radar does not measure rain at the ground; it measures echoes from somewhere up in the air. And it does not know what it hit, only how strongly the thing reflected.</p>
+    <p>The map in your app is rarely a single radar. It is a mosaic stitched from a network. The Royal Meteorological Society describes the network covering the British Isles as 15 radars in the UK, two in Ireland and one on Jersey, each completing a series of scans every five minutes.</p>
+
+    <h2>The Colours: Reflectivity and dBZ</h2>
+    <p>The quantity on the map is called reflectivity, and its unit is dBZ. NOAA explains that the raw numbers span an enormous range, from 0.001 for tiny droplets to 36,000,000 for hail in a severe thunderstorm, so radar compresses them onto a logarithmic scale that runs from roughly &minus;35 to +85 dBZ. As with decibels of sound, a small step in dBZ is a large step in what is out there.</p>
+    <p>NOAA gives these general guidelines, with approximate rain rates from its conversion table:</p>
+    <table>
+      <thead>
+        <tr><th>Reflectivity</th><th>What it usually means</th><th>Approximate rain rate</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Below 20 dBZ</td><td>Very light precipitation, drizzle or snow, or clutter</td><td>A trace or nothing</td></tr>
+        <tr><td>20 to 40 dBZ</td><td>Light precipitation</td><td>About 3 mm an hour at 30 dBZ</td></tr>
+        <tr><td>40 to 50 dBZ</td><td>Moderate precipitation</td><td>About 12 mm an hour at 40 dBZ</td></tr>
+        <tr><td>50 to 65 dBZ</td><td>Heavy precipitation or some hail</td><td>About 47 mm an hour at 50 dBZ</td></tr>
+        <tr><td>Above 65 dBZ</td><td>Extremely heavy precipitation, including water-coated hail</td><td>Not a reliable rain rate</td></tr>
+      </tbody>
+    </table>
+    <p>Most apps paint the low end in blues and greens, the middle in yellows and oranges and the top in reds and purples, but there is no universal palette. Check the legend in the app you use, because one app&rsquo;s yellow is another&rsquo;s green.</p>
+    <p>Treat the rain rates as rough. NOAA stresses that radar does not measure rainfall intensity directly, only returned power, and that power depends heavily on drop size. Its own example: one large 3 mm drop returns the same power as 729 drops of 1 mm, although the 729 small drops add up to 22 times more rain. That is why, NOAA notes, Hurricane Ida showed mostly 35 to 45 dBZ over Louisiana in 2021 while dropping 10 to 15 inches of rain. Tropical rain is made of many small drops. A modest colour is not always modest rain.</p>
+
+    <h2>Rain, Snow or Hail? Why It Is Hard to Tell</h2>
+    <p>Reflectivity alone cannot tell you what is falling.</p>
+    <ul>
+      <li><strong>Hail looks like extreme rain.</strong> NOAA&rsquo;s National Severe Storms Laboratory says hail generally sends back a signal that looks like extremely heavy rainfall. Very high values in a summer storm are a hint, not a measurement.</li>
+      <li><strong>Snow looks weak.</strong> NOAA&rsquo;s guideline table lists snow among the weakest echoes, so pale colours in winter do not always mean light weather.</li>
+      <li><strong>Melting snow looks too strong.</strong> Where snow melts into rain, the flakes become coated in water and reflect far more energy. The NWS calls the result the bright band and warns that it can be read as more precipitation than is reaching the surface. The Royal Meteorological Society gives the same warning for rain and snow events.</li>
+    </ul>
+    <p>Modern radars help by sending pulses in two orientations, known as dual polarisation, which reveals something about the size and shape of what they hit. NOAA says this improves the detection of heavy rain, can aid in detecting large hail, and makes the change from rain to snow much easier to identify. So when an app draws snow in a different colour, that is an algorithm&rsquo;s classification: an estimate, not an observation.</p>
+
+    <h2>Reading Motion: Use the Loop</h2>
+    <p>A single radar image tells you where precipitation is. A loop tells you where it is going, and that is the part you can act on.</p>
+    <ul>
+      <li><strong>Find the direction first.</strong> Play the last hour and watch one distinct edge or cell. Rain does not always travel the way the wind is blowing where you stand.</li>
+      <li><strong>Estimate the speed.</strong> Note how far that edge moved in the loop, then measure the gap between it and you. That is your rough arrival time.</li>
+      <li><strong>Watch for growth and decay.</strong> Showers are not solid objects sliding across a map. They build and die, sometimes quickly. If cells are appearing from nothing ahead of the main band, your gap will close faster than the speed suggests.</li>
+      <li><strong>Look at the shape.</strong> A broad, even band tends to bring steady rain for a while. Scattered, bright cells mean short, heavy bursts with dry gaps, and luck decides which you get.</li>
+    </ul>
+
+    <h2>Why Radar Shows Rain That Never Reaches You</h2>
+    <p>Everyone has stood under a green patch on the map and stayed dry. There are two usual explanations.</p>
+    <p>The first is <strong>virga</strong>, which the NWS defines as streaks or wisps of precipitation falling from a cloud but evaporating before reaching the ground. The radar is right that something is falling. It simply does not survive the dry air below.</p>
+    <p>The second is geometry. The beam is tilted slightly upwards and the Earth curves away beneath it, so the farther you are from the radar, the higher it is looking. The Royal Meteorological Society puts the beam at about 1.5 km above the ground at a distance of 100 km. NOAA gives an example of a storm 98 miles from a radar, where the beam was about 11,600 feet up and nearly two miles wide. What the radar sees at that height may be quite different from what lands on your street.</p>
+    <p>The same geometry causes the opposite surprise: rain that the map does not show. The beam can pass over the top of shallow rain, and the Royal Meteorological Society notes that drizzle from low cloud can be missed unless it is falling close to the radar.</p>
+
+    <h2>Echoes That Are Not Weather</h2>
+    <p>Radar reflects off anything, and some of what appears on a map is not precipitation.</p>
+    <ul>
+      <li><strong>Ground clutter.</strong> Echoes from hills, buildings and trees near the radar. NOAA calls it the easiest false echo to recognise, because it does not move, has no structure like real precipitation and is usually close to the radar.</li>
+      <li><strong>Bent beams.</strong> When a temperature inversion sits near the ground, the beam can bend downwards and strike the surface, and the ground shows up as phantom rain. Meteorologists call this anomalous propagation.</li>
+      <li><strong>Birds, insects and wind farms.</strong> The NWS describes rings of birds leaving their roosts at sunrise, and wind turbines that both block the beam and appear as clutter.</li>
+      <li><strong>Blocked beams.</strong> A hill, tree or building in the way hides what is behind it. The Royal Meteorological Society calls this occultation.</li>
+    </ul>
+    <p>Weather services filter much of this before you see it. The national mosaic published by the NWS, for instance, is described as having ground clutter and non-precipitation echoes removed. If a patch of colour sits perfectly still while everything around it moves, be suspicious.</p>
+
+    <h2>Radar Gaps</h2>
+    <p>Coverage is not even. NOAA notes that the beam spreads by about 1,000 feet for every 10 miles it travels, so detail blurs with distance. Hills and mountains block the low-level view, a radar may be offline for maintenance, and coverage differs from country to country. A blended map can hide all of this behind a smooth picture. A clear map means &ldquo;nothing detected&rdquo;, which is not always the same as &ldquo;nothing there&rdquo;.</p>
+
+    <h2>Nowcast or Forecast?</h2>
+    <p>Many apps let you slide the radar into the future. Those frames are not observations. They are a nowcast, which the NWS defines as a short-term weather forecast, generally out to six hours or less. In its simplest form, a radar nowcast takes the recent motion of the echoes and carries it forward.</p>
+    <p>The Met Office calls radar a crucial input to short-range forecasts of precipitation, and also points out the limit: the most intense rainfall is often highly localised, and it is not currently possible to forecast the exact location where such events will begin. A nowcast is therefore strongest for rain that already exists and is moving steadily, and weakest for showers that have not formed yet.</p>
+    <table>
+      <thead>
+        <tr><th></th><th>Radar nowcast</th><th>Model forecast</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Based on</td><td>What radar sees now, moved forward</td><td>A simulation of the whole atmosphere</td></tr>
+        <tr><td>Best for</td><td>The next hour or two</td><td>Later today and the days ahead</td></tr>
+        <tr><td>Answers</td><td>&ldquo;When does this rain reach me?&rdquo;</td><td>&ldquo;Will there be rain on Saturday?&rdquo;</td></tr>
+        <tr><td>Weak spot</td><td>Rain that forms or dies after the last scan</td><td>Exact timing and placement of showers</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <strong>Radar with the timing worked out:</strong> our weather app, <a href="/apps/cloudmesh/">Cloudmesh</a>, has a live radar layer that follows the city you are looking at, with a precipitation overlay you can switch on and off. It also does the arithmetic from this article for you: it tells you when rain is expected to start and stop at your location and can send a notification before it begins. Its forecast blends radar, observation networks and several forecast models, and a confidence ribbon shows when the models agree and when they do not. Cloudmesh is for iPhone, iPad, Mac and Apple Watch, with no account and no ads. There is a free version and a 7-day trial of everything, then a one-time purchase for Premium, which adds a chart of the next hour of rain. It is not an emergency warning service.
+    </div>
+
+    <h2>A One-Minute Radar Routine</h2>
+    <ol>
+      <li><strong>Check the time stamp.</strong> A frame that is 15 minutes old is 15 minutes behind the rain.</li>
+      <li><strong>Play the loop</strong> and pick out the direction and speed of the nearest rain.</li>
+      <li><strong>Look upwind</strong>, the way the rain is coming from. That is your next hour.</li>
+      <li><strong>Read the colours with the season in mind:</strong> pale can be snow, and very bright can be hail.</li>
+      <li><strong>Distrust anything that does not move.</strong></li>
+      <li><strong>Use future frames for the next hour or two</strong>, and a forecast for anything later.</li>
+    </ol>
+    <p>One caution to finish. Radar is for deciding when to walk the dog. In severe weather, follow the official warnings from your national weather service rather than your own reading of a map.</p>
+
+    <h2>Related Articles</h2>
+    <ul class="related-posts">
+      <li><a href="/blog/how-community-weather-networks-work.html">How Community Weather Mesh Networks Give You Hyperlocal Forecasts</a></li>
+      <li><a href="/blog/best-uk-weather-apps-2026.html">Best Weather Apps for the UK in 2026: Rain, Radar and Warnings Compared</a></li>
+      <li><a href="/blog/why-weather-apps-cost-so-much.html">Why Does a Weather App Cost More Than It Used To?</a></li>
+    </ul>
+
+    <div class="blog-footer-cta">
+      <h3>Live radar and rain timing for where you are</h3>
+      <p>Cloudmesh shows live radar for your city and tells you when rain is expected to start and stop at your location, with alerts before it begins. No account, no ads. For iPhone, iPad, Mac and Apple Watch.</p>
+      <a href="/apps/cloudmesh/" class="btn btn-primary">See Cloudmesh</a>
+    </div>
+    <footer>
+      <p>© 2026 Blue Flame Games · <a href="../">BFG Home</a> · <a href="../#blog">More Articles</a> · <a href="../privacy.html">Privacy</a></p>
+    </footer>
+  </div>
+  <script src="../theme.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/reldate.js" defer></script>
+  <script src="/lang.js?v=2"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5c7f15af9564700b8a8c17a70a81016"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

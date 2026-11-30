@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; upgrade-insecure-requests; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
+  <title>雨雲レーダーの見方：色とdBZの意味、そしてレーダーに見えないもの — BFG</title>
+  <meta name="description" content="気象レーダーをやさしく解説。色とdBZの意味、雨・雪・ひょうの見分けが難しい理由、動画（ループ）の読み方、降っていないのに雨が表示される理由、ナウキャストと予報の違いをまとめました。">
+  <meta name="keywords" content="雨雲レーダー, 気象レーダー 見方, 雨雲レーダー 色 意味, dBZ とは, レーダー反射強度, 尾流雲 virga, グランドクラッター, ナウキャスト 予報 違い, 雨雲レーダー アプリ, ライブレーダー">
+  <meta property="og:title" content="雨雲レーダーの見方：色とdBZの意味、そしてレーダーに見えないもの">
+  <meta property="og:description" content="レーダーの色とdBZの意味、ループで動きを読む方法、届かない雨が映る理由、レーダーの死角、そしてナウキャストと予報の違い。">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="雨雲レーダーの見方：色とdBZの意味、そしてレーダーに見えないもの">
+  <meta name="twitter:description" content="レーダーの色とdBZの意味、ループで動きを読む方法、届かない雨が映る理由、レーダーの死角、そしてナウキャストと予報の違い。">
+  <meta name="twitter:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta property="og:url" content="https://bfgapps.co/ja/blog/how-to-read-weather-radar.html">
+  <link rel="canonical" href="https://bfgapps.co/ja/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="en" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="de" href="https://bfgapps.co/de/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="es" href="https://bfgapps.co/es/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="fr" href="https://bfgapps.co/fr/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="ja" href="https://bfgapps.co/ja/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="x-default" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "雨雲レーダーの見方：色とdBZの意味、そしてレーダーに見えないもの",
+    "description": "レーダーの色とdBZの意味、ループで動きを読む方法、届かない雨が映る理由、レーダーの死角、そしてナウキャストと予報の違い。",
+    "author": {
+      "@type": "Person",
+      "name": "Daniel Hart",
+      "url": "https://bfgapps.co/authors/daniel-hart/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://bfgapps.co/#organization",
+      "name": "Blue Flame Games",
+      "alternateName": "BFG",
+      "url": "https://bfgapps.co/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bfgapps.co/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "blueflamegames@proton.me",
+      "sameAs": [
+        "https://apps.apple.com/developer/blue-flame-games/id523824138"
+      ]
+    },
+    "image": "https://bfgapps.co/assets/cloudmesh-hero.png",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "ja-JP",
+    "url": "https://bfgapps.co/ja/blog/how-to-read-weather-radar.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://bfgapps.co/ja/blog/how-to-read-weather-radar.html"
+    },
+    "mentions": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Cloudmesh",
+        "url": "https://bfgapps.co/ja/apps/cloudmesh/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'DM Sans',sans-serif;background:var(--bg,#f4efe9);color:var(--text,#2d2a26);line-height:1.75;padding-top:64px;-webkit-font-smoothing:antialiased}h1,h2{font-family:'DM Serif Display',Georgia,serif}h1{font-size:42px;font-weight:400;letter-spacing:-.5px;margin-bottom:16px;line-height:1.15}.container{max-width:720px;margin:0 auto;padding:0 28px}.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}.site-nav .nav-inner{max-width:1080px;margin:0 auto;width:100%;height:100%;padding:0 32px;display:flex;align-items:center;justify-content:space-between}.nav-brand{font-family:'DM Serif Display',Georgia,serif;font-size:22px;text-decoration:none}.site-nav .nav-links{display:flex;gap:32px;align-items:center}.site-nav .nav-links>a,.nav-dropdown>a{font-size:14px;font-weight:500;text-decoration:none}.nav-dropdown{position:relative}.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 10px);left:-20px;border-radius:16px;padding:12px 0;min-width:230px;max-height:calc(100vh - 96px);overflow-y:auto}.nav-dropdown.open .nav-dropdown-menu{display:block}.nav-dropdown-menu a{display:block;padding:10px 24px;font-size:14px}.nav-dropdown-menu .menu-label{padding:10px 24px 6px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.nav-hamburger{display:none;background:none;border:none;font-size:22px;padding:6px;cursor:pointer}.theme-toggle{position:fixed;top:76px;right:20px;z-index:100;padding:6px 12px;font-size:12px;font-weight:600;border-radius:8px;font-family:'DM Sans',sans-serif;letter-spacing:.02em;cursor:pointer}@media(max-width:700px){.nav-hamburger{display:block}.site-nav .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px 0;max-height:calc(100vh - 64px);overflow-y:auto}.site-nav .nav-links.open{display:flex}.nav-dropdown-menu{position:static;display:none;border:none;border-radius:0;box-shadow:none;margin:0;padding-left:20px}.nav-dropdown.open .nav-dropdown-menu{display:block}h1{font-size:30px}.theme-toggle{top:72px;right:12px}}@media(min-width:701px){.nav-hamburger{display:none!important}}</style>
+  <link rel="preload" href="../../style.css" as="style">
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/theme-vars.css">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"BFG","item":"https://bfgapps.co/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://bfgapps.co/ja/#blog"},{"@type":"ListItem","position":3,"name":"雨雲レーダーの見方：色とdBZの意味、そしてレーダーに見えないもの","item":"https://bfgapps.co/ja/blog/how-to-read-weather-radar.html"}]}
+  </script>
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/ja/" class="nav-brand">BFG</a>
+      <button class="nav-hamburger" aria-label="メニュー">&#9776;</button>
+      <div class="nav-links">
+        <div class="nav-dropdown">
+          <a href="/ja/#apps">アプリ</a>
+          <div class="nav-dropdown-menu">
+            <div class="menu-label">リリース済み</div>
+            <a href="/apps/keystrike/">Keystrike</a>
+            <a href="/apps/cloudmesh/">Cloudmesh</a>
+            <a href="/apps/bellgrave/">Bellgrave</a>
+            <a href="/apps/minua/">Minua</a>
+            <a href="/apps/cognithix/">Cognithix</a>
+            <a href="/apps/pacegrid/">PaceGrid</a>
+            <a href="/apps/arithmetix/">Arithmetix</a>
+            <a href="/apps/photoflight/">PhotoFlight</a>
+            <a href="/apps/cyla/">Ondi</a>
+            <a href="/apps/sparks-studios/">Doodlebee</a>
+            <a href="/apps/penlicence/">Inkla</a>
+            <a href="/apps/mergebash/">Merge Bash</a>
+            <a href="/apps/cardbash/">Card Bash</a>
+            <a href="/apps/custoda/">Custoda</a>
+            <a href="/apps/farewars/">Fare Wars</a>
+          </div>
+        </div>
+        <a href="/ja/#blog">ブログ</a>
+        <a href="/ja/about/">概要</a>
+        <a href="mailto:blueflamegames@proton.me">お問い合わせ</a>
+        <div class="nav-dropdown lang-dropdown">
+          <a href="#" aria-haspopup="true" aria-expanded="false" aria-label="言語">JA</a>
+          <div class="nav-dropdown-menu">
+            <a href="/" data-lang="en">English</a>
+            <a href="/de/" data-lang="de">Deutsch</a>
+            <a href="/es/" data-lang="es">Español</a>
+            <a href="/fr/" data-lang="fr">Français</a>
+            <a href="/ja/" data-lang="ja">日本語</a>
+            <a href="/zh-CN/" data-lang="zh-CN">简体中文</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <button class="theme-toggle" aria-label="テーマ切替"></button>
+  <div class="container">
+    <nav class="blog-breadcrumb"><a href="/ja/">BFG</a><span class="sep">/</span><a href="/ja/#blog">ブログ</a><span class="sep">/</span><span class="tag tag-weather">天気</span></nav>
+    <div class="blog-article-header">
+      <h1>雨雲レーダーの見方：色とdBZの意味、そしてレーダーに見えないもの</h1>
+      <p class="meta"><time class="rel-date" datetime="2026-11-30" data-kind="published">2026年11月30日に公開</time> · 読了8分 · 天気</p>
+    </div>
+
+    <p>レーダーの地図は、天気アプリの中でいちばん正直なものに見えます。予報も意見も入っておらず、いま雨が降っている場所を色のかたまりで示しているだけだからです。それはおおむね正しく、だからこそレーダーはこの先1時間について最良の道具です。ただし、レーダーには死角があり、ときには人をだますこともあります。それを知っているかどうかが、地図を眺めるだけの人と読める人の違いです。</p>
+    <p>この記事では、色が何を意味するのか、雨がどこへ向かうかをどう判断するか、届かない雨が地図に映るのはなぜか、そしてレーダーにはそもそも何が見えないのかを説明します。説明は、米国国立気象局（NWS）と米国海洋大気庁（NOAA）、英国気象庁（Met Office）、英国王立気象学会（Royal Meteorological Society）の資料に基づいています。</p>
+
+    <h2>レーダーが実際に測っているもの</h2>
+    <p>気象レーダーは、短い電波のパルスを発射し、跳ね返ってくるものを受信します。NWSの説明によると、パルスが雨粒、雪片、ひょう、昆虫、鳥などの物体に当たると、エネルギーはあらゆる方向に散乱し、そのごく一部がレーダーに戻ってきます。コンピューターは、そのエコーの強さと戻ってくるまでの時間から、対象がどこにあり、どれだけのエネルギーを反射したかを計算します。</p>
+    <p>ここから2つのことが導かれ、この記事の内容のほとんどはそこから来ています。レーダーが測っているのは地上の雨ではなく、上空のどこかからのエコーです。そして、何に当たったのかはわからず、どれだけ強く反射したかしかわかりません。</p>
+    <p>アプリの地図が1台のレーダーだけでできていることはまれで、ふつうは観測網をつなぎ合わせた合成図です。英国王立気象学会は、ブリテン諸島をカバーする観測網を、英国に15台、アイルランドに2台、ジャージー島に1台のレーダーと説明しており、それぞれが5分ごとに一連の走査を終えます。</p>
+
+    <h2>色の意味：反射強度とdBZ</h2>
+    <p>地図に描かれている量は反射強度（レーダー反射因子）と呼ばれ、単位はdBZです。NOAAの説明では、元の数値は、ごく小さな水滴の0.001から、激しい雷雨の中のひょうの36,000,000まで、とてつもなく広い範囲に及びます。そこでレーダーは、これをおよそ−35から+85 dBZの対数目盛に圧縮します。音のデシベルと同じで、dBZの小さな一歩は、実際の空では大きな一歩です。</p>
+    <p>NOAAは次のような一般的な目安を示しています。おおよその雨量は、NOAAの換算表によるものです。</p>
+    <table>
+      <thead>
+        <tr><th>反射強度</th><th>ふつう意味するもの</th><th>おおよその雨量</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>20 dBZ未満</td><td>ごく弱い降水、霧雨や雪、またはノイズ</td><td>ごくわずか、またはなし</td></tr>
+        <tr><td>20〜40 dBZ</td><td>弱い降水</td><td>30 dBZで1時間に約3 mm</td></tr>
+        <tr><td>40〜50 dBZ</td><td>並の強さの降水</td><td>40 dBZで1時間に約12 mm</td></tr>
+        <tr><td>50〜65 dBZ</td><td>強い降水、またはひょうが混じる</td><td>50 dBZで1時間に約47 mm</td></tr>
+        <tr><td>65 dBZ超</td><td>水に覆われたひょうを含む、極めて強い降水</td><td>雨量としては当てにならない</td></tr>
+      </tbody>
+    </table>
+    <p>多くのアプリは、弱い側を青や緑、中間を黄色やオレンジ、強い側を赤や紫で塗りますが、共通の配色があるわけではありません。あるアプリの黄色が別のアプリの緑ということもあるので、使っているアプリの凡例を確認してください。</p>
+    <p>雨量はあくまで目安と考えてください。NOAAが強調しているとおり、レーダーが測っているのは雨の強さそのものではなく、戻ってきた電力だけです。そしてその電力は、雨粒の大きさに大きく左右されます。NOAA自身の例では、3 mmの大きな雨粒1個が返す電力は1 mmの雨粒729個と同じですが、雨の量としては小さな729個のほうが22倍になります。NOAAによると、2021年にハリケーン「アイダ」がルイジアナ州に10〜15インチ（約250〜380 mm）の雨を降らせたとき、レーダーに映っていたのは主に35〜45 dBZだったのもそのためです。熱帯の雨はたくさんの小さな雨粒でできています。控えめな色が、控えめな雨とは限りません。</p>
+
+    <h2>雨か、雪か、ひょうか：見分けが難しい理由</h2>
+    <p>反射強度だけでは、何が降っているのかはわかりません。</p>
+    <ul>
+      <li><strong>ひょうは猛烈な雨のように見える。</strong>NOAAの国立シビアストーム研究所によると、ひょうはふつう、極めて強い雨のように見える信号を返します。夏の雷雲の非常に高い値は手がかりであって、測定結果ではありません。</li>
+      <li><strong>雪は弱く見える。</strong>NOAAの目安の表では、雪はもっとも弱いエコーの部類に入っています。冬の淡い色が、穏やかな天気を意味するとは限りません。</li>
+      <li><strong>とけかけた雪は強く見えすぎる。</strong>雪がとけて雨に変わる層では、雪片が水に覆われ、はるかに多くのエネルギーを反射します。NWSはこれをブライトバンドと呼び、地表に届く降水より多く降っているように解釈されるおそれがあると注意しています。英国王立気象学会も、雨と雪が混じる場面について同じ注意をしています。</li>
+    </ul>
+    <p>最近のレーダーは、2つの向きのパルスを送る二重偏波という方式でこの問題を補っています。当たったものの大きさや形について手がかりが得られるからです。NOAAによると、これによって強い雨の検出が向上し、大きなひょうの検出にも役立ち、雨から雪への変わり目がずっと見つけやすくなります。つまり、アプリが雪を別の色で描いている場合、それはアルゴリズムによる分類です。観測ではなく推定です。</p>
+
+    <h2>動きを読む：ループを使う</h2>
+    <p>1枚のレーダー画像は、降水がどこにあるかを教えてくれます。ループは、それがどこへ向かっているかを教えてくれます。行動に移せるのはこちらです。</p>
+    <ul>
+      <li><strong>まず方向を見つける。</strong>過去1時間を再生し、はっきりした縁やセルを1つ追いかけます。雨は、あなたのいる場所で風が吹いている方向に動くとは限りません。</li>
+      <li><strong>速さを見積もる。</strong>ループの中でその縁がどれだけ動いたかを見て、次にあなたとの距離を測ります。それがおおよその到達時刻になります。</li>
+      <li><strong>発達と衰弱に注意する。</strong>にわか雨は、地図の上を滑っていく固い物体ではありません。発生しては消え、ときにはあっという間です。主な雨域の前方に何もないところからセルが現れているなら、猶予は速さから見積もるより早くなくなります。</li>
+      <li><strong>形を見る。</strong>幅が広く均一な帯は、しばらく続く一様な雨をもたらすことが多いものです。散らばった濃い色のセルは、晴れ間をはさんだ短く強い雨を意味し、どちらに当たるかは運しだいです。</li>
+    </ul>
+
+    <h2>届かない雨がレーダーに映る理由</h2>
+    <p>地図の緑色の下に立っているのに濡れなかった、という経験は誰にでもあるでしょう。よくある説明は2つです。</p>
+    <p>1つ目は<strong>尾流雲（virga）</strong>です。NWSはこれを、雲から落ちてくるものの地面に届く前に蒸発してしまう、筋状の降水と定義しています。何かが降っているという点で、レーダーは正しいのです。ただ、下の乾いた空気を通り抜けられないだけです。</p>
+    <p>2つ目は幾何学的な理由です。ビームはわずかに上向きで、その下で地球は丸く遠ざかっていきます。そのため、レーダーから遠いほど、高いところを見ていることになります。英国王立気象学会によると、100 km離れた地点でビームは地上およそ1.5 kmの高さにあります。NOAAは、レーダーから98マイル（約158 km）離れた雷雲の例を挙げており、そこではビームの高さが約11,600フィート（約3.5 km）、幅が2マイル近く（約3 km）ありました。その高さでレーダーが見ているものは、あなたの家の前に降ってくるものとはかなり違うかもしれません。</p>
+    <p>同じ理由で、逆の驚きも起こります。地図に映らない雨です。ビームは背の低い雨雲の上を通り過ぎてしまうことがあり、英国王立気象学会は、低い雲からの霧雨はレーダーの近くで降っていなければ見逃されることがあると指摘しています。</p>
+
+    <h2>天気ではないエコー</h2>
+    <p>電波は何にでも反射するので、地図に映るものの一部は降水ではありません。</p>
+    <ul>
+      <li><strong>グランドクラッター（地形エコー）。</strong>レーダー近くの丘、建物、木からのエコーです。NOAAは、動かず、本物の降水のような構造がなく、たいていレーダーの近くにあるため、もっとも見分けやすい偽のエコーだとしています。</li>
+      <li><strong>曲がったビーム。</strong>地表近くに気温の逆転層があると、ビームが下向きに曲がって地表に当たり、地面が幻の雨として映ることがあります。気象学ではこれを異常伝搬と呼びます。</li>
+      <li><strong>鳥、昆虫、風力発電所。</strong>NWSは、日の出どきにねぐらから飛び立つ鳥が作る輪や、ビームを遮ると同時にノイズとしても映る風車を紹介しています。</li>
+      <li><strong>遮られたビーム。</strong>途中に丘や木、建物があると、その向こう側が隠れてしまいます。英国王立気象学会はこれを「オカルテーション（遮蔽）」と呼んでいます。</li>
+    </ul>
+    <p>気象機関は、こうしたものの多くを、あなたの目に触れる前に取り除いています。たとえばNWSが公開している全国合成図は、グランドクラッターや降水以外のエコーを除去したものと説明されています。まわりがすべて動いているのに色のかたまりがまったく動かないときは、疑ってかかりましょう。</p>
+
+    <h2>レーダーの空白域</h2>
+    <p>カバー範囲は均一ではありません。NOAAによると、ビームは10マイル（約16 km）進むごとに約1,000フィート（約300 m）広がるため、遠くなるほど細部がぼやけます。丘や山は低い層の視界を遮り、レーダーが保守のために止まっていることもあり、整備状況は国によって異なります。合成された地図は、こうした事情をなめらかな絵の裏に隠してしまうことがあります。何も映っていない地図は「何も検出されなかった」という意味で、それが「何もない」と同じとは限りません。</p>
+
+    <h2>ナウキャストか、予報か</h2>
+    <p>多くのアプリでは、レーダーを未来の時刻へスライドできます。その画像は観測ではありません。ナウキャストです。NWSはナウキャストを、おおむね6時間以内を対象とする短時間の天気予報と定義しています。もっとも単純な形のレーダー・ナウキャストは、エコーの直近の動きをそのまま先へ延ばしたものです。</p>
+    <p>英国気象庁は、レーダーを降水の短時間予報に欠かせない入力データと位置づける一方で、その限界も指摘しています。もっとも激しい雨は非常に局地的であることが多く、そうした雨がどこで発生するかを正確に予報することは現時点ではできない、というのです。したがってナウキャストは、すでに存在して一定の速さで動いている雨にはもっとも強く、まだ発生していないにわか雨にはもっとも弱くなります。</p>
+    <table>
+      <thead>
+        <tr><th></th><th>レーダー・ナウキャスト</th><th>数値モデルによる予報</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>もとになるもの</td><td>いまレーダーに見えているものを先へ動かしたもの</td><td>大気全体のシミュレーション</td></tr>
+        <tr><td>得意な範囲</td><td>この先1〜2時間</td><td>今日のこのあとと数日先</td></tr>
+        <tr><td>答えてくれる問い</td><td>「この雨はいつここに来る？」</td><td>「土曜日は雨？」</td></tr>
+        <tr><td>弱点</td><td>最後の走査のあとに発生したり消えたりする雨</td><td>にわか雨の正確な時刻と場所</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <strong>到達時刻の計算まで済ませてくれるレーダー：</strong>私たちの天気アプリ<a href="/ja/apps/cloudmesh/">Cloudmesh</a>には、表示している都市に追従するライブレーダーのレイヤーがあり、降水の重ね合わせ表示はオン・オフを切り替えられます。この記事で説明した計算も代わりに行います。あなたのいる場所で雨がいつ降り始め、いつやむ見込みかを知らせ、降り始める前に通知を送ることもできます。予報はレーダー、観測網、複数の予報モデルを組み合わせたもので、モデルどうしが一致しているときと食い違っているときを信頼度のリボンで示します。CloudmeshはiPhone、iPad、Mac、Apple Watchに対応し、アカウントも広告もありません。無料版があり、7日間はすべての機能を試せ、その後は買い切りのプレミアムで、この先1時間の雨量グラフなどが加わります。緊急時の警報サービスではありません。
+    </div>
+
+    <h2>1分でできるレーダーの見方</h2>
+    <ol>
+      <li><strong>時刻表示を確認する。</strong>15分前の画像は、雨より15分遅れています。</li>
+      <li><strong>ループを再生し、</strong>いちばん近い雨の方向と速さをつかむ。</li>
+      <li><strong>雨がやって来る方向を見る。</strong>それがあなたのこの先1時間です。</li>
+      <li><strong>季節を頭に置いて色を読む。</strong>淡い色は雪かもしれず、非常に濃い色はひょうかもしれません。</li>
+      <li><strong>動かないものは疑う。</strong></li>
+      <li><strong>未来の画像はこの先1〜2時間に使い、</strong>それより先は予報を使う。</li>
+    </ol>
+    <p>最後にひとつ注意を。レーダーは、犬の散歩にいつ出るかを決めるためのものです。荒れた天気のときは、自分の地図の読みではなく、気象庁など公的機関が出す警報や注意報に従ってください。</p>
+
+    <h2>関連記事</h2>
+    <ul class="related-posts">
+      <li><a href="/ja/blog/how-community-weather-networks-work.html">コミュニティ気象メッシュネットワークが超ローカル予報を届ける仕組み</a></li>
+      <li><a href="/ja/blog/best-uk-weather-apps-2026.html">2026年版 イギリスで使えるおすすめ天気アプリ比較：雨・レーダー・警報</a></li>
+      <li><a href="/ja/blog/why-weather-apps-cost-so-much.html">天気アプリはなぜこんなに高くなったのか？</a></li>
+    </ul>
+
+    <div class="blog-footer-cta">
+      <h3>いまいる場所のライブレーダーと雨の時刻</h3>
+      <p>Cloudmeshは、あなたの街のライブレーダーを表示し、いまいる場所で雨がいつ降り始め、いつやむ見込みかを知らせます。降り始める前の通知にも対応。アカウントなし、広告なし。iPhone、iPad、Mac、Apple Watch対応。</p>
+      <a href="/ja/apps/cloudmesh/" class="btn btn-primary">Cloudmeshを見る</a>
+    </div>
+    <footer>
+      <p>&copy; 2026 Blue Flame Games &middot; <a href="../../">BFG ホーム</a> &middot; <a href="../../#blog">その他の記事</a> &middot; <a href="../../privacy.html">プライバシー</a></p>
+    </footer>
+  </div>
+  <script src="../../theme.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/reldate.js" defer></script>
+  <script src="/lang.js?v=2"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5c7f15af9564700b8a8c17a70a81016"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

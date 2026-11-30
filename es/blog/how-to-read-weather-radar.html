@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; upgrade-insecure-requests; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
+  <title>Cómo leer un mapa de radar meteorológico: colores, dBZ y lo que el radar no ve — BFG</title>
+  <meta name="description" content="Guía en lenguaje llano sobre el radar meteorológico: qué significan los colores y los dBZ, por qué cuesta distinguir lluvia, nieve y granizo, cómo leer una animación, por qué el radar muestra lluvia que nunca llega y en qué se diferencia un nowcast de un pronóstico.">
+  <meta name="keywords" content="radar meteorológico, radar de lluvia, cómo leer el radar meteorológico, colores del radar, qué es dBZ, reflectividad radar, virga, ecos de tierra, nowcast y pronóstico, app radar en vivo">
+  <meta property="og:title" content="Cómo leer un mapa de radar meteorológico: colores, dBZ y lo que el radar no ve">
+  <meta property="og:description" content="Qué significan los colores del radar y los dBZ, cómo leer el movimiento en una animación, por qué el radar muestra lluvia que no llega, dónde están sus puntos ciegos y en qué se diferencia un nowcast de un pronóstico.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo leer un mapa de radar meteorológico: colores, dBZ y lo que el radar no ve">
+  <meta name="twitter:description" content="Qué significan los colores del radar y los dBZ, cómo leer el movimiento en una animación, por qué el radar muestra lluvia que no llega, dónde están sus puntos ciegos y en qué se diferencia un nowcast de un pronóstico.">
+  <meta name="twitter:image" content="https://bfgapps.co/assets/cloudmesh-hero.png">
+  <meta property="og:url" content="https://bfgapps.co/es/blog/how-to-read-weather-radar.html">
+  <link rel="canonical" href="https://bfgapps.co/es/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="en" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="de" href="https://bfgapps.co/de/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="es" href="https://bfgapps.co/es/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="fr" href="https://bfgapps.co/fr/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="ja" href="https://bfgapps.co/ja/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://bfgapps.co/zh-CN/blog/how-to-read-weather-radar.html">
+  <link rel="alternate" hreflang="x-default" href="https://bfgapps.co/blog/how-to-read-weather-radar.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cómo leer un mapa de radar meteorológico: colores, dBZ y lo que el radar no ve",
+    "description": "Qué significan los colores del radar y los dBZ, cómo leer el movimiento en una animación, por qué el radar muestra lluvia que no llega, dónde están sus puntos ciegos y en qué se diferencia un nowcast de un pronóstico.",
+    "author": {
+      "@type": "Person",
+      "name": "Daniel Hart",
+      "url": "https://bfgapps.co/authors/daniel-hart/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://bfgapps.co/#organization",
+      "name": "Blue Flame Games",
+      "alternateName": "BFG",
+      "url": "https://bfgapps.co/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bfgapps.co/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "blueflamegames@proton.me",
+      "sameAs": [
+        "https://apps.apple.com/developer/blue-flame-games/id523824138"
+      ]
+    },
+    "image": "https://bfgapps.co/assets/cloudmesh-hero.png",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "es-ES",
+    "url": "https://bfgapps.co/es/blog/how-to-read-weather-radar.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://bfgapps.co/es/blog/how-to-read-weather-radar.html"
+    },
+    "mentions": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Cloudmesh",
+        "url": "https://bfgapps.co/es/apps/cloudmesh/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'DM Sans',sans-serif;background:var(--bg,#f4efe9);color:var(--text,#2d2a26);line-height:1.75;padding-top:64px;-webkit-font-smoothing:antialiased}h1,h2{font-family:'DM Serif Display',Georgia,serif}h1{font-size:42px;font-weight:400;letter-spacing:-.5px;margin-bottom:16px;line-height:1.15}.container{max-width:720px;margin:0 auto;padding:0 28px}.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}.site-nav .nav-inner{max-width:1080px;margin:0 auto;width:100%;height:100%;padding:0 32px;display:flex;align-items:center;justify-content:space-between}.nav-brand{font-family:'DM Serif Display',Georgia,serif;font-size:22px;text-decoration:none}.site-nav .nav-links{display:flex;gap:32px;align-items:center}.site-nav .nav-links>a,.nav-dropdown>a{font-size:14px;font-weight:500;text-decoration:none}.nav-dropdown{position:relative}.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 10px);left:-20px;border-radius:16px;padding:12px 0;min-width:230px;max-height:calc(100vh - 96px);overflow-y:auto}.nav-dropdown.open .nav-dropdown-menu{display:block}.nav-dropdown-menu a{display:block;padding:10px 24px;font-size:14px}.nav-dropdown-menu .menu-label{padding:10px 24px 6px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.nav-hamburger{display:none;background:none;border:none;font-size:22px;padding:6px;cursor:pointer}.theme-toggle{position:fixed;top:76px;right:20px;z-index:100;padding:6px 12px;font-size:12px;font-weight:600;border-radius:8px;font-family:'DM Sans',sans-serif;letter-spacing:.02em;cursor:pointer}@media(max-width:700px){.nav-hamburger{display:block}.site-nav .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px 0;max-height:calc(100vh - 64px);overflow-y:auto}.site-nav .nav-links.open{display:flex}.nav-dropdown-menu{position:static;display:none;border:none;border-radius:0;box-shadow:none;margin:0;padding-left:20px}.nav-dropdown.open .nav-dropdown-menu{display:block}h1{font-size:30px}.theme-toggle{top:72px;right:12px}}@media(min-width:701px){.nav-hamburger{display:none!important}}</style>
+  <link rel="preload" href="../../style.css" as="style">
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/theme-vars.css">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"BFG","item":"https://bfgapps.co/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://bfgapps.co/es/#blog"},{"@type":"ListItem","position":3,"name":"Cómo leer un mapa de radar meteorológico: colores, dBZ y lo que el radar no ve","item":"https://bfgapps.co/es/blog/how-to-read-weather-radar.html"}]}
+  </script>
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/es/" class="nav-brand">BFG</a>
+      <button class="nav-hamburger" aria-label="Menú">&#9776;</button>
+      <div class="nav-links">
+        <div class="nav-dropdown">
+          <a href="/es/#apps">Apps</a>
+          <div class="nav-dropdown-menu">
+            <div class="menu-label">Disponibles</div>
+            <a href="/apps/keystrike/">Keystrike</a>
+            <a href="/apps/cloudmesh/">Cloudmesh</a>
+            <a href="/apps/bellgrave/">Bellgrave</a>
+            <a href="/apps/minua/">Minua</a>
+            <a href="/apps/cognithix/">Cognithix</a>
+            <a href="/apps/pacegrid/">PaceGrid</a>
+            <a href="/apps/arithmetix/">Arithmetix</a>
+            <a href="/apps/photoflight/">PhotoFlight</a>
+            <a href="/apps/cyla/">Ondi</a>
+            <a href="/apps/sparks-studios/">Doodlebee</a>
+            <a href="/apps/penlicence/">Inkla</a>
+            <a href="/apps/mergebash/">Merge Bash</a>
+            <a href="/apps/cardbash/">Card Bash</a>
+            <a href="/apps/custoda/">Custoda</a>
+            <a href="/apps/farewars/">Fare Wars</a>
+          </div>
+        </div>
+        <a href="/es/#blog">Blog</a>
+        <a href="/about/">Acerca de</a>
+        <a href="mailto:blueflamegames@proton.me">Contacto</a>
+        <div class="nav-dropdown lang-dropdown">
+          <a href="#" aria-haspopup="true" aria-expanded="false" aria-label="Idioma">ES</a>
+          <div class="nav-dropdown-menu">
+            <a href="/" data-lang="en">English</a>
+            <a href="/de/" data-lang="de">Deutsch</a>
+            <a href="/es/" data-lang="es">Español</a>
+            <a href="/fr/" data-lang="fr">Français</a>
+            <a href="/ja/" data-lang="ja">日本語</a>
+            <a href="/zh-CN/" data-lang="zh-CN">简体中文</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <button class="theme-toggle" aria-label="Cambiar tema"></button>
+  <div class="container">
+    <nav class="blog-breadcrumb"><a href="/es/">BFG</a><span class="sep">/</span><a href="/es/#blog">Blog</a><span class="sep">/</span><span class="tag tag-weather">Tiempo</span></nav>
+    <div class="blog-article-header">
+      <h1>Cómo leer un mapa de radar meteorológico: colores, dBZ y lo que el radar no ve</h1>
+      <p class="meta"><time class="rel-date" datetime="2026-11-30" data-kind="published">Publicado el 30 de noviembre de 2026</time> · 8 min de lectura · Tiempo</p>
+    </div>
+
+    <p>Un mapa de radar parece lo más honesto que hay en una app del tiempo. No contiene pronóstico ni opinión, solo manchas de color que muestran dónde llueve ahora mismo. Es cierto en gran parte, y por eso el radar es la mejor herramienta que existe para la próxima hora. Pero tiene puntos ciegos y gasta alguna que otra broma, y conocerlos es la diferencia entre echar un vistazo a un mapa y saber leerlo.</p>
+    <p>Esta guía explica qué significan los colores, cómo calcular hacia dónde va la lluvia, por qué el mapa a veces muestra lluvia que nunca llega y qué es lo que el radar no puede ver en absoluto. Las explicaciones se apoyan en el Servicio Meteorológico Nacional de Estados Unidos (NWS) y la NOAA, en la Met Office británica y en la Royal Meteorological Society.</p>
+
+    <h2>Qué mide realmente un radar</h2>
+    <p>Un radar meteorológico emite pulsos cortos de energía de radio y escucha lo que rebota. El NWS explica que, cuando un pulso choca con un objeto, sea una gota de lluvia, un copo de nieve, una piedra de granizo, un insecto o un pájaro, la energía se dispersa en todas direcciones y una pequeña fracción vuelve al radar. A partir de la fuerza de ese eco y del tiempo que ha tardado en volver, un ordenador calcula dónde está el objetivo y cuánta energía ha reflejado.</p>
+    <p>De ahí se derivan dos consecuencias, y casi todo este artículo sale de ellas. El radar no mide la lluvia en el suelo; mide ecos procedentes de algún punto en el aire. Y no sabe contra qué ha chocado, solo con qué fuerza lo ha reflejado.</p>
+    <p>El mapa de tu app rara vez procede de un solo radar. Es un mosaico compuesto a partir de una red. La Royal Meteorological Society describe la red que cubre las islas británicas como 15 radares en el Reino Unido, dos en Irlanda y uno en Jersey, y cada uno completa una serie de barridos cada cinco minutos.</p>
+
+    <h2>Los colores: reflectividad y dBZ</h2>
+    <p>La magnitud que se dibuja en el mapa se llama reflectividad y su unidad es el dBZ. La NOAA explica que los valores brutos abarcan un rango enorme, desde 0,001 para gotitas diminutas hasta 36.000.000 para el granizo de una tormenta severa, de modo que el radar los comprime en una escala logarítmica que va aproximadamente de &minus;35 a +85 dBZ. Igual que con los decibelios del sonido, un pequeño paso en dBZ es un gran paso en lo que hay ahí fuera.</p>
+    <p>La NOAA da estas pautas generales, con intensidades de lluvia aproximadas tomadas de su tabla de conversión:</p>
+    <table>
+      <thead>
+        <tr><th>Reflectividad</th><th>Qué suele significar</th><th>Intensidad de lluvia aproximada</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Menos de 20 dBZ</td><td>Precipitación muy débil, llovizna o nieve, o ecos falsos</td><td>Trazas o nada</td></tr>
+        <tr><td>De 20 a 40 dBZ</td><td>Precipitación débil</td><td>Unos 3 mm por hora a 30 dBZ</td></tr>
+        <tr><td>De 40 a 50 dBZ</td><td>Precipitación moderada</td><td>Unos 12 mm por hora a 40 dBZ</td></tr>
+        <tr><td>De 50 a 65 dBZ</td><td>Precipitación fuerte o algo de granizo</td><td>Unos 47 mm por hora a 50 dBZ</td></tr>
+        <tr><td>Más de 65 dBZ</td><td>Precipitación extremadamente fuerte, incluido granizo recubierto de agua</td><td>No es una intensidad de lluvia fiable</td></tr>
+      </tbody>
+    </table>
+    <p>La mayoría de las apps pintan la parte baja en azules y verdes, la media en amarillos y naranjas y la alta en rojos y morados, pero no existe una paleta universal. Consulta la leyenda de la app que uses, porque el amarillo de una es el verde de otra.</p>
+    <p>Toma las intensidades como orientativas. La NOAA insiste en que el radar no mide directamente la intensidad de la lluvia, solo la potencia que regresa, y esa potencia depende mucho del tamaño de las gotas. Su propio ejemplo: una sola gota grande de 3 mm devuelve la misma potencia que 729 gotas de 1 mm, aunque las 729 gotas pequeñas suman 22 veces más lluvia. Por eso, señala la NOAA, el huracán Ida mostró sobre todo entre 35 y 45 dBZ sobre Luisiana en 2021 mientras dejaba entre 10 y 15 pulgadas de lluvia, es decir, entre unos 250 y 380 mm. La lluvia tropical está hecha de muchas gotas pequeñas. Un color discreto no siempre es una lluvia discreta.</p>
+
+    <h2>¿Lluvia, nieve o granizo? Por qué cuesta saberlo</h2>
+    <p>La reflectividad por sí sola no dice qué está cayendo.</p>
+    <ul>
+      <li><strong>El granizo parece lluvia extrema.</strong> El Laboratorio Nacional de Tormentas Severas de la NOAA dice que el granizo suele devolver una señal que parece lluvia extremadamente intensa. Los valores muy altos en una tormenta de verano son una pista, no una medición.</li>
+      <li><strong>La nieve parece débil.</strong> La tabla de pautas de la NOAA sitúa la nieve entre los ecos más débiles, así que los colores pálidos en invierno no siempre significan tiempo suave.</li>
+      <li><strong>La nieve que se funde parece demasiado fuerte.</strong> Donde la nieve se derrite y pasa a lluvia, los copos se recubren de agua y reflejan mucha más energía. El NWS llama al resultado banda brillante y advierte de que puede interpretarse como más precipitación de la que llega a la superficie. La Royal Meteorological Society hace la misma advertencia para los episodios de lluvia y nieve.</li>
+    </ul>
+    <p>Los radares modernos ayudan emitiendo pulsos en dos orientaciones, lo que se conoce como doble polarización y revela algo sobre el tamaño y la forma de aquello con lo que chocan. La NOAA dice que esto mejora la detección de lluvia intensa, puede ayudar a detectar granizo grande y hace mucho más fácil identificar el paso de lluvia a nieve. Así que, cuando una app dibuja la nieve en otro color, eso es la clasificación de un algoritmo: una estimación, no una observación.</p>
+
+    <h2>Leer el movimiento: usa la animación</h2>
+    <p>Una sola imagen de radar te dice dónde hay precipitación. Una animación te dice hacia dónde va, y esa es la parte con la que puedes hacer algo.</p>
+    <ul>
+      <li><strong>Primero, la dirección.</strong> Reproduce la última hora y sigue un borde o una célula bien definidos. La lluvia no siempre se mueve hacia donde sopla el viento en el lugar donde estás.</li>
+      <li><strong>Calcula la velocidad.</strong> Fíjate en cuánto ha avanzado ese borde en la animación y mide después la distancia que lo separa de ti. Esa es tu hora de llegada aproximada.</li>
+      <li><strong>Vigila si crece o se deshace.</strong> Los chubascos no son objetos sólidos que se deslizan por un mapa. Nacen y mueren, a veces deprisa. Si aparecen células de la nada por delante de la banda principal, tu margen se cerrará antes de lo que sugiere la velocidad.</li>
+      <li><strong>Mira la forma.</strong> Una banda ancha y uniforme suele traer lluvia continua durante un rato. Las células dispersas y de color intenso significan chaparrones cortos y fuertes con claros entre medias, y la suerte decide cuál te toca.</li>
+    </ul>
+
+    <h2>Por qué el radar muestra lluvia que nunca te llega</h2>
+    <p>Todo el mundo ha estado alguna vez bajo una mancha verde del mapa sin mojarse. Hay dos explicaciones habituales.</p>
+    <p>La primera es la <strong>virga</strong>, que el NWS define como bandas o jirones de precipitación que caen de una nube pero se evaporan antes de llegar al suelo. El radar acierta en que algo está cayendo. Sencillamente no sobrevive al aire seco que hay debajo.</p>
+    <p>La segunda es la geometría. El haz está ligeramente inclinado hacia arriba y la Tierra se curva por debajo, así que cuanto más lejos estás del radar, más alto está mirando. La Royal Meteorological Society sitúa el haz a unos 1,5 km sobre el suelo a 100 km de distancia. La NOAA pone el ejemplo de una tormenta a 98 millas (unos 158 km) de un radar, donde el haz estaba a unos 11.600 pies (unos 3,5 km) de altura y medía casi dos millas (unos 3 km) de ancho. Lo que el radar ve a esa altura puede ser bastante distinto de lo que cae en tu calle.</p>
+    <p>La misma geometría provoca la sorpresa contraria: lluvia que el mapa no muestra. El haz puede pasar por encima de una lluvia poco profunda, y la Royal Meteorological Society señala que la llovizna de nubes bajas puede pasar desapercibida si no cae cerca del radar.</p>
+
+    <h2>Ecos que no son tiempo</h2>
+    <p>El radar se refleja en cualquier cosa, y parte de lo que aparece en un mapa no es precipitación.</p>
+    <ul>
+      <li><strong>Ecos de tierra.</strong> Ecos de colinas, edificios y árboles cercanos al radar. La NOAA dice que es el eco falso más fácil de reconocer, porque no se mueve, no tiene una estructura parecida a la de la precipitación real y suele estar cerca del radar.</li>
+      <li><strong>Haces curvados.</strong> Cuando hay una inversión térmica cerca del suelo, el haz puede curvarse hacia abajo y chocar con la superficie, y el suelo aparece como lluvia fantasma. Los meteorólogos lo llaman propagación anómala.</li>
+      <li><strong>Aves, insectos y parques eólicos.</strong> El NWS describe anillos de aves que abandonan sus dormideros al amanecer, y aerogeneradores que bloquean el haz y además aparecen como ecos falsos.</li>
+      <li><strong>Haces bloqueados.</strong> Una colina, un árbol o un edificio en medio oculta lo que hay detrás. La Royal Meteorological Society lo llama ocultación.</li>
+    </ul>
+    <p>Los servicios meteorológicos filtran gran parte de esto antes de que lo veas. El mosaico nacional que publica el NWS, por ejemplo, se describe como libre de ecos de tierra y de ecos que no son precipitación. Si una mancha de color se queda completamente quieta mientras todo lo demás se mueve, desconfía.</p>
+
+    <h2>Huecos de cobertura</h2>
+    <p>La cobertura no es uniforme. La NOAA señala que el haz se ensancha unos 1.000 pies (unos 300 m) por cada 10 millas (unos 16 km) que recorre, de modo que el detalle se difumina con la distancia. Las colinas y las montañas bloquean la visión a baja altura, un radar puede estar fuera de servicio por mantenimiento y la cobertura varía de un país a otro. Un mapa combinado puede esconder todo esto tras una imagen suave. Un mapa despejado significa «no se ha detectado nada», que no siempre es lo mismo que «no hay nada».</p>
+
+    <h2>¿Nowcast o pronóstico?</h2>
+    <p>Muchas apps permiten deslizar el radar hacia el futuro. Esas imágenes no son observaciones. Son un nowcast, o predicción inmediata, que el NWS define como un pronóstico del tiempo a corto plazo, generalmente hasta seis horas o menos. En su forma más simple, un nowcast de radar toma el movimiento reciente de los ecos y lo proyecta hacia delante.</p>
+    <p>La Met Office considera el radar un dato crucial para los pronósticos de precipitación a corto plazo, y también señala el límite: la lluvia más intensa suele ser muy localizada, y hoy por hoy no es posible predecir el lugar exacto en el que empezarán esos episodios. Por eso un nowcast es más sólido con la lluvia que ya existe y se desplaza de forma constante, y más débil con los chubascos que todavía no se han formado.</p>
+    <table>
+      <thead>
+        <tr><th></th><th>Nowcast de radar</th><th>Pronóstico de modelo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Se basa en</td><td>Lo que el radar ve ahora, desplazado hacia delante</td><td>Una simulación de toda la atmósfera</td></tr>
+        <tr><td>Va mejor para</td><td>La próxima hora o dos</td><td>El resto del día y los días siguientes</td></tr>
+        <tr><td>Responde a</td><td>«¿Cuándo me llega esta lluvia?»</td><td>«¿Lloverá el sábado?»</td></tr>
+        <tr><td>Punto débil</td><td>La lluvia que se forma o se deshace después del último barrido</td><td>El momento y el lugar exactos de los chubascos</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <strong>Radar con los tiempos ya calculados:</strong> nuestra app del tiempo, <a href="/es/apps/cloudmesh/">Cloudmesh</a>, tiene una capa de radar en vivo que sigue la ciudad que estás mirando, con una superposición de precipitación que puedes activar y desactivar. También hace por ti las cuentas de este artículo: te dice cuándo se espera que empiece y pare la lluvia en tu ubicación y puede enviarte una notificación antes de que empiece. Su pronóstico combina radar, redes de observación y varios modelos de predicción, y una cinta de confianza muestra cuándo los modelos coinciden y cuándo no. Cloudmesh está disponible para iPhone, iPad, Mac y Apple Watch, sin cuenta y sin anuncios. Hay una versión gratuita y 7 días para probarlo todo, y después un pago único para Premium, que añade un gráfico de la lluvia de la próxima hora. No es un servicio de avisos de emergencia.
+    </div>
+
+    <h2>Una rutina de radar de un minuto</h2>
+    <ol>
+      <li><strong>Mira la hora de la imagen.</strong> Una imagen de hace 15 minutos va 15 minutos por detrás de la lluvia.</li>
+      <li><strong>Reproduce la animación</strong> y fíjate en la dirección y la velocidad de la lluvia más cercana.</li>
+      <li><strong>Mira hacia el lado del que viene la lluvia.</strong> Esa es tu próxima hora.</li>
+      <li><strong>Lee los colores pensando en la estación:</strong> lo pálido puede ser nieve y lo muy intenso puede ser granizo.</li>
+      <li><strong>Desconfía de todo lo que no se mueve.</strong></li>
+      <li><strong>Usa las imágenes futuras para la próxima hora o dos</strong>, y un pronóstico para todo lo que venga después.</li>
+    </ol>
+    <p>Una advertencia para terminar. El radar sirve para decidir cuándo sacar al perro. Con tiempo severo, sigue los avisos oficiales de tu servicio meteorológico nacional y no tu propia lectura de un mapa.</p>
+
+    <h2>Artículos relacionados</h2>
+    <ul class="related-posts">
+      <li><a href="/es/blog/how-community-weather-networks-work.html">Cómo las redes meteorológicas comunitarias te dan previsiones hiperlocales</a></li>
+      <li><a href="/es/blog/best-uk-weather-apps-2026.html">Las mejores apps del tiempo para el Reino Unido en 2026: lluvia, radar y avisos comparados</a></li>
+      <li><a href="/es/blog/why-weather-apps-cost-so-much.html">Por qué las apps del tiempo cuestan tanto (y qué hacer)</a></li>
+    </ul>
+
+    <div class="blog-footer-cta">
+      <h3>Radar en vivo y horarios de lluvia para donde estás</h3>
+      <p>Cloudmesh muestra el radar en vivo de tu ciudad y te dice cuándo se espera que empiece y pare la lluvia en tu ubicación, con avisos antes de que empiece. Sin cuenta, sin anuncios. Para iPhone, iPad, Mac y Apple Watch.</p>
+      <a href="/es/apps/cloudmesh/" class="btn btn-primary">Ver Cloudmesh</a>
+    </div>
+    <footer>
+      <p>&copy; 2026 Blue Flame Games &middot; <a href="../../">BFG Home</a> &middot; <a href="../../#blog">Más artículos</a> &middot; <a href="../../privacy.html">Privacidad</a></p>
+    </footer>
+  </div>
+  <script src="../../theme.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/reldate.js" defer></script>
+  <script src="/lang.js?v=2"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5c7f15af9564700b8a8c17a70a81016"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
