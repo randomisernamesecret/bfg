@@ -121,7 +121,7 @@ No. PhotoFlight works from the photos you already have, not just trips you start
 
 **Where is PhotoGuessr?**
 
-PhotoGuessr is now part of PhotoFlight rather than a separate app. Open the Passport tab and tap PhotoGuessr. It comes with PhotoFlight Pro and plays with your own photos, on your device.
+PhotoGuessr is now part of PhotoFlight rather than a separate app. Open the Passport tab and tap PhotoGuessr. One game a day is free, PhotoFlight Pro removes the daily limit, and it plays with your own photos, on your device.
 
 **Does it upload my photos anywhere?**
 
