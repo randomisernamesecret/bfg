@@ -2,7 +2,7 @@
 
 > Privacy-first iPhone, iPad and Mac apps and games by Blue Flame Games, across education, health, fitness, travel, weather, music, kids and games. No third-party ads, no tracking-first business model. Your data stays on your device wherever the product allows.
 
-Last updated: 2026-11-30. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
+Last updated: 2026-12-07. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
 
 ## Company
 
@@ -441,6 +441,40 @@ No. It's cheeky, never mean: parody billboards, rider quips and a police force w
 
 iPhone and iPad.
 
+### Hollowstead
+
+- Page: https://bfgapps.co/apps/hollowstead/
+- App Store: https://apps.apple.com/app/id6820563080
+- Platforms: iPhone, iPad
+- Category: Games
+- Price: Chapter 1 free; a one-time purchase unlocks the full game
+- Privacy: No ads, no account; saves stay on the device, with an optional copy in the player's own iCloud.
+- Privacy policy: https://bfgapps.co/apps/hollowstead/privacy.html; support: https://bfgapps.co/apps/hollowstead/support.html
+
+Farming and survival game with a story: grow sixteen crops through four seasons, keep animals, fish and cook by day, and hold the farm against the Hollowed at night with fences, stone walls and turrets. An old mine to go down, a fort that grows as you feed it, six festivals, five chapters and four endings, and a Casual mode for just the farm and its people.
+
+Who it is for: Players who like farming games and want some danger with them, on iPhone and iPad.
+
+**When can I play Hollowstead?**
+
+Right now. Hollowstead is out on the App Store for iPhone and iPad. The first chapter is free, and one purchase unlocks the whole game.
+
+**Who are the Hollowed?**
+
+The dead who got up again after the Blight. They test your fences at night, and later by day too. Defences, traps and lanterns keep them out.
+
+**Can I just farm?**
+
+Yes. Casual has no story: just the farm, the seasons and the people. Survival brings the full story and the Hollowed, and One life makes every fall count.
+
+**What is the Callow Deep?**
+
+An endless mine under the old town, with new floors on every visit, better ore the deeper you go, and the Lanternkeepers' pages to find. Every fifth floor has a quick way home.
+
+**Are there ads or tracking?**
+
+No. There are no ads and no tracking, and the game plays offline. Your saves stay on your device, with an optional copy in your own iCloud.
+
 ## Coming soon
 
 ### Nitro Metro
@@ -489,33 +523,6 @@ On your device. Nitro Metro doesn't collect any data, and purchases are handled 
 **Which devices does it run on?**
 
 iPhone and iPad.
-
-### Hollowstead
-
-- Page: https://bfgapps.co/apps/hollowstead/
-- Status: coming soon (not yet on the App Store)
-
-A farming and survival game with a story, in development. Coming soon to iPhone and iPad.
-
-**When can I play Hollowstead?**
-
-Hollowstead is in development and coming to the App Store for iPhone and iPad. We'll link it here as soon as it's live.
-
-**Who are the Hollowed?**
-
-The dead who got up again after the Blight. They test your fences at night, and later by day too. Defences, traps and lanterns keep them out.
-
-**Can I just farm?**
-
-Yes. Casual has no story: just the farm, the seasons and the people. Survival and Hardcore bring the full story and the Hollowed.
-
-**What is the Callow Deep?**
-
-An endless mine under the old town, with new floors on every visit, better ore the deeper you go, and the Lanternkeepers' pages to find. Every fifth floor has a quick way home.
-
-**Are there ads or tracking?**
-
-No. There are no ads and no tracking, and the whole game runs on your device.
 
 ## Blog articles
 

@@ -79,17 +79,19 @@ APP_TEXT = {
                  "Arcade bus racing through Rivergate: race rival buses for every fare, boss races, a garage of restored buses and a paint shop.",
                  "Arcade racing fans on iPhone and iPad.",
                  "No ads; progress stays on the device."),
+    "hollowstead": ("Hollowstead", "Hollowstead", "Games",
+                    "Farming and survival game with a story: grow sixteen crops through four seasons, keep animals, fish and cook by day, and hold the farm against the Hollowed at night with fences, stone walls and turrets. An old mine to go down, a fort that grows as you feed it, six festivals, five chapters and four endings, and a Casual mode for just the farm and its people.",
+                    "Players who like farming games and want some danger with them, on iPhone and iPad.",
+                    "No ads, no account; saves stay on the device, with an optional copy in the player's own iCloud."),
 }
 
 # Homepage order of the live apps.
 ORDER = ["cognithix", "arithmetix", "sparks-studios", "photoflight", "cyla", "cloudmesh", "pacegrid",
-         "minua", "bellgrave", "cardbash", "mergebash", "penlicence", "keystrike", "custoda", "farewars"]
+         "minua", "bellgrave", "cardbash", "mergebash", "penlicence", "keystrike", "custoda", "farewars", "hollowstead"]
 
 COMING_SOON = [
     ("Nitro Metro", "nitrometro",
      "Arcade street racing across ten world cities with police chases, power-ups and cars to build; race friends nearby or online. Touch or game controller. Coming soon to iPhone and iPad."),
-    ("Hollowstead", "hollowstead",
-     "A farming and survival game with a story, in development. Coming soon to iPhone and iPad."),
 ]
 
 OS_NAMES = {"iPhone": "iOS", "iPad": "iPadOS", "Mac": "macOS", "Apple Watch": "watchOS"}

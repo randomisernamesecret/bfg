@@ -63,6 +63,7 @@ DATA = {
     "custoda": ["Stays on your device; barcode lookups send only the barcode number", "Bleiben auf deinem Gerät; bei Barcode-Abfragen wird nur die Nummer gesendet", "Se quedan en tu dispositivo; al buscar un código solo se envía el número", "Restent sur votre appareil ; la recherche d'un code-barres n'envoie que son numéro", "端末内に保存。バーコード検索で送るのは番号のみ", "保存在你的设备上；查询条形码只发送条码号"],
     "photoflight": ["Travel history stays on your device", "Der Reiseverlauf bleibt auf deinem Gerät", "Tu historial de viajes se queda en tu dispositivo", "L'historique de voyage reste sur votre appareil", "旅行履歴は端末内に保存", "旅行记录保存在你的设备上"],
     "pacegrid": ["Workouts stay on your device", "Trainings bleiben auf deinem Gerät", "Tus entrenamientos se quedan en tu dispositivo", "Les entraînements restent sur votre appareil", "ワークアウトは端末内に保存", "运动记录保存在你的设备上"],
+    "hollowstead": ["Saves stay on your device; optional copy in your own iCloud", "Spielstände bleiben auf deinem Gerät; optional eine Kopie in deiner eigenen iCloud", "Las partidas se quedan en tu dispositivo; copia opcional en tu propio iCloud", "Les sauvegardes restent sur votre appareil ; copie facultative dans votre propre iCloud", "セーブデータは端末内に保存。任意で自分の iCloud にコピー", "存档保存在你的设备上；可选择在你自己的 iCloud 中保留一份副本"],
     "cloudmesh": ["Approximate location is used for forecasts and rain alerts", "Für Vorhersagen und Regenwarnungen wird der ungefähre Standort genutzt", "Se usa la ubicación aproximada para pronósticos y avisos de lluvia", "La position approximative sert aux prévisions et alertes pluie", "予報と雨アラートにおおよその位置情報を使用", "预报和降雨提醒使用大致位置"],
 }
 
@@ -84,7 +85,7 @@ APPS = {
     "penlicence": ("6761393693", "trial7", "local", ["iPhone", "iPad"]),
     "farewars": ("6815887660", "f2p_farewars", "local", ["iPhone", "iPad"]),
     "nitrometro": (None, "f2p_earn", "local", ["iPhone", "iPad"]),
-    "hollowstead": (None, None, "local", ["iPhone", "iPad"])  # coming soon: no price claims,
+    "hollowstead": ("6820563080", "hollowstead", "hollowstead", ["iPhone", "iPad"]),
 }
 START, END = "<!-- app-facts -->", "<!-- /app-facts -->"
 
