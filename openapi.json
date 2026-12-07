@@ -1,0 +1,267 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Blue Flame Games app catalogue",
+    "summary": "Read-only public facts about the apps and games Blue Flame Games publishes for Apple devices.",
+    "description": "Static files on bfgapps.co: GET only, no sign-in and no key. Nothing here changes anything or holds personal data. To install an app, send the person to its appStoreUrl.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Blue Flame Games",
+      "url": "https://bfgapps.co/",
+      "email": "blueflamegames@proton.me"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://bfgapps.co"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/apps.json": {
+      "get": {
+        "operationId": "listApps",
+        "summary": "Every live app with its App Store link, devices, price model, privacy facts and support pages",
+        "responses": {
+          "200": {
+            "description": "The catalogue. Games that are not on the App Store yet are not in it.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Catalogue"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getSiteIndex",
+        "summary": "Short index of the site: the apps, the key pages and every guide",
+        "responses": {
+          "200": {
+            "description": "Markdown text.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getFullReference",
+        "summary": "Every app with its questions and answers, and a summary of every guide",
+        "responses": {
+          "200": {
+            "description": "Markdown text.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Catalogue": {
+        "type": "object",
+        "required": [
+          "publisher",
+          "about",
+          "lastUpdated",
+          "count",
+          "apps"
+        ],
+        "properties": {
+          "publisher": {
+            "$ref": "#/components/schemas/Publisher"
+          },
+          "about": {
+            "type": "string",
+            "description": "What this file is."
+          },
+          "lastUpdated": {
+            "type": "string",
+            "format": "date",
+            "description": "The day the file was last built."
+          },
+          "count": {
+            "type": "integer",
+            "description": "How many apps are listed."
+          },
+          "apps": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/App"
+            }
+          }
+        }
+      },
+      "Publisher": {
+        "type": "object",
+        "required": [
+          "name",
+          "shortName",
+          "url",
+          "appStoreDeveloperUrl",
+          "contact"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "shortName": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "appStoreDeveloperUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "All of the publisher's apps on the App Store."
+          },
+          "contact": {
+            "type": "string",
+            "format": "email"
+          }
+        }
+      },
+      "App": {
+        "type": "object",
+        "required": [
+          "name",
+          "shortName",
+          "slug",
+          "appStoreId",
+          "url",
+          "appStoreUrl",
+          "category",
+          "platforms",
+          "summary",
+          "audience",
+          "priceModel",
+          "privacy",
+          "account",
+          "ads",
+          "privacyUrl",
+          "supportUrl",
+          "termsUrl",
+          "pageLanguages"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The app's name as the App Store shows it."
+          },
+          "shortName": {
+            "type": "string",
+            "description": "The short brand name."
+          },
+          "slug": {
+            "type": "string",
+            "description": "The app's folder on this site: /apps/<slug>/."
+          },
+          "appStoreId": {
+            "type": "string",
+            "description": "The Apple App Store id (digits only)."
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "The app's page on this site."
+          },
+          "appStoreUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "The App Store link, the same in every country. Send the person here to install the app."
+          },
+          "category": {
+            "type": "string",
+            "description": "The App Store category."
+          },
+          "platforms": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "Apple Watch",
+                "Mac",
+                "iPad",
+                "iPhone"
+              ]
+            },
+            "description": "The Apple devices the app runs on."
+          },
+          "summary": {
+            "type": "string",
+            "description": "What the app does, in a sentence or two."
+          },
+          "audience": {
+            "type": "string",
+            "description": "Who the app is for."
+          },
+          "priceModel": {
+            "type": "string",
+            "description": "How the app is paid for, in words. Prices in a currency are on the App Store page."
+          },
+          "privacy": {
+            "type": "string",
+            "description": "What the app keeps and where, in a sentence."
+          },
+          "account": {
+            "type": "string",
+            "description": "Whether the app needs an account."
+          },
+          "ads": {
+            "type": "string",
+            "description": "Whether the app shows ads."
+          },
+          "privacyUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "The app's privacy policy."
+          },
+          "supportUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "The app's support page."
+          },
+          "termsUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "The app's terms of use."
+          },
+          "pageLanguages": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "de",
+                "en",
+                "es",
+                "fr",
+                "ja",
+                "zh-Hans"
+              ]
+            },
+            "description": "The languages the app's page on this site exists in."
+          }
+        }
+      }
+    }
+  }
+}

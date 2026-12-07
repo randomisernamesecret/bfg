@@ -37,6 +37,8 @@ Last updated: 2026-12-07
 
 - [App catalogue (JSON)](https://bfgapps.co/apps.json): every live app with id, devices, price model and links
 - [Full reference](https://bfgapps.co/llms-full.txt): every app with its FAQ and every article summary
+- [API description (OpenAPI)](https://bfgapps.co/openapi.json): the catalogue and the two reference files as a read-only API, no sign-in
+- [Personal Agent Protocol file](https://bfgapps.co/.well-known/poppy.json): how a person's AI agent may use this site (Poppy 1.0)
 - [Sitemap](https://bfgapps.co/sitemap.xml): all pages in six languages
 - [RSS feed](https://bfgapps.co/feed.xml): new blog posts
 

@@ -1,0 +1,18 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "Blue Flame Games",
+    "domain": "bfgapps.co",
+    "logo_uri": "https://bfgapps.co/icon-512.png"
+  },
+  "web": {
+    "disabled": false
+  },
+  "apis": [
+    {
+      "type": "openapi",
+      "url": "https://bfgapps.co/openapi.json",
+      "description": "Read-only catalogue of the live Blue Flame Games apps and games for iPhone, iPad, Mac and Apple Watch: App Store links, devices, price model, privacy facts and support pages. No sign-in."
+    }
+  ]
+}
