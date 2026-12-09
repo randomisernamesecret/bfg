@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; upgrade-insecure-requests; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; upgrade-insecure-requests; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self';">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index, follow">
@@ -18,9 +18,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/fonts.css">
   <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'DM Sans',sans-serif;background:var(--bg,#f4efe9);color:var(--text,#2d2a26);line-height:1.75;padding-top:64px;-webkit-font-smoothing:antialiased}h1,h2{font-family:'DM Serif Display',Georgia,serif}h1{font-size:42px;font-weight:400;letter-spacing:-.5px;margin-bottom:16px;line-height:1.15}.container{max-width:720px;margin:0 auto;padding:0 28px}.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}.site-nav .nav-inner{max-width:1080px;margin:0 auto;width:100%;height:100%;padding:0 32px;display:flex;align-items:center;justify-content:space-between}.nav-brand{font-family:'DM Serif Display',Georgia,serif;font-size:22px;text-decoration:none}.site-nav .nav-links{display:flex;gap:32px;align-items:center}.site-nav .nav-links>a,.nav-dropdown>a{font-size:14px;font-weight:500;text-decoration:none}.nav-dropdown{position:relative}.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 10px);left:-20px;border-radius:16px;padding:12px 0;min-width:230px;max-height:calc(100vh - 96px);overflow-y:auto}.nav-dropdown.open .nav-dropdown-menu{display:block}.nav-dropdown-menu a{display:block;padding:10px 24px;font-size:14px}.nav-dropdown-menu .menu-label{padding:10px 24px 6px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.nav-hamburger{display:none;background:none;border:none;font-size:22px;padding:6px;cursor:pointer}.theme-toggle{position:fixed;top:76px;right:20px;z-index:100;padding:6px 12px;font-size:12px;font-weight:600;border-radius:8px;font-family:'DM Sans',sans-serif;letter-spacing:.02em;cursor:pointer}@media(max-width:700px){.nav-hamburger{display:block}.site-nav .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px 0;max-height:calc(100vh - 64px);overflow-y:auto}.site-nav .nav-links.open{display:flex}.nav-dropdown-menu{position:static;display:none;border:none;border-radius:0;box-shadow:none;margin:0;padding-left:20px}.nav-dropdown.open .nav-dropdown-menu{display:block}h1{font-size:30px}.theme-toggle{top:72px;right:12px}}@media(min-width:701px){.nav-hamburger{display:none!important}}</style>
   <link rel="preload" href="style.css" as="style">
   <script src="/theme-init.js"></script>
@@ -79,7 +77,7 @@
     <nav style="padding:28px 0;font-size:14px;color:var(--text-dim);margin-bottom:48px;border-bottom:1px solid var(--border-light)"><a href="/" style="color:var(--text-muted)">BFG</a> <span style="margin:0 8px;opacity:.4">/</span> <span style="color:var(--text-muted)">Privacy</span></nav>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: 7 December 2026</p>
+    <p class="meta">Last updated: 9 December 2026</p>
 
     <p>Blue Flame Games ("BFG", "we", "us") builds privacy-first iOS apps. This policy covers both the <strong>bfgapps.co</strong> website and all BFG apps available on the Apple App Store.</p>
 
@@ -96,6 +94,12 @@
       <li>Collects only: page URL, referrer, browser type, country (derived from IP at the edge, then discarded), and page load performance</li>
     </ul>
     <p>Because no cookies or personal data are involved, no cookie consent banner is required under the UK GDPR, EU GDPR, or the ePrivacy Directive.</p>
+    <p>You can object to analytics at any time. Use the button below to turn analytics off for this browser. Your choice is saved on your device and no analytics script will load on any page of this site until you turn it back on. You can also email us at <a href="mailto:blueflamegames@proton.me">blueflamegames@proton.me</a> and we will help.</p>
+    <p id="analytics-state" role="status" style="font-weight:600;color:var(--heading)" data-on="Analytics is on for this browser" data-off="Analytics is off for this browser" hidden></p>
+    <p hidden><button type="button" id="analytics-toggle" class="btn btn-outline" style="font-family:inherit;cursor:pointer" data-opt-out="Opt out of analytics" data-opt-in="Opt back in to analytics"></button></p>
+
+    <h3>Preferences saved on your device</h3>
+    <p>This website does not use cookies. It saves up to three small settings in your browser's local storage so the site works the way you chose: your theme (light or dark), your language, and, if you opt out, your analytics choice. These settings stay on your device, are never sent to us or to anyone else, and are not used to identify or track you. You can remove them at any time by clearing this site's data in your browser.</p>
 
     <h3>Hosting</h3>
     <p>This website is hosted on <strong>GitHub Pages</strong> and served through <strong>Cloudflare DNS</strong>. GitHub and Cloudflare may process server logs (including IP addresses) as part of standard infrastructure operations. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> and <a href="https://www.cloudflare.com/en-gb/privacypolicy/">Cloudflare's privacy policy</a> for details.</p>
@@ -196,7 +200,8 @@
   </div>
 
   <script src="theme.js"></script>
-  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5c7f15af9564700b8a8c17a70a81016"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/analytics-loader.js"></script>
+  <script src="/analytics-optout.js"></script>
   <script src="/lang.js?v=2"></script>
 </body>
 </html>
