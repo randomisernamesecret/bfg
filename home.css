@@ -59,6 +59,7 @@ html { overflow-x: clip; }
   .hero-copy { text-align: center; }
   .hero-copy .ctas { justify-content: center; }
   .hero-art { width: 100%; }
+  .hero h1, .hero .subtitle, .hero .hero-privacy { margin-left: auto; margin-right: auto; text-wrap: balance; }
 }
 
 .hero h1 {
@@ -398,4 +399,23 @@ html { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .app-filter-thumb { transition: none; }
   .apps-grid .app-card.is-entering { animation: none; }
+}
+
+/* Privacy is the second line, under what the apps do. */
+.hero .hero-privacy { font-size: 14px; line-height: 1.55; color: var(--text-muted); max-width: 62ch; margin: -12px 0 24px; }
+
+/* Cards show the app itself, not only the picture's headline. */
+.app-card .card-img img[src*="assets/"] { object-position: 50% 58%; }
+.app-card .card-img img[src*="card.webp"] { object-position: 50% 50%; }
+
+/* Phone: the first cards, and their App Store links, come sooner. */
+@media (max-width: 700px) {
+  .hero { padding: 28px 20px 4px; gap: 0; }
+  .hero-art { display: none; }
+  .hero h1 { font-size: 32px; line-height: 1.05; margin: 0 auto 14px; max-width: none; text-wrap: balance; }
+  .hero .subtitle { margin-bottom: 10px; }
+  .hero .hero-privacy { margin: 0 0 18px; }
+  .hero .ctas { flex-direction: row; flex-wrap: wrap; gap: 10px; }
+  .hero .btn-primary, .hero .btn-outline { min-height: 44px; padding: 10px 18px; width: auto; }
+  .section-head { margin-top: 24px; }
 }
