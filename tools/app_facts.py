@@ -49,6 +49,7 @@ LANG_ORDER = ["EN", "DE", "ES", "FR", "JA", "ZH", "HI", "RO", "KO"]
 PRICE = {
     "trial7": ["7-day free trial, then a one-time purchase", "7 Tage kostenlos testen, dann ein Einmalkauf", "7 días de prueba gratis y después un pago único", "Essai gratuit de 7 jours, puis un achat unique", "7日間の無料体験後、買い切り", "免费试用 7 天，之后一次性购买"],
     "freetier7": ["Free version; 7-day trial of everything, then a one-time purchase", "Kostenlose Version; alles 7 Tage testen, dann ein Einmalkauf", "Versión gratuita; 7 días para probarlo todo y después un pago único", "Version gratuite ; tout essayer 7 jours, puis un achat unique", "無料版あり。7日間すべて試せて、その後は買い切り", "提供免费版；全部功能试用 7 天，之后一次性购买"],
+    "minua_trial": ["Free to download; 7 days free, then one payment", "Kostenlos laden; 7 Tage gratis testen, dann eine einmalige Zahlung", "Descarga gratuita; 7 días gratis y después un único pago", "Téléchargement gratuit ; 7 jours offerts, puis un seul paiement", "無料ダウンロード。7日間無料、その後は1回のお支払い", "免费下载；免费试用 7 天，之后一次付费"],
     "trial3": ["3-day free trial, then a one-time purchase", "3 Tage kostenlos testen, dann ein Einmalkauf", "3 días de prueba gratis y después un pago único", "Essai gratuit de 3 jours, puis un achat unique", "3日間の無料体験後、買い切り", "免费试用 3 天，之后一次性购买"],
     "oncegame": ["Free download; a one-time purchase unlocks the full game", "Kostenloser Download; ein Einmalkauf schaltet das ganze Spiel frei", "Descarga gratuita; un pago único desbloquea el juego completo", "Téléchargement gratuit ; un achat unique débloque le jeu complet", "無料ダウンロード。買い切りでゲーム全体を解放", "免费下载；一次性购买解锁完整游戏"],
     "once": ["One-time purchase, no subscription", "Einmalkauf, kein Abo", "Pago único, sin suscripción", "Achat unique, sans abonnement", "買い切り、サブスクリプションなし", "一次性购买，无订阅"],
@@ -77,7 +78,7 @@ APPS = {
     "cyla": ("6760896784", "freetier7", "local", ["iPhone", "iPad"]),
     "cloudmesh": ("6760612651", "freetier7", "cloudmesh", ["iPhone", "iPad", "Mac", "Apple Watch"]),
     "pacegrid": ("6760843225", "freetier7", "pacegrid", ["iPhone", "Apple Watch"]),
-    "minua": ("6760611967", "once", "local", ["iPhone", "iPad"]),
+    "minua": ("6760611967", "minua_trial", "local", ["iPhone", "iPad"]),
     "bellgrave": ("6761905396", "oncegame", "local", ["iPhone", "iPad", "Mac"]),
     "cardbash": ("6775067276", "f2p", "local", ["iPhone", "iPad"]),
     "custoda": ("6787263003", "freetier7", "custoda", ["iPhone", "iPad"]),

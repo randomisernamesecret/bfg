@@ -70,6 +70,10 @@
     body.mergebash-page footer{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;color:rgba(247,244,255,.62)}body.mergebash-page a{color:#37e6ff}
     @media(max-width:900px){.cb-hero,.cb-split{grid-template-columns:1fr}.cb-hero-media{min-height:360px}.cb-screens{grid-template-columns:repeat(2,1fr);overflow:visible}.cb-loop,.cb-trust{grid-template-columns:1fr 1fr}}
     @media(max-width:620px){body.mergebash-page .container{padding:0 18px}.cb-hero{padding-top:28px}.cb-hero h1{font-size:48px}.cb-screens{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.cb-shot{min-width:250px;scroll-snap-align:start}.cb-loop,.cb-trust{grid-template-columns:1fr}.cb-actions a{width:100%}}
+    .cb-hero.shot-first .cb-hero-media{min-height:0;height:min(680px,calc(100vh - 130px));background:none;box-shadow:none;overflow:visible;display:flex;justify-content:center}
+    .cb-hero.shot-first .cb-hero-media img{position:static;width:auto;height:100%;max-width:100%;object-fit:contain;border-radius:22px}
+    .cb-hero.shot-first .cb-hero-media:after{display:none}
+    @media(max-width:620px){.cb-hero.shot-first{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:0}.cb-hero.shot-first>div:first-child{display:contents}.cb-hero.shot-first .cb-kicker{order:1;margin-bottom:8px}.cb-hero.shot-first h1{order:2;margin-bottom:14px}.cb-hero.shot-first .cb-hero-media{order:3;height:clamp(280px,calc(100vh - 290px),460px)}.cb-hero.shot-first .cb-hero-media img{border-radius:16px}.cb-hero.shot-first .cb-actions{order:4;margin-top:14px}.cb-hero.shot-first .cb-lede{order:5;margin-top:22px}.cb-hero.shot-first .cb-pill-row{order:6}}
   </style>
   <link rel="preload" href="/style.css" as="style">
   <script src="/theme-init.js"></script>
@@ -165,13 +169,13 @@
   </nav>
   <button class="theme-toggle" aria-label="Toggle dark/light mode"></button>
   <div class="container">
-    <section class="cb-hero">
+    <section class="cb-hero shot-first">
       <div>
-        <div class="cb-kicker">Verschmelzen. Entwickeln. Sammeln.</div>
+        <div class="cb-kicker">Entspanntes Kreaturen-Merge-Spiel</div>
         <h1>Merge Bash</h1>
         <p class="cb-lede">Verschmelzen Sie zwei Bash Beasts, um sie von Gewöhnlich bis Mythisch zu entwickeln, feilschen Sie mit Liga-Patronen, steigen Sie durch neun Neon-Ligen auf und fordern Sie Marow im Champion-Clash heraus — ein entspanntes Idle-Merge-Spiel, das Ihre Zeit respektiert.</p>
         <div class="cb-actions">
-          <a class="cb-button primary" href="https://apps.apple.com/app/id6776048979">Im App Store ansehen</a>
+          <a class="cb-button primary" href="https://apps.apple.com/app/id6776048979">Im App Store laden</a>
           <a class="cb-button secondary" href="#loop">Spielmechanik</a>
         </div>
         <div class="cb-pill-row" aria-label="Spielhighlights">
@@ -183,7 +187,7 @@
         </div>
       </div>
       <div class="cb-hero-media" aria-label="Merge Bash Key-Art">
-        <img src="/assets/mergebash/hero.webp" alt="Merge Bash – zwei Kreaturen verschmelzen zur Weiterentwicklung">
+        <img src="/assets/mergebash/de/01.webp" alt="Merge-Monsters-Spielfeld voller Biester, bereit zum Verschmelzen" width="720" height="1564" loading="eager" fetchpriority="high">
       </div>
     </section>
 

@@ -215,7 +215,7 @@ It compares your recent training load with your longer-term baseline and can ale
 - App Store: https://apps.apple.com/app/id6760611967
 - Platforms: iPhone, iPad
 - Category: Productivity
-- Price: One-time purchase, no subscription
+- Price: Free to download; 7 days free, then one payment
 - Privacy: Fully on the device, no accounts.
 - Privacy policy: https://bfgapps.co/apps/minua/privacy.html; support: https://bfgapps.co/apps/minua/support.html
 
@@ -416,10 +416,6 @@ Custoda is built for iPhone and iPad. The app is available in English, German, S
 Arcade bus racing through Rivergate: race rival buses for every fare, boss races, a garage of restored buses and a paint shop.
 
 Who it is for: Arcade racing fans on iPhone and iPad.
-
-**When can I play Fare Wars?**
-
-Right now. Fare Wars is out on the App Store for iPhone and iPad and is free to play.
 
 **Is Fare Wars free?**
 
