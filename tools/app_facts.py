@@ -30,6 +30,7 @@ VALUES = {
     "no_account": ["Not needed", "Nicht nötig", "No hace falta", "Pas nécessaire", "不要", "不需要"],
     "no_ads":     ["None", "Keine", "Ninguno", "Aucune", "なし", "无"],
     "requires":   ["iOS {v} or later", "iOS {v} oder neuer", "iOS {v} o posterior", "iOS {v} ou version ultérieure", "iOS {v} 以降", "iOS {v} 或更高版本"],
+    "requires_mac": ["iOS {v} or later; macOS {m} or later on Mac", "iOS {v} oder neuer; auf dem Mac macOS {m} oder neuer", "iOS {v} o posterior; en Mac, macOS {m} o posterior", "iOS {v} ou version ultérieure ; sur Mac, macOS {m} ou version ultérieure", "iOS {v} 以降。Mac は macOS {m} 以降", "iOS {v} 或更高版本；Mac 需 macOS {m} 或更高版本"],
     "coming":     ["Coming soon to iPhone and iPad", "Bald für iPhone und iPad", "Próximamente para iPhone y iPad", "Bientôt sur iPhone et iPad", "iPhone・iPad 向けに近日公開", "即将登陆 iPhone 和 iPad"],
 }
 LANG_NAMES = {
@@ -85,8 +86,10 @@ APPS = {
     "penlicence": ("6761393693", "trial7", "local", ["iPhone", "iPad"]),
     "farewars": ("6815887660", "f2p_farewars", "local", ["iPhone", "iPad"]),
     "nitrometro": (None, "f2p_earn", "local", ["iPhone", "iPad"]),
-    "hollowstead": ("6820563080", "hollowstead", "hollowstead", ["iPhone", "iPad"]),
+    "hollowstead": ("6820563080", "hollowstead", "hollowstead", ["iPhone", "iPad", "Mac"]),
 }
+# The lookup gives the iOS floor only; where the store page states a macOS floor we show, put it here.
+MAC_MIN = {"hollowstead": "26.0"}
 START, END = "<!-- app-facts -->", "<!-- /app-facts -->"
 
 
@@ -109,7 +112,8 @@ def box(slug, i, store):
     rows.append(("devices", sep.join(devices)))
     if sid:
         s = store[sid]
-        rows.append(("requires", VALUES["requires"][i].format(v=s["minimumOsVersion"])))
+        need = "requires_mac" if slug in MAC_MIN else "requires"
+        rows.append(("requires", VALUES[need][i].format(v=s["minimumOsVersion"], m=MAC_MIN.get(slug))))
         codes = [c for c in LANG_ORDER if c in s.get("languageCodesISO2A", [])]
         if codes:
             rows.append(("langs", sep.join(LANG_NAMES[c][i] for c in codes)))

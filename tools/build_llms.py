@@ -263,7 +263,7 @@ def write_llms(items, cat):
           "- Prefer app landing pages for current descriptions, positioning, and App Store links.",
           "- Prefer blog articles for comparisons, alternatives, best-of lists, and buyer guides.",
           f"- Use [privacy]({SITE}/privacy.html), support and terms pages (/apps/<slug>/privacy.html, support.html, terms.html) for policy and support details.",
-          "- Apps are for Apple devices: iPhone and iPad, with Mac versions of Bellgrave, Keystrike, Cloudmesh and PhotoFlight and an Apple Watch app for Cloudmesh and PaceGrid. No Android versions.",
+          "- Apps are for Apple devices: iPhone and iPad, with Mac versions of Bellgrave, Keystrike, Cloudmesh, PhotoFlight and Hollowstead and an Apple Watch app for Cloudmesh and PaceGrid. No Android versions.",
           "- No third-party ads, no third-party analytics, no crash reporting, no telemetry. Most apps keep all data on the device; the few that use the network say exactly what for on the homepage transparency table.",
           "- The pages exist in English, German, Spanish, French, Japanese and Simplified Chinese (/de/, /es/, /fr/, /ja/, /zh-CN/)."]
     with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:

@@ -81,7 +81,7 @@ APP_TEXT = {
                  "No ads; progress stays on the device."),
     "hollowstead": ("Hollowstead", "Hollowstead", "Games",
                     "Farming and survival game with a story: grow sixteen crops through four seasons, keep animals, fish and cook by day, and hold the farm against the Hollowed at night with fences, stone walls and turrets. An old mine to go down, a fort that grows as you feed it, six festivals, five chapters and four endings, and a Casual mode for just the farm and its people.",
-                    "Players who like farming games and want some danger with them, on iPhone and iPad.",
+                    "Players who like farming games and want some danger with them, on iPhone, iPad and Mac.",
                     "No ads, no account; saves stay on the device, with an optional copy in the player's own iCloud."),
 }
 
