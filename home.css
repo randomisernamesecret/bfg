@@ -406,6 +406,7 @@ html { overflow-x: clip; }
 
 /* Cards show the app itself, not only the picture's headline. */
 .app-card .card-img img[src*="assets/"] { object-position: 50% 58%; }
+.app-card .card-img img[src*="assets/cloudmesh/"] { object-position: 50% 45%; }
 .app-card .card-img img[src*="card.webp"] { object-position: 50% 50%; }
 
 /* Phone: the first cards, and their App Store links, come sooner. */
