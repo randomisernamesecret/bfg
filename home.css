@@ -419,3 +419,20 @@ html { overflow-x: clip; }
   .hero .btn-primary, .hero .btn-outline { min-height: 44px; padding: 10px 18px; width: auto; }
   .section-head { margin-top: 24px; }
 }
+
+/* Japanese and Chinese have no spaces: keep each half of the headline in one piece. */
+.hero h1:lang(ja) > *, .hero h1:lang(zh-CN) > * { display: inline-block; }
+@media (max-width: 380px) { .hero h1:lang(ja), .hero h1:lang(zh-CN) { font-size: 28px; } }
+
+/* Cards: the store button is the thing to tap; the rest of the card opens the app page. */
+.app-card { position: relative; }
+.app-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.app-card .card-link {
+  position: relative; z-index: 1; align-self: stretch; justify-content: center;
+  min-height: 44px; padding: 10px 14px; border: 0; border-radius: 8px;
+  background: var(--accent); color: var(--bg); font-weight: 700; text-align: center;
+}
+.app-card .card-link:hover { color: var(--bg); filter: brightness(1.1); }
+
+@media (max-width: 700px) { .section-head h2 { margin-bottom: 14px; } }
+@media (min-width: 701px) { .hero h1:lang(ja), .hero h1:lang(zh-CN) { font-size: 46px; line-height: 1.15; max-width: none; } }
