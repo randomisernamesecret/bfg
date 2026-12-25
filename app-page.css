@@ -63,6 +63,23 @@ body.app-immersive .app-nav a:hover{color:var(--accent)}
 .ap-pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
 .ap-pill{padding:8px 11px;border:1px solid var(--accent);border-radius:999px;background:color-mix(in srgb, var(--accent) 12%, transparent);font-size:13px;font-weight:800;color:var(--accent-ink,var(--accent))}
 
+/* ---- shot-first hero: one whole upright store picture on the first screen ---- */
+.ap-hero.shot-first .ap-hero-media{min-height:0;height:min(680px,calc(100vh - 130px));background:none;box-shadow:none;overflow:visible;display:flex;justify-content:center}
+.ap-hero.shot-first .ap-hero-media img{position:static;width:auto;height:100%;max-width:100%;object-fit:contain;border-radius:22px;box-shadow:0 30px 90px var(--media-glow)}
+.ap-hero.shot-first .ap-hero-media:after{display:none}
+@media(max-width:620px){
+  /* kicker, name, picture, download button; the text follows */
+  .ap-hero.shot-first{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:0}
+  .ap-hero.shot-first>div:first-child{display:contents}
+  .ap-hero.shot-first .ap-kicker{order:1;margin-bottom:8px}
+  .ap-hero.shot-first h1{order:2;margin-bottom:14px}
+  .ap-hero.shot-first .ap-hero-media{order:3;height:clamp(280px,calc(100vh - 290px),460px)}
+  .ap-hero.shot-first .ap-hero-media img{border-radius:16px;box-shadow:0 14px 40px var(--media-glow)}
+  .ap-hero.shot-first .ap-actions{order:4;margin-top:14px}
+  .ap-hero.shot-first .ap-lede{order:5;margin-top:22px}
+  .ap-hero.shot-first .ap-pill-row{order:6}
+}
+
 /* ---- generic section ---- */
 .ap-section{padding:46px 0}
 .ap-section h2{font-family:'DM Sans',sans-serif;font-size:clamp(30px,4vw,52px);font-weight:900;letter-spacing:-.01em;line-height:1.05;margin-bottom:12px}
