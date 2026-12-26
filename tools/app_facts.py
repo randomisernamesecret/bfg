@@ -50,6 +50,7 @@ PRICE = {
     "trial7": ["7-day free trial, then a one-time purchase", "7 Tage kostenlos testen, dann ein Einmalkauf", "7 días de prueba gratis y después un pago único", "Essai gratuit de 7 jours, puis un achat unique", "7日間の無料体験後、買い切り", "免费试用 7 天，之后一次性购买"],
     "freetier7": ["Free version; 7-day trial of everything, then a one-time purchase", "Kostenlose Version; alles 7 Tage testen, dann ein Einmalkauf", "Versión gratuita; 7 días para probarlo todo y después un pago único", "Version gratuite ; tout essayer 7 jours, puis un achat unique", "無料版あり。7日間すべて試せて、その後は買い切り", "提供免费版；全部功能试用 7 天，之后一次性购买"],
     "minua_trial": ["Free to download; 7 days free, then one payment", "Kostenlos laden; 7 Tage gratis testen, dann eine einmalige Zahlung", "Descarga gratuita; 7 días gratis y después un único pago", "Téléchargement gratuit ; 7 jours offerts, puis un seul paiement", "無料ダウンロード。7日間無料、その後は1回のお支払い", "免费下载；免费试用 7 天，之后一次付费"],
+    "doodle_free": ["Free plan: 1 profile, 3 creations a week; one purchase unlocks everything for the whole family", "Gratis: 1 Profil, 3 Werke pro Woche; ein Kauf schaltet alles für die ganze Familie frei", "Plan gratis: 1 perfil, 3 creaciones por semana; una compra lo desbloquea todo para la familia", "Gratuit : 1 profil, 3 créations par semaine ; un achat débloque tout pour la famille", "無料プランはプロフィール1つ・週3作品。1回の購入で家族全員のすべてを解放", "免费版含 1 个档案、每周 3 个作品；一次购买为全家解锁全部内容"],
     "trial3": ["3-day free trial, then a one-time purchase", "3 Tage kostenlos testen, dann ein Einmalkauf", "3 días de prueba gratis y después un pago único", "Essai gratuit de 3 jours, puis un achat unique", "3日間の無料体験後、買い切り", "免费试用 3 天，之后一次性购买"],
     "oncegame": ["Free download; a one-time purchase unlocks the full game", "Kostenloser Download; ein Einmalkauf schaltet das ganze Spiel frei", "Descarga gratuita; un pago único desbloquea el juego completo", "Téléchargement gratuit ; un achat unique débloque le jeu complet", "無料ダウンロード。買い切りでゲーム全体を解放", "免费下载；一次性购买解锁完整游戏"],
     "once": ["One-time purchase, no subscription", "Einmalkauf, kein Abo", "Pago único, sin suscripción", "Achat unique, sans abonnement", "買い切り、サブスクリプションなし", "一次性购买，无订阅"],
@@ -73,7 +74,7 @@ DATA = {
 APPS = {
     "cognithix": ("6760035436", "trial7", "local", ["iPhone", "iPad"]),
     "arithmetix": ("6759711397", "trial7", "local", ["iPhone", "iPad"]),
-    "sparks-studios": ("6760515470", "family_once", "local", ["iPhone", "iPad"]),
+    "sparks-studios": ("6760515470", "doodle_free", "local", ["iPhone", "iPad"]),
     "photoflight": ("6761143528", "pro_once", "photoflight", ["iPhone", "iPad", "Mac"]),
     "cyla": ("6760896784", "freetier7", "local", ["iPhone", "iPad"]),
     "cloudmesh": ("6760612651", "freetier7", "cloudmesh", ["iPhone", "iPad", "Mac", "Apple Watch"]),

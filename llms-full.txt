@@ -2,7 +2,7 @@
 
 > Privacy-first iPhone, iPad and Mac apps and games by Blue Flame Games, across education, health, fitness, travel, weather, music, kids and games. No third-party ads, no tracking-first business model. Your data stays on your device wherever the product allows.
 
-Last updated: 2026-12-25. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
+Last updated: 2026-12-26. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
 
 ## Company
 
@@ -73,7 +73,7 @@ Every feature is free for 7 days. After that, a single purchase unlocks the full
 - App Store: https://apps.apple.com/app/id6760515470
 - Platforms: iPhone, iPad
 - Category: Games
-- Price: Free download; one purchase unlocks everything for the whole family
+- Price: Free plan: 1 profile, 3 creations a week; one purchase unlocks everything for the whole family
 - Privacy: No ads, no accounts; nothing a child draws, writes or composes is uploaded.
 - Privacy policy: https://bfgapps.co/apps/sparks-studios/privacy.html; support: https://bfgapps.co/apps/sparks-studios/support.html
 
