@@ -436,7 +436,7 @@
       ]
     },
     {
-      "name": "Fare Wars",
+      "name": "Fare Wars: Bus Driving Games",
       "shortName": "Fare Wars",
       "slug": "farewars",
       "appStoreId": "6815887660",
@@ -447,7 +447,7 @@
         "iPhone",
         "iPad"
       ],
-      "summary": "Arcade bus racing through Rivergate: race rival buses for every fare, boss races, a garage of restored buses and a paint shop.",
+      "summary": "Arcade bus driving through Rivergate: send traffic flying with nitro, race rival buses for every fare, boss races, a garage of restored buses and a paint shop.",
       "audience": "Arcade racing fans on iPhone and iPad.",
       "priceModel": "Free to play; every decal and every part can be earned by playing, with optional purchases",
       "privacy": "No ads; progress stays on the device.",
