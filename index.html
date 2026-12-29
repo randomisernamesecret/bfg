@@ -180,6 +180,10 @@
     .coming-card .card-desc { font-size: 14px; line-height: 1.55; color: var(--text-muted); margin: 0; }
     .coming-card.has-icon { display: flex; gap: 18px; align-items: flex-start; }
     .coming-card .coming-icon { width: 72px; height: 72px; border-radius: 16px; flex: none; box-shadow: var(--shadow-sm); }
+    .coming-card picture { flex: none; line-height: 0; }
+    @media (min-width: 960px) {
+      .coming-card picture .coming-icon { width: 160px; height: 124px; border-radius: 8px; }
+    }
 
     /* Mobile */
     @media (max-width: 900px) {
@@ -358,6 +362,7 @@
       { "@type": "SoftwareApplication", "name": "Inkla", "url": "https://bfgapps.co/apps/penlicence/" },
       { "@type": "SoftwareApplication", "name": "Fare Wars", "url": "https://bfgapps.co/apps/farewars/" },
       { "@type": "SoftwareApplication", "name": "Nitro Metro", "url": "https://bfgapps.co/apps/nitrometro/" },
+      { "@type": "SoftwareApplication", "name": "Kilnrail", "url": "https://bfgapps.co/apps/kilnrail/" },
       { "@type": "SoftwareApplication", "name": "Hollowstead", "url": "https://bfgapps.co/apps/hollowstead/" }
     ]
   }
@@ -408,6 +413,9 @@
             <a href="/apps/custoda/">Custoda</a>
             <a href="/apps/farewars/">Fare Wars</a>
             <a href="/apps/hollowstead/">Hollowstead</a>
+            <div class="menu-label">Coming Soon</div>
+            <a href="/apps/nitrometro/">Nitro Metro</a>
+            <a href="/apps/kilnrail/">Kilnrail</a>
           </div>
         </div>
         <a href="#blog">Blog</a>
@@ -633,6 +641,17 @@
         <div class="card-cat">Games</div>
         <h3><a href="/apps/nitrometro/">Nitro Metro</a></h3>
         <p class="card-desc">Race the world. Arcade street racing across ten world cities and 77 Grand Prix circuits, from Hong Kong and Macau to Las Vegas and Dubai, with police chases, power-ups and 25 cars to build. Coming soon to iPhone &amp; iPad.</p>
+      </div>
+    </article>
+    <article class="coming-card has-icon">
+      <picture>
+        <source media="(min-width: 960px)" srcset="/assets/Kilnrail/card.webp">
+        <img class="coming-icon" src="/assets/Kilnrail/icon-256.webp" width="72" height="72" alt="" loading="lazy">
+      </picture>
+      <div>
+        <div class="card-cat">Games</div>
+        <h3><a href="/apps/kilnrail/">Kilnrail</a></h3>
+        <p class="card-desc">Turn copper into wire and send the first train on its way. Build factories, reroute belts and bring light back to four towns. Coming soon to iPhone &amp; iPad.</p>
       </div>
     </article>
   </section>
