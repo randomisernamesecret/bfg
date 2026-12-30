@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; upgrade-insecure-requests; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
+  <title>Kilnrail｜iPhone 和 iPad 上的工厂与铁路建造游戏 | BFG</title>
+  <meta name="description" content="从一台蒸汽机车和一份铜线卷开始。先点亮四座城镇，再到月球、火星和更远的地方建设。一款iPhone和iPad上的工厂与铁路游戏。">
+  <link rel="canonical" href="https://bfgapps.co/zh-CN/apps/kilnrail/">
+  <link rel="alternate" hreflang="en" href="https://bfgapps.co/apps/kilnrail/">
+  <link rel="alternate" hreflang="de" href="https://bfgapps.co/de/apps/kilnrail/">
+  <link rel="alternate" hreflang="es" href="https://bfgapps.co/es/apps/kilnrail/">
+  <link rel="alternate" hreflang="fr" href="https://bfgapps.co/fr/apps/kilnrail/">
+  <link rel="alternate" hreflang="ja" href="https://bfgapps.co/ja/apps/kilnrail/">
+  <link rel="alternate" hreflang="zh-CN" href="https://bfgapps.co/zh-CN/apps/kilnrail/">
+  <link rel="alternate" hreflang="x-default" href="https://bfgapps.co/apps/kilnrail/">
+  <meta property="og:title" content="Kilnrail：从一份线卷到火星上的铁路">
+  <meta property="og:description" content="从一台蒸汽机车和一份铜线卷开始。先点亮四座城镇，再到月球、火星和更远的地方建设。一款iPhone和iPad上的工厂与铁路游戏。">
+  <meta property="og:url" content="https://bfgapps.co/zh-CN/apps/kilnrail/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://bfgapps.co/assets/Kilnrail/hero.png">
+  <meta property="og:image:width" content="660">
+  <meta property="og:image:height" content="346">
+  <meta property="og:image:alt" content="一列载着庄稼的火车驶过种子库、铜线拉丝坊和一排排菜畦。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kilnrail：从一份线卷到火星上的铁路">
+  <meta name="twitter:description" content="从一台蒸汽机车和一份铜线卷开始。先点亮四座城镇，再到月球、火星和更远的地方建设。一款iPhone和iPad上的工厂与铁路游戏。">
+  <meta name="twitter:image" content="https://bfgapps.co/assets/Kilnrail/hero.png">
+  <meta name="twitter:image:alt" content="一列载着庄稼的火车驶过种子库、铜线拉丝坊和一排排菜畦。">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'DM Sans',sans-serif;background:var(--bg,#f4efe9);color:var(--text,#2d2a26);line-height:1.75;padding-top:64px;-webkit-font-smoothing:antialiased}h1,h2{font-family:'DM Serif Display',Georgia,serif}h1{font-size:42px;font-weight:400;letter-spacing:-.5px;margin-bottom:16px;line-height:1.15}.container{max-width:720px;margin:0 auto;padding:0 28px}.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}.site-nav .nav-inner{max-width:1080px;margin:0 auto;width:100%;height:100%;padding:0 32px;display:flex;align-items:center;justify-content:space-between}.nav-brand{font-family:'DM Serif Display',Georgia,serif;font-size:22px;text-decoration:none}.site-nav .nav-links{display:flex;gap:32px;align-items:center}.site-nav .nav-links>a,.nav-dropdown>a{font-size:14px;font-weight:500;text-decoration:none}.nav-dropdown{position:relative}.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 10px);left:-20px;border-radius:16px;padding:12px 0;min-width:230px;max-height:calc(100vh - 96px);overflow-y:auto}.nav-dropdown.open .nav-dropdown-menu{display:block}.nav-dropdown-menu a{display:block;padding:10px 24px;font-size:14px}.nav-dropdown-menu .menu-label{padding:10px 24px 6px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.nav-hamburger{display:none;background:none;border:none;font-size:22px;padding:6px;cursor:pointer}.theme-toggle{position:fixed;top:76px;right:20px;z-index:100;padding:6px 12px;font-size:12px;font-weight:600;border-radius:8px;font-family:'DM Sans',sans-serif;letter-spacing:.02em;cursor:pointer}@media(max-width:700px){.nav-hamburger{display:block}.site-nav .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px 0;max-height:calc(100vh - 64px);overflow-y:auto}.site-nav .nav-links.open{display:flex}.nav-dropdown-menu{position:static;display:none;border:none;border-radius:0;box-shadow:none;margin:0;padding-left:20px}.nav-dropdown.open .nav-dropdown-menu{display:block}h1{font-size:30px}.theme-toggle{top:72px;right:12px}}@media(min-width:701px){.nav-hamburger{display:none!important}}</style>
+  <link rel="preload" href="/style.css" as="style">
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/theme-vars.css">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/app-page.css">
+  <style>
+    body.app-immersive{
+      --page-bg:#08232b;--ink:#fff9ea;--ink-soft:rgba(255,249,234,.9);--ink-faint:rgba(255,249,234,.78);
+      --accent:#ffd16b;--accent-ink:#ffe3a6;--cta:#ffd16b;--cta-ink:#08232b;
+      --panel:rgba(97,203,188,.07);--border:rgba(207,248,232,.18);
+      --media-bg:#103842;--media-glow:rgba(57,182,164,.2);--nav-bg:rgba(8,35,43,.94);
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Kilnrail",
+    "url": "https://bfgapps.co/zh-CN/apps/kilnrail/",
+    "description": "从一台蒸汽机车和一份铜线卷开始。先点亮四座城镇，再到月球、火星和更远的地方建设。一款iPhone和iPad上的工厂与铁路游戏。",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://bfgapps.co/#organization",
+      "name": "Blue Flame Games",
+      "alternateName": "BFG",
+      "url": "https://bfgapps.co/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bfgapps.co/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "blueflamegames@proton.me"
+    },
+    "applicationCategory": "GameApplication",
+    "applicationSubCategory": "工厂自动化",
+    "operatingSystem": "iOS, iPadOS",
+    "inLanguage": "zh-CN",
+    "image": "https://bfgapps.co/assets/Kilnrail/hero.png",
+    "screenshot": [
+      "https://bfgapps.co/assets/Kilnrail/01.webp",
+      "https://bfgapps.co/assets/Kilnrail/02.webp",
+      "https://bfgapps.co/assets/Kilnrail/03.webp",
+      "https://bfgapps.co/assets/Kilnrail/04.webp"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "可以免费玩到哪里？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "整个蒸汽时代：剧情的前五张订单，不限时间。完成之后，可以开放整个家园山谷，想建多久就建多久。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "完整版包含什么？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "电气时代及之后的剧情，以及月球、轨道、火星、金星、泰坦、小行星带、远征和沙盒。一次购买，永久拥有，无需订阅。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "可以慢慢玩吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以。想规划时随时暂停。完成最后一次送货后，也可以继续建设。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "建错了地方怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "拆掉机器就能收回建造零件，里面的货物会移到回收架。也可以撤销最近的改动。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "怎样试一个新方案？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "在完整版中，于“存档”里选择“把家园山谷复制到沙盒”。在副本上尽情试验，随时回到原来的剧情。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "可以离线玩吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以，而且无需账号。只有购买或恢复完整版时才需要连接 App Store。存下的山谷留在你游玩的设备上。"
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "BFG",
+        "item": "https://bfgapps.co/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Apps",
+        "item": "https://bfgapps.co/#apps"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kilnrail",
+        "item": "https://bfgapps.co/zh-CN/apps/kilnrail/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="app-immersive">
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-brand">BFG</a>
+      <button class="nav-hamburger" aria-label="菜单">&#9776;</button>
+      <div class="nav-links">
+        <div class="nav-dropdown">
+          <a href="/zh-CN/#apps">Apps</a>
+          <div class="nav-dropdown-menu">
+            <div class="menu-label">已上架</div>
+            <a href="/apps/keystrike/">Keystrike</a>
+            <a href="/apps/cloudmesh/">Cloudmesh</a>
+            <a href="/apps/bellgrave/">Bellgrave</a>
+            <a href="/apps/minua/">Minua</a>
+            <a href="/apps/cognithix/">Cognithix</a>
+            <a href="/apps/pacegrid/">PaceGrid</a>
+            <a href="/apps/arithmetix/">Arithmetix</a>
+            <a href="/apps/photoflight/">PhotoFlight</a>
+            <a href="/apps/cyla/">Ondi</a>
+            <a href="/apps/sparks-studios/">Doodlebee</a>
+            <a href="/apps/penlicence/">Inkla</a>
+            <a href="/apps/mergebash/">Merge Bash</a>
+            <a href="/apps/cardbash/">Card Bash</a>
+            <a href="/apps/custoda/">Custoda</a>
+            <a href="/apps/farewars/">Fare Wars</a>
+            <a href="/apps/hollowstead/">Hollowstead</a>
+            <hr>
+            <div class="menu-label">即将推出</div>
+            <a href="/zh-CN/apps/nitrometro/">Nitro Metro</a>
+            <a href="/zh-CN/apps/kilnrail/" aria-current="page">Kilnrail</a>
+          </div>
+        </div>
+        <a href="/zh-CN/#blog">博客</a>
+        <a href="/zh-CN/about/">关于我们</a>
+        <a href="mailto:blueflamegames@proton.me">联系我们</a>
+        <div class="nav-dropdown lang-dropdown">
+          <a href="#" aria-haspopup="true" aria-expanded="false" aria-label="语言">ZH-CN</a>
+          <div class="nav-dropdown-menu">
+            <a href="/apps/kilnrail/" data-lang="en">English</a>
+            <a href="/de/apps/kilnrail/" data-lang="de">Deutsch</a>
+            <a href="/es/apps/kilnrail/" data-lang="es">Español</a>
+            <a href="/fr/apps/kilnrail/" data-lang="fr">Français</a>
+            <a href="/ja/apps/kilnrail/" data-lang="ja">日本語</a>
+            <a href="/zh-CN/apps/kilnrail/" data-lang="zh-CN">简体中文</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <button class="theme-toggle" aria-label="Toggle dark/light mode"></button>
+
+  <main class="container">
+    <section class="ap-hero shot-first wide">
+      <div>
+        <div class="ap-kicker">即将推出</div>
+        <h1>Kilnrail</h1>
+        <p class="ap-lede">四座城镇需要灯光来种出粮食。你手里有一条老旧的蒸汽铁路，和一张只要一份铜线卷的订单。建一座拉丝坊，接好传送带，看着线卷送出来。总有一天，你的列车会驶过火星。</p>
+        <p class="ap-line">一款iPhone和iPad上的工厂与铁路游戏。</p>
+        <div class="ap-actions">
+          <a class="ap-button primary" href="#play">玩法介绍</a>
+          <a class="ap-button secondary" href="#screens">查看游戏画面</a>
+        </div>
+        <div class="ap-pill-row" aria-label="亮点">
+          <span class="ap-pill">iPhone 和 iPad</span>
+          <span class="ap-pill">剧情</span>
+          <span class="ap-pill">另外六个世界</span>
+          <span class="ap-pill">沙盒</span>
+          <span class="ap-pill">离线可玩</span>
+        </div>
+      </div>
+      <div class="ap-hero-media">
+        <img src="/assets/Kilnrail/hero.png" srcset="/assets/Kilnrail/hero@2x.webp 2x" width="660" height="346" alt="一列载着庄稼的火车驶过种子库、铜线拉丝坊和一排排菜畦。" fetchpriority="high">
+      </div>
+    </section>
+
+    <nav class="app-nav" aria-label="Kilnrail 相关信息">
+      <a href="/apps/kilnrail/privacy.html">隐私政策</a>
+      <a href="/apps/kilnrail/support.html">支持</a>
+      <a href="/apps/kilnrail/terms.html">使用条款</a>
+    </nav>
+
+    <!-- app-facts --><section class="app-facts" aria-labelledby="app-facts-title">
+      <h2 class="app-facts-title" id="app-facts-title">概览</h2>
+      <dl class="app-facts-grid">
+        <div><dt>状态</dt><dd>即将推出</dd></div>
+        <div><dt>设备</dt><dd>iPhone、iPad</dd></div>
+        <div><dt>玩家人数</dt><dd>单人</dd></div>
+        <div><dt>语言</dt><dd>英语、德语、西班牙语、法语、日语、简体中文和印地语</dd></div>
+        <div><dt>免费内容</dt><dd>蒸汽时代，不限时间</dd></div>
+        <div><dt>完整版</dt><dd>一次性解锁</dd></div>
+        <div><dt>账号</dt><dd>无需</dd></div>
+        <div><dt>广告</dt><dd>无</dd></div>
+        <div><dt>收集的数据</dt><dd>无</dd></div>
+      </dl>
+    </section><!-- /app-facts -->
+
+    <section class="ap-section" id="play" style="scroll-margin-top:64px">
+      <h2>从一份线卷到运转的铁路</h2>
+      <div class="ap-loop" style="--loop-cols:3">
+        <article>
+          <h3>建起自己的线路</h3>
+          <p>工坊想建在哪里就建在哪里。让传送带绕过拥挤的岔口，从地下走隧道，或用索道把零件从头顶运过去。改主意了？把路线拆掉，东西全部收回，换个更好的办法。</p>
+        </article>
+        <article>
+          <h3>开动自己的列车</h3>
+          <p>铺好轨道，加挂第二节车厢，排好时刻表。每趟列车想要的货物各不相同，不久一座玻璃窑就要同时供两间工坊。</p>
+        </article>
+        <article>
+          <h3>找出堵点</h3>
+          <p>有一趟列车总是半空着开走。放大，跟着一个零件从一台机器走到下一台；缩小，找出堵点。试运行会告诉你哪趟列车没装够、缺了什么。</p>
+        </article>
+        <article>
+          <h3>走过五个时代</h3>
+          <p>从蒸汽起步，迈向电气时代、太空时代、轨道时代和太阳时代，看着列车、工厂和城镇随你一起改变。每个时代提供两项突破，你只能留下一项。</p>
+        </article>
+        <article>
+          <h3>下订单</h3>
+          <p>告诉工程总管：在火星常备200份太阳能电池。总管会规划生产线、试运行，再指给你看建在哪里。你点头，无人机就动工。</p>
+        </article>
+        <article>
+          <h3>自己写规则</h3>
+          <p>用平实的话告诉轧钢机何时开工：当仓库的钢板少于6份时开工。然后坐下来，看它照办。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ap-section" id="screens" style="scroll-margin-top:64px">
+      <h2>从山谷到火星</h2>
+      <p>最初的传送带从树木和菜畦旁经过，后来的要穿过红色的尘土、月球的岩石和群星间的平台。这些 iPhone 截图展示的是开发中的游戏。</p>
+      <div class="ap-screens" style="--shot-cols:4">
+        <div class="ap-shot"><img src="/assets/Kilnrail/01.webp" width="720" height="1566" loading="lazy" alt="“首次丰收”订单中的繁忙山谷，传送带在工坊、树木和城镇之间蜿蜒。"></div>
+        <div class="ap-shot"><img src="/assets/Kilnrail/02.webp" width="720" height="1566" loading="lazy" alt="火星上，一列白色火车驶过穹顶和红色岩石，轨道旁有一条传送带。"></div>
+        <div class="ap-shot"><img src="/assets/Kilnrail/03.webp" width="720" height="1566" loading="lazy" alt="一列火车穿过灰色的月面，经过亮着灯的掩体和一条传送带。"></div>
+        <div class="ap-shot"><img src="/assets/Kilnrail/04.webp" width="720" height="1566" loading="lazy" alt="轨道上的蓝色平台布满传送带，四周是太阳能板和星星。"></div>
+      </div>
+    </section>
+
+    <section class="ap-section">
+      <h2>一座需要所有世界的塔</h2>
+      <p>天空塔一个阶段一个阶段地升高。每个阶段都需要你已抵达世界的货物，并打开通往下一阶段的路。运营总览会显示已经完成了什么、还差什么、被什么卡住。</p>
+    </section>
+
+    <section class="ap-section">
+      <h2>另外六个世界，各有各的难题</h2>
+      <p>每个世界都需要别处的货物，靠你的火箭让它们生生不息。</p>
+      <div class="ap-loop" style="--loop-cols:3">
+        <article>
+          <h3>月球</h3>
+          <p>用月尘熔出完美透明的玻璃，并储够撑过漫长月夜的电。</p>
+        </article>
+        <article>
+          <h3>轨道</h3>
+          <p>在每一格都很宝贵的小平台上调配失重金属。</p>
+        </article>
+        <article>
+          <h3>火星</h3>
+          <p>在风暴一次堵住一口水井的时候，种出晚餐的食材。</p>
+        </article>
+        <article>
+          <h3>金星</h3>
+          <p>在云层里建一座城。每座建筑都有重量，平台必须保持水平。</p>
+        </article>
+        <article>
+          <h3>泰坦</h3>
+          <p>在幽暗的海边干活，潮水涌来时也要让传送带继续运转。</p>
+        </article>
+        <article>
+          <h3>小行星带</h3>
+          <p>小拖船拦住飞过的岩石，鱼叉把它拉近。钻机把它啃成粉末，接着下一块又来了。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ap-section">
+      <h2>等着你列车的人们</h2>
+      <p>八位镇民各有一个心愿。装满他们的列车，生活就会改变：屋顶修好了，铁匠炉点着了，一张长桌为所有人摆开。</p>
+      <div class="ap-loop" style="--loop-cols:4">
+        <article>
+          <h3>Maud，站长</h3>
+          <p>她的站台已经多年无人停靠。送来一份线卷，她就打开大门。</p>
+        </article>
+        <article>
+          <h3>Silas，仓管</h3>
+          <p>每份线卷都要数两遍，然后去泡茶。要是试车时他的茶杯洒了，就再来一次。</p>
+        </article>
+        <article>
+          <h3>Otto，种植户</h3>
+          <p>想要一个不漏雨的屋顶护住秧苗，还要足够的光，让豆子一直长到屋顶。</p>
+        </article>
+        <article>
+          <h3>Pip，九岁</h3>
+          <p>什么都要问，看书看到很晚，还想去月球。</p>
+        </article>
+        <article>
+          <h3>Juno，厨子</h3>
+          <p>厨房里只有一支蜡烛。给她光，她就能给两座城镇做饭。</p>
+        </article>
+        <article>
+          <h3>Nell，铁匠</h3>
+          <p>她的铁匠炉是冷的。送来好钢，你就会重新听到锤声。</p>
+        </article>
+        <article>
+          <h3>Hazel，木匠</h3>
+          <p>有四个好木框，她什么都能造出来。可现在一个也没有。</p>
+        </article>
+        <article>
+          <h3>Bram，夜班司机</h3>
+          <p>摸黑开过山坡，很想有人作伴。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ap-section">
+      <h2>更多玩法</h2>
+      <div class="ap-loop" style="--loop-cols:3">
+        <article>
+          <h3>远征</h3>
+          <p>前往新的土地：两条特殊规则，一趟要装满的列车。每一关都有解。分享代码，朋友就能挑战同一片土地。</p>
+        </article>
+        <article>
+          <h3>胜过工程师</h3>
+          <p>回到完成过的订单，用更少的钢梁重新建一遍。</p>
+        </article>
+        <article>
+          <h3>沙盒</h3>
+          <p>开一片全新的山谷，所有机器齐备，没有期限。想建什么就建什么。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ap-section">
+      <h2>免费开始，想玩多久都行</h2>
+      <div class="ap-loop" style="--loop-cols:2">
+        <article>
+          <h3>免费：蒸汽时代</h3>
+          <p>剧情的前五张订单不限时间。制作线卷，修好温室屋顶，点亮第一批灯。之后开放整个家园山谷，继续建设。</p>
+        </article>
+        <article>
+          <h3>完整版：其余全部内容</h3>
+          <p>一次购买，永久拥有，无需订阅。解锁电气时代起的后续剧情、另外全部六个世界、远征和沙盒。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ap-section">
+      <h2>你的山谷留在你的设备上</h2>
+      <div class="ap-trust">
+        <div><strong>离线可玩</strong><span>不联网也能建设和存档。没有广告。</span></div>
+        <div><strong>本地存档</strong><span>无需登录，一台设备上可以保存多个山谷。</span></div>
+        <div><strong>不跟踪</strong><span>Kilnrail 不收集任何关于你或你游戏的数据。请阅读<a href="/apps/kilnrail/privacy.html">游戏隐私政策</a>。</span></div>
+      </div>
+    </section>
+
+    <section class="ap-section">
+      <h2>常见问题</h2>
+      <div class="ap-loop" style="--loop-cols:2">
+        <article><h3>可以免费玩到哪里？</h3><p>整个蒸汽时代：剧情的前五张订单，不限时间。完成之后，可以开放整个家园山谷，想建多久就建多久。</p></article>
+        <article><h3>完整版包含什么？</h3><p>电气时代及之后的剧情，以及月球、轨道、火星、金星、泰坦、小行星带、远征和沙盒。一次购买，永久拥有，无需订阅。</p></article>
+        <article><h3>可以慢慢玩吗？</h3><p>可以。想规划时随时暂停。完成最后一次送货后，也可以继续建设。</p></article>
+        <article><h3>建错了地方怎么办？</h3><p>拆掉机器就能收回建造零件，里面的货物会移到回收架。也可以撤销最近的改动。</p></article>
+        <article><h3>怎样试一个新方案？</h3><p>在完整版中，于“存档”里选择“把家园山谷复制到沙盒”。在副本上尽情试验，随时回到原来的剧情。</p></article>
+        <article><h3>可以离线玩吗？</h3><p>可以，而且无需账号。只有购买或恢复完整版时才需要连接 App Store。存下的山谷留在你游玩的设备上。</p></article>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Blue Flame Games &middot; <a href="/zh-CN/">BFG 首页</a> &middot; <a href="/privacy.html">隐私</a></p>
+    </footer>
+  </main>
+  <script src="/theme.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/lang.js?v=2"></script>
+  <script defer src="/analytics-loader.js"></script>
+</body>
+</html>

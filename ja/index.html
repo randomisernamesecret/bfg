@@ -182,6 +182,10 @@
     .coming-card .card-desc { font-size: 14px; line-height: 1.55; color: var(--text-muted); margin: 0; }
     .coming-card.has-icon { display: flex; gap: 18px; align-items: flex-start; }
     .coming-card .coming-icon { width: 72px; height: 72px; border-radius: 16px; flex: none; box-shadow: var(--shadow-sm); }
+    .coming-card picture { flex: none; line-height: 0; }
+    @media (min-width: 960px) {
+      .coming-card picture .coming-icon { width: 160px; height: 124px; border-radius: 8px; }
+    }
 
     /* Mobile */
     @media (max-width: 900px) {
@@ -347,6 +351,7 @@
       { "@type": "SoftwareApplication", "name": "Inkla", "url": "https://bfgapps.co/apps/penlicence/" },
       { "@type": "SoftwareApplication", "name": "Fare Wars", "url": "https://bfgapps.co/apps/farewars/" },
       { "@type": "SoftwareApplication", "name": "Nitro Metro", "url": "https://bfgapps.co/apps/nitrometro/" },
+      { "@type": "SoftwareApplication", "name": "Kilnrail", "url": "https://bfgapps.co/apps/kilnrail/" },
       { "@type": "SoftwareApplication", "name": "Hollowstead", "url": "https://bfgapps.co/apps/hollowstead/" }
     ]
   }
@@ -604,6 +609,17 @@
         <div class="card-cat">ゲーム</div>
         <h3><a href="/ja/apps/nitrometro/">Nitro Metro</a></h3>
         <p class="card-desc">世界を駆け抜けろ。香港とマカオからラスベガス、ドバイまで、10都市と77のグランプリサーキットを走るアーケード・ストリートレース。警察とのカーチェイス、パワーアップ、そして自分で仕上げる25台の車。iPhone・iPadに近日登場。</p>
+      </div>
+    </article>
+    <article class="coming-card has-icon">
+      <picture>
+        <source media="(min-width: 960px)" srcset="/assets/Kilnrail/card.webp">
+        <img class="coming-icon" src="/assets/Kilnrail/icon-256.webp" width="72" height="72" alt="" loading="lazy">
+      </picture>
+      <div>
+        <div class="card-cat">ゲーム</div>
+        <h3><a href="/ja/apps/kilnrail/">Kilnrail</a></h3>
+        <p class="card-desc">始まりは蒸気機関車と銅のワイヤーコイル1個。4つの町に明かりを取り戻したら、鉄道を月へ、火星へ、その先へ。iPhone・iPadに近日登場。</p>
       </div>
     </article>
   </section>

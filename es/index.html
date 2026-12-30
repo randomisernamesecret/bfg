@@ -181,6 +181,10 @@
     .coming-card .card-desc { font-size: 14px; line-height: 1.55; color: var(--text-muted); margin: 0; }
     .coming-card.has-icon { display: flex; gap: 18px; align-items: flex-start; }
     .coming-card .coming-icon { width: 72px; height: 72px; border-radius: 16px; flex: none; box-shadow: var(--shadow-sm); }
+    .coming-card picture { flex: none; line-height: 0; }
+    @media (min-width: 960px) {
+      .coming-card picture .coming-icon { width: 160px; height: 124px; border-radius: 8px; }
+    }
 
     /* Mobile */
     @media (max-width: 900px) {
@@ -346,6 +350,7 @@
       { "@type": "SoftwareApplication", "name": "Inkla", "url": "https://bfgapps.co/apps/penlicence/" },
       { "@type": "SoftwareApplication", "name": "Fare Wars", "url": "https://bfgapps.co/apps/farewars/" },
       { "@type": "SoftwareApplication", "name": "Nitro Metro", "url": "https://bfgapps.co/apps/nitrometro/" },
+      { "@type": "SoftwareApplication", "name": "Kilnrail", "url": "https://bfgapps.co/apps/kilnrail/" },
       { "@type": "SoftwareApplication", "name": "Hollowstead", "url": "https://bfgapps.co/apps/hollowstead/" }
     ]
   }
@@ -603,6 +608,17 @@
         <div class="card-cat">Juegos</div>
         <h3><a href="/es/apps/nitrometro/">Nitro Metro</a></h3>
         <p class="card-desc">Corre por el mundo. Carreras callejeras arcade por diez ciudades y 77 circuitos de Gran Premio, de Hong Kong y Macao a Las Vegas y Dubái, con persecuciones policiales, potenciadores y 25 coches que construir. Próximamente en iPhone y iPad.</p>
+      </div>
+    </article>
+    <article class="coming-card has-icon">
+      <picture>
+        <source media="(min-width: 960px)" srcset="/assets/Kilnrail/card.webp">
+        <img class="coming-icon" src="/assets/Kilnrail/icon-256.webp" width="72" height="72" alt="" loading="lazy">
+      </picture>
+      <div>
+        <div class="card-cat">Juegos</div>
+        <h3><a href="/es/apps/kilnrail/">Kilnrail</a></h3>
+        <p class="card-desc">Empieza con una máquina de vapor y una bobina de alambre de cobre. Devuelve la luz a cuatro pueblos y lleva después tu ferrocarril a la Luna, a Marte y más allá. Muy pronto para iPhone y iPad.</p>
       </div>
     </article>
   </section>

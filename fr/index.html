@@ -181,6 +181,10 @@
     .coming-card .card-desc { font-size: 14px; line-height: 1.55; color: var(--text-muted); margin: 0; }
     .coming-card.has-icon { display: flex; gap: 18px; align-items: flex-start; }
     .coming-card .coming-icon { width: 72px; height: 72px; border-radius: 16px; flex: none; box-shadow: var(--shadow-sm); }
+    .coming-card picture { flex: none; line-height: 0; }
+    @media (min-width: 960px) {
+      .coming-card picture .coming-icon { width: 160px; height: 124px; border-radius: 8px; }
+    }
 
     /* Mobile */
     @media (max-width: 900px) {
@@ -346,6 +350,7 @@
       { "@type": "SoftwareApplication", "name": "Inkla", "url": "https://bfgapps.co/apps/penlicence/" },
       { "@type": "SoftwareApplication", "name": "Fare Wars", "url": "https://bfgapps.co/apps/farewars/" },
       { "@type": "SoftwareApplication", "name": "Nitro Metro", "url": "https://bfgapps.co/apps/nitrometro/" },
+      { "@type": "SoftwareApplication", "name": "Kilnrail", "url": "https://bfgapps.co/apps/kilnrail/" },
       { "@type": "SoftwareApplication", "name": "Hollowstead", "url": "https://bfgapps.co/apps/hollowstead/" }
     ]
   }
@@ -603,6 +608,17 @@
         <div class="card-cat">Jeux</div>
         <h3><a href="/fr/apps/nitrometro/">Nitro Metro</a></h3>
         <p class="card-desc">Faites la course autour du monde. Des courses de rue arcade dans dix villes et 77 circuits de Grand Prix, de Hong Kong et Macao à Las Vegas et Dubaï, avec courses-poursuites, bonus et 25 voitures à construire. Bientôt sur iPhone et iPad.</p>
+      </div>
+    </article>
+    <article class="coming-card has-icon">
+      <picture>
+        <source media="(min-width: 960px)" srcset="/assets/Kilnrail/card.webp">
+        <img class="coming-icon" src="/assets/Kilnrail/icon-256.webp" width="72" height="72" alt="" loading="lazy">
+      </picture>
+      <div>
+        <div class="card-cat">Jeux</div>
+        <h3><a href="/fr/apps/kilnrail/">Kilnrail</a></h3>
+        <p class="card-desc">Commence avec une locomotive à vapeur et une bobine de fil de cuivre. Rends la lumière à quatre villes, puis emmène ton chemin de fer sur la Lune, sur Mars et au-delà. Bientôt sur iPhone et iPad.</p>
       </div>
     </article>
   </section>
