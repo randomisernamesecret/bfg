@@ -8,7 +8,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index, follow">
   <title>Kilnrail: juego de trenes y fábricas para iPhone y iPad | BFG</title>
-  <meta name="description" content="Empieza con una máquina de vapor y una bobina de alambre de cobre. Ilumina cuatro pueblos y construye después en la Luna, en Marte y más allá. Un juego de fábricas y trenes para iPhone y iPad.">
+  <meta name="description" content="Empieza con una máquina de vapor y una bobina de alambre. Convierte aldeas en ciudades, defiende su luz y construye hasta el Sol. Un juego de fábricas y trenes para iPhone y iPad.">
   <link rel="canonical" href="https://bfgapps.co/es/apps/kilnrail/">
   <link rel="alternate" hreflang="en" href="https://bfgapps.co/apps/kilnrail/">
   <link rel="alternate" hreflang="de" href="https://bfgapps.co/de/apps/kilnrail/">
@@ -18,7 +18,7 @@
   <link rel="alternate" hreflang="zh-CN" href="https://bfgapps.co/zh-CN/apps/kilnrail/">
   <link rel="alternate" hreflang="x-default" href="https://bfgapps.co/apps/kilnrail/">
   <meta property="og:title" content="Kilnrail: de una bobina de alambre a un ferrocarril en Marte">
-  <meta property="og:description" content="Empieza con una máquina de vapor y una bobina de alambre de cobre. Ilumina cuatro pueblos y construye después en la Luna, en Marte y más allá. Un juego de fábricas y trenes para iPhone y iPad.">
+  <meta property="og:description" content="Empieza con una máquina de vapor y una bobina de alambre. Convierte aldeas en ciudades, defiende su luz y construye hasta el Sol. Un juego de fábricas y trenes para iPhone y iPad.">
   <meta property="og:url" content="https://bfgapps.co/es/apps/kilnrail/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://bfgapps.co/assets/Kilnrail/works.png">
@@ -27,7 +27,7 @@
   <meta property="og:image:alt" content="Talleres, cintas curvas llenas de mercancías y un tren de vapor cargado alrededor del nombre Kilnrail.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kilnrail: de una bobina de alambre a un ferrocarril en Marte">
-  <meta name="twitter:description" content="Empieza con una máquina de vapor y una bobina de alambre de cobre. Ilumina cuatro pueblos y construye después en la Luna, en Marte y más allá. Un juego de fábricas y trenes para iPhone y iPad.">
+  <meta name="twitter:description" content="Empieza con una máquina de vapor y una bobina de alambre. Convierte aldeas en ciudades, defiende su luz y construye hasta el Sol. Un juego de fábricas y trenes para iPhone y iPad.">
   <meta name="twitter:image" content="https://bfgapps.co/assets/Kilnrail/works.png">
   <meta name="twitter:image:alt" content="Talleres, cintas curvas llenas de mercancías y un tren de vapor cargado alrededor del nombre Kilnrail.">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -55,7 +55,7 @@
     "@type": "SoftwareApplication",
     "name": "Kilnrail",
     "url": "https://bfgapps.co/es/apps/kilnrail/",
-    "description": "Empieza con una máquina de vapor y una bobina de alambre de cobre. Ilumina cuatro pueblos y construye después en la Luna, en Marte y más allá. Un juego de fábricas y trenes para iPhone y iPad.",
+    "description": "Empieza con una máquina de vapor y una bobina de alambre. Convierte aldeas en ciudades, defiende su luz y construye hasta el Sol. Un juego de fábricas y trenes para iPhone y iPad.",
     "publisher": {
       "@type": "Organization",
       "@id": "https://bfgapps.co/#organization",
@@ -110,6 +110,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Sí. Haz una pausa para planear cuando quieras. Y puedes seguir construyendo después de la última entrega."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo construir sin incursiones?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Puedes desactivarlas cuando quieras en la página de los Kelvorr. En el modo libre lo eliges antes de empezar."
         }
       },
       {
@@ -223,7 +231,7 @@
       <div>
         <div class="ap-kicker">Próximamente</div>
         <h1>Kilnrail</h1>
-        <p class="ap-lede">Cuatro pueblos necesitan luz para cultivar comida. Tienes un viejo ferrocarril de vapor y un pedido de una sola bobina de alambre de cobre. Coloca una trefiladora, conecta las cintas y mira salir esa bobina. Un día, tus trenes cruzarán Marte.</p>
+        <p class="ap-lede">Cuatro pueblos necesitan luz para cultivar comida. Tienes un viejo ferrocarril de vapor y un pedido de una sola bobina de alambre de cobre. Coloca una trefiladora, conecta las cintas y mira salir esa bobina. Un día, tus trenes cruzarán Marte. Y ahí fuera alguien está contando tus lámparas.</p>
         <p class="ap-line">Un juego de fábricas y trenes para iPhone y iPad.</p>
         <div class="ap-actions">
           <a class="ap-button primary" href="#play">Cómo se juega</a>
@@ -293,11 +301,39 @@
       </div>
     </section>
 
+    <section class="ap-section">
+      <h2>Las aldeas se vuelven ciudades</h2>
+      <p>Cada lámpara que entregas cambia un pueblo. Las casitas dan paso a calles de ladrillo y después a torres de cristal, neón y coches voladores. En la Luna, en Marte y en los demás mundos también crece una colonia propia.</p>
+    </section>
+
+    <section class="ap-section" id="kelvorr" style="scroll-margin-top:64px">
+      <h2>Los Kelvorr ven tu luz</h2>
+      <p>Su estrella se apagó hace mucho. Creen que no hay calor suficiente para dos pueblos, así que bajan a posarse en tus tejados más cálidos.</p>
+      <div class="ap-loop" style="--loop-cols:3">
+        <article>
+          <h3>Luz contra el frío</h3>
+          <p>Construye torres de rayos y llévales tus propias lámparas por cinta. Una lámpara señuelo aleja a los Kelvorr de tus hornos y una muralla los frena.</p>
+        </article>
+        <article>
+          <h3>La mañana siguiente</h3>
+          <p>El Correo del Valle cuenta cómo fue la noche, qué se derrumbó y quién resultó herido. Un equipo de rescate saca a la gente y todo se puede reconstruir.</p>
+        </article>
+        <article>
+          <h3>¿Hay suficiente para dos?</h3>
+          <p>Poco a poco, tus vecinos descubren quiénes son los Kelvorr y por qué vienen. Al final, la respuesta es tuya.</p>
+        </article>
+      </div>
+      <p style="margin-top:18px">¿Prefieres construir en paz? Puedes desactivar las incursiones cuando quieras.</p>
+      <video controls playsinline preload="none" poster="/assets/Kilnrail/game/es/film.jpg" width="900" height="1200" aria-label="Vídeo: una aldea crece hasta ser ciudad, los Kelvorr atacan al anochecer y la Torre del Cielo estrena plataforma." style="display:block;width:100%;max-width:520px;height:auto;margin:22px auto 0;border-radius:18px;border:1px solid var(--border)"><source src="/assets/Kilnrail/game/es/film.mp4" type="video/mp4"></video>
+    </section>
+
     <section class="ap-section" id="screens" style="scroll-margin-top:64px">
       <h2>Del valle a Marte</h2>
       <p>Tus primeras cintas pasan entre árboles y huertos. Las siguientes cruzan polvo rojo, roca lunar y una plataforma entre las estrellas.</p>
-      <div class="ap-screens" style="--shot-cols:4">
+      <div class="ap-screens" style="--shot-cols:5">
         <div class="ap-shot"><img src="/assets/Kilnrail/game/es/railway.webp" width="720" height="1564" loading="lazy" alt="Un valle que crece, con cintas y dos vías de tren entre talleres, árboles, casas e invernaderos."></div>
+        <div class="ap-shot"><img src="/assets/Kilnrail/game/es/city.webp" width="720" height="1564" loading="lazy" alt="Una ciudad de noche con torres de luz azul y violeta alrededor de los talleres y farolas en las calles."></div>
+        <div class="ap-shot"><img src="/assets/Kilnrail/game/es/kelvorr.webp" width="720" height="1564" loading="lazy" alt="Al anochecer, el rayo de luz de una torre alcanza a un grupo de criaturas de piedra oscura que salen de una cápsula negra entre las casas."></div>
         <div class="ap-shot"><img src="/assets/Kilnrail/game/es/asteroids.webp" width="720" height="1564" loading="lazy" alt="Un arpón sujeta un asteroide gris sobre una plataforma azul donde las cintas llevan mineral entre máquinas."></div>
         <div class="ap-shot"><img src="/assets/Kilnrail/game/es/works-manager.webp" width="720" height="1564" loading="lazy" alt="El plan del gerente en Marte: una línea verde discontinua muestra una cinta nueva, con los botones Construirlo y Atrás."></div>
         <div class="ap-shot"><img src="/assets/Kilnrail/game/es/sky-tower.webp" width="720" height="1564" loading="lazy" alt="Fuegos artificiales sobre la Torre del Cielo y una tarjeta de su tercera fase, la plataforma de las señales, con 6000 mercancías de 3 mundos."></div>
@@ -346,8 +382,8 @@
 
     <section class="ap-section">
       <h2>Gente que espera tus trenes</h2>
-      <p>Ocho habitantes tienen un deseo para ti. Llena sus trenes y su vida cambia: se arregla un techo, se enciende una fragua, se pone una mesa larga para todos.</p>
-      <div class="ap-loop" style="--loop-cols:4">
+      <p>Nueve habitantes tienen un deseo para ti. Llena sus trenes y su vida cambia: se arregla un techo, se enciende una fragua, se pone una mesa larga para todos.</p>
+      <div class="ap-loop" style="--loop-cols:3">
         <article>
           <h3>Maud, jefa de estación</h3>
           <p>Hace años que nadie para en su andén. Lleva una bobina y ella abrirá la puerta.</p>
@@ -380,6 +416,10 @@
           <h3>Bram, maquinista de noche</h3>
           <p>Conduce por la colina a oscuras y le encantaría tener compañía.</p>
         </article>
+        <article>
+          <h3>Sebi, once años</h3>
+          <p>Todo el mundo lo llama Peanut. Ha encontrado una locomotora de vapor olvidada que quiere volver a rodar.</p>
+        </article>
       </div>
     </section>
 
@@ -396,7 +436,7 @@
         </article>
         <article>
           <h3>Modo libre</h3>
-          <p>Empieza un valle nuevo con todas las máquinas y sin plazos. Construye lo que te apetezca.</p>
+          <p>Elige la época, el terreno y si vienen los Kelvorr. Después, cada estación, cada tren y cada fábrica los colocas tú.</p>
         </article>
       </div>
     </section>
@@ -430,6 +470,7 @@
         <article><h3>¿Qué puedo jugar gratis?</h3><p>Toda la Era del Vapor: los cinco primeros pedidos de la historia, sin límite de tiempo. Después puedes abrir el valle natal entero y construir todo el tiempo que quieras.</p></article>
         <article><h3>¿Qué incluye el Juego completo?</h3><p>El resto de la historia a partir de la Era Eléctrica, además de la Luna, la órbita, Marte, Venus, Titán y el cinturón de asteroides, las expediciones y el modo libre. Es una sola compra permanente, sin suscripción.</p></article>
         <article><h3>¿Puedo ir a mi ritmo?</h3><p>Sí. Haz una pausa para planear cuando quieras. Y puedes seguir construyendo después de la última entrega.</p></article>
+        <article><h3>¿Puedo construir sin incursiones?</h3><p>Sí. Puedes desactivarlas cuando quieras en la página de los Kelvorr. En el modo libre lo eliges antes de empezar.</p></article>
         <article><h3>¿Y si construyo en el sitio equivocado?</h3><p>Desmonta la máquina y recupera sus piezas de construcción. Las mercancías que tuviera van a la repisa de recuperación. También puedes deshacer un cambio reciente.</p></article>
         <article><h3>¿Cómo puedo probar un diseño nuevo?</h3><p>Con el Juego completo, elige «Copiar el valle natal al modo libre» en «Partidas guardadas». Experimenta con la copia y vuelve a tu historia cuando quieras.</p></article>
         <article><h3>¿Puedo jugar sin conexión?</h3><p>Sí, y no necesitas cuenta. Solo te conectas al App Store para comprar o restaurar el Juego completo. Los valles guardados se quedan en el dispositivo en el que juegas.</p></article>
