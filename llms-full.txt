@@ -2,7 +2,7 @@
 
 > Privacy-first iPhone, iPad and Mac apps and games by Blue Flame Games, across education, health, fitness, travel, weather, music, kids and games. No third-party ads, no tracking-first business model. Your data stays on your device wherever the product allows.
 
-Last updated: 2026-12-29. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
+Last updated: 2027-01-02. Short index: https://bfgapps.co/llms.txt. Machine-readable catalogue: https://bfgapps.co/apps.json
 
 ## Company
 
@@ -267,7 +267,7 @@ No. Bellgrave is a one-time unlock with no subscription, no ads, no battle pass 
 
 **How do weapon evolutions work?**
 
-Draft another hunter's weapon, take it to level 8 and hold its paired passive. The next boss treasure chest evolves it.
+Draft another hunter’s weapon, build it up and pair it well. A boss’s treasure chest does the rest.
 
 **How does seed-share work?**
 
@@ -343,7 +343,7 @@ Who it is for: Beginners, returning players and self-taught learners who want a 
 
 **Do I need a MIDI keyboard?**
 
-No. Start with the on-screen piano, use a USB or Bluetooth MIDI keyboard for the most precise input, or play a real piano in acoustic mode through the microphone.
+No. Start with the on-screen piano, connect a MIDI keyboard with a USB cable for the most precise input, or play a real piano in acoustic mode through the microphone.
 
 **How many grades are there?**
 
