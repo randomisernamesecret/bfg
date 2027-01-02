@@ -515,3 +515,12 @@ time.rel-date:not(.rel-ready) { visibility: hidden; }
 .app-facts-grid dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.66;margin:0 0 4px}
 .app-facts-grid dd{margin:0;font-size:15px;line-height:1.4;font-weight:600}
 @media (min-width:700px){.app-facts-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Coming-soon teaser on the app pages that do not load app-page.css (Card Bash, Merge Bash). */
+.ap-coming.standalone { margin: 40px 0; padding: 32px; border: 1px solid var(--accent); border-radius: 22px; background: rgba(255,255,255,0.04); }
+.ap-coming.standalone img { display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto 24px; border-radius: 16px; }
+.ap-coming.standalone .ap-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+.ap-coming.standalone h2 { margin: 0 0 14px; }
+.ap-coming.standalone ul { margin: 0; padding-left: 20px; line-height: 1.6; }
+.ap-coming.standalone li { margin-bottom: 8px; }
+@media (max-width: 620px) { .ap-coming.standalone { padding: 22px 18px; } }
