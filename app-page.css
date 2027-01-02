@@ -170,4 +170,4 @@ body.app-immersive footer{border-top:1px solid var(--border);margin-top:34px;col
 .ap-coming h2{margin-bottom:0}
 .ap-coming .ap-copy ul{font-size:18px;line-height:1.55}
 @media(max-width:620px){.ap-coming{padding:22px 18px}.ap-coming.portrait img{max-width:240px}}
-.ap-coming.ap-split img{height:auto}
+.ap-coming.ap-split img,#rivals img{height:auto}
