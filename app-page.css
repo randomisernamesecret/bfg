@@ -164,3 +164,9 @@ body.app-immersive footer{border-top:1px solid var(--border);margin-top:34px;col
 }
 .ap-screens.landscape .ap-shot:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 8px)}
 @media(max-width:620px){.ap-screens.landscape .ap-shot:last-child:nth-child(odd){width:auto}}
+
+/* ---- coming in the next update ---- */
+.ap-coming{margin:28px 0;padding:32px;border:1px solid var(--accent);border-radius:22px;background:var(--panel)}
+.ap-coming h2{margin-bottom:0}
+.ap-coming .ap-copy ul{font-size:18px;line-height:1.55}
+@media(max-width:620px){.ap-coming{padding:22px 18px}.ap-coming.portrait img{max-width:240px}}
