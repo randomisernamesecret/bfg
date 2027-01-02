@@ -437,3 +437,6 @@ html { overflow-x: clip; }
 
 @media (max-width: 700px) { .section-head h2 { margin-bottom: 14px; } }
 @media (min-width: 701px) { .hero h1:lang(ja), .hero h1:lang(zh-CN) { font-size: 46px; line-height: 1.15; max-width: none; } }
+
+/* "New soon" line on an app card */
+.app-card .card-new { font-size: 13px; font-weight: 600; line-height: 1.5; color: var(--accent); margin: -6px 0 14px; }
